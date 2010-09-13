@@ -1,7 +1,7 @@
 This is a list of "big things" that we need to make work in the Rakudo ng branch (soon to become master):
 
 To Do:
-* hash assignment
+* hash assignment (jnthn - haz started on it)
 * slices (Pm)
 * whatever indices
 * grammars (Pm)
