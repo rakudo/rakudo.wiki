@@ -12,7 +12,7 @@ How to create a patch for Rakudo via git if you aren't a committer
      and replace "[username]" with your github.com user name
    * git remote add upstream git://github.com/rakudo/rakudo.git
 
-2) make a brach of your fork
+2) make a branch of your fork
 
    * git branch [branch-name]
    * git checkout [branch-name]
