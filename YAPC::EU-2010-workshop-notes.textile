@@ -1,4 +1,6 @@
-The hackathon takes places on 2010-08-03 at the venue, either lobby or first floor.
+The hackathon took place on 2010-08-03 at the venue, on the first floor in front of the "cpanel" room.
+
+Notes of the actual discussions can be found on http://perlgeek.de/blog-en/perl-6/notes-from-yapc-hackathon.html
 
 Topics for discussion at YAPC::EU 2010:
 
