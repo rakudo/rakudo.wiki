@@ -6,9 +6,9 @@ h2. Rakudo
 
 Of course, a copy of the Rakudo compiler will be in the release. It may be one of the monthly releases, or it may just be a particular git revision that we are comfortable works with all the other things in the distribution. It must build against a Parrot monthly, however.
 
-h2. Proto
+h2. Installer
 
-The module installation/update tool.
+There will be a tool to automate as much as possible of the configuration, compiling and installing of Rakudo and Parrot. Most of this code can be extracted from the bootstrap portion of proto. Another tool will install, update or remove Perl 6 modules. Again, the proto project has code that is almost complete for such operations. The proto developers prefer that proto not be used in its entirety, because it was designed to have only a short life, in other words, there should be a better design.
 
 h2. Blizkost
 
@@ -20,4 +20,5 @@ The following modules will be included in Rakudo * without needing any installat
 
 * Zavolaj
 * FakeDBI
+* HTTP::Daemon
 * Add more here! :-)
