@@ -41,4 +41,4 @@ How to create a patch for Rakudo via git if you aren't a committer
 
    * git format-patch -M b3a2ea5df54d0b6ec978b63892be8bfdbf749fd5
    ** This creates a file like 0001-spectest-progress.csv-update-374-files-10467-passi.patch
-   * git send-email --from=japh@example.com --to=rt-email-address@whatever.com *.patch
+   * git send-email --from=japh@example.com --to=rakudobug@perl.org *.patch
