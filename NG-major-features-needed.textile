@@ -6,7 +6,6 @@ To Do:
 * grammars (Pm)
 * correct parameterized Role bug (closure clone) (jnthn)
 * convert Any to Cool where appropriate
-* &block.count and &block.arity are horribly expensive (and shouldn't be) (jnthn)
 
 Done:
 * -list assignment-, done (Pm)
@@ -14,3 +13,4 @@ Done:
 * -initialize declarations to correct type object (my XYZ $foo)-, done  (jnthn)
 * -hash assignment-, done (jnthn)
 * -Range-, done (colomon)
+* -&block.count and &block.arity are horribly expensive (and shouldn't be)-, done (jnthn)
