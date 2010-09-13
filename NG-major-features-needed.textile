@@ -9,7 +9,7 @@ To Do:
 * correct parameterized Role bug (closure clone) (jnthn)
 * convert Any to Cool where appropriate
 * Range
-* &block.count and &block.arity are horribly expensive (and shouldn't be)
+* &block.count and &block.arity are horribly expensive (and shouldn't be) (jnthn)
 
 Done:
 * -list assignment-, done (Pm)
