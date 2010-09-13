@@ -1,0 +1,23 @@
+Rakudo * will be a distribution release rather than just a compiler release. This means that it's not just the Rakudo compiler that goes in, but also a bunch of other auxiliary pieces that will make it easier for people to pick up and start hacking with. This page is where we'll collect together our plans for what's going into Rakudo *. 
+
+<b>Note:</b> Feel free to edit this. It's very provisional, but will get less so.
+
+h2. Rakudo
+
+Of course, a copy of the Rakudo compiler will be in the release. It may be one of the monthly releases, or it may just be a particular git revision that we are comfortable works with all the other things in the distribution. It must build against a Parrot monthly, however.
+
+h2. Proto
+
+The module installation/update tool.
+
+h2. Blizkost
+
+We should include Blizkost in Rakudo *, to allow access to as many Perl 5 modules as it is capable of providing access to at the time of release.
+
+h2. Modules
+
+The following modules will be included in Rakudo * without needing any installation through proto. They should, however, be unpalatable to later versions using proto, if that's at all possible to arrange.
+
+* Zavolaj
+* FakeDBI
+* Add more here! :-)
