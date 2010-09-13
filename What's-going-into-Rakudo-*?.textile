@@ -26,6 +26,7 @@ The following modules will be included in Rakudo * without needing any installat
 * Math::RungeKutta
 * Math::Model
 * Algorithm::Viterbi
+* Form
 * Add more here :-)
 
 h2. Editor Support
