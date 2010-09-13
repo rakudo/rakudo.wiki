@@ -2,6 +2,7 @@ Starting some common modules from Perl 5 in Perl 6 is a great way to get some tr
 
 * File::Spec
 * File::Find
+* File::Temp
 * Term::ANSIColor
 
 Many Perl 5 modules have already been started at http://perlcabal.org/svn/pugs/browse/ext
