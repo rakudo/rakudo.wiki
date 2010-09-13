@@ -65,7 +65,7 @@ After squashing everything into one commit email a patch to rt.
 </code>
 </pre>
 
-That will generate a single patch from the last commit you made (if you squashed that will be everything).  Email that to "rakudobug@perl.org":mailto:rakudobug@perl.org.
+That will generate a single patch from the last commit you made (if you squashed that will be everything).  Email that to "rakudobug@perl.org":mailto:rakudobug@perl.org.  Don't forget to put "[PATCH]" in the subject line so the committers know it's a patch request.
 
 
 -Go to your branch on github and ask for a pull request  (it should be a button near the top) from rakudo-
