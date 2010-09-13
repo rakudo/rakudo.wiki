@@ -5,7 +5,6 @@ To Do:
 * slices (Pm)
 * whatever indices
 * grammars (Pm)
-* initialize declarations to correct type object (my XYZ $foo)  (jnthn)
 * correct parameterized Role bug (closure clone) (jnthn)
 * convert Any to Cool where appropriate
 * Range
@@ -14,3 +13,4 @@ To Do:
 Done:
 * -list assignment-, done (Pm)
 * -refactor signature variable declarations-, done (jnthn)
+* -initialize declarations to correct type object- (my XYZ $foo)  (jnthn)
