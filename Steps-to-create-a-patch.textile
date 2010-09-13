@@ -36,3 +36,5 @@ How to create a patch for Rakudo via git if you aren't a committer
    * On http://github.com/[username]/rakudo find "all branches" and select your branch name to see what you pushed up
 
 6) Go to your branch that you pushed up and click "pull request" at the top and choose rakudo
+
+At least until the rakudo team gets everything working together, patches also need to be submitted to RT.
