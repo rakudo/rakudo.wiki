@@ -16,6 +16,7 @@ Discussion ideas:
 ** How do we re-work our pir::foo into portable things?
 * Providing rich, compile-time information in our syntax trees to enable optimizations, compile-time error detection and better error messages in general.
 * How to activate more lurkers
+* How to improve our documentation situation
 
 Hacking ideas:
 * Database access (DBDI or MiniDBI, or maybe converge them)
