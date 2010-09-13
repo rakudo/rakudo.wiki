@@ -29,7 +29,9 @@ The following modules will be included in Rakudo * without needing any installat
 * Form
 * Config::INI
 * DateTime::Utils
-* Add more here :-)
+* MIME::Base64
+* LWP::Simple
+* add more here :)
 
 h2. Editor Support
 
