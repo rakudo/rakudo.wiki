@@ -1,1 +1,9 @@
 Where to get and how to install perl 6 modules ?
+
+h1. Methods
+
+h2. Find a module (or set) on github & install manually
+
+h2. Use the handy tool 'proto'
+
+h2. Get modules from Pugs
