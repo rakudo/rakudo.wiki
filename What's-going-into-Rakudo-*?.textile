@@ -21,4 +21,8 @@ The following modules will be included in Rakudo * without needing any installat
 * Zavolaj
 * FakeDBI
 * HTTP::Daemon
-* Add more here! :-)
+* SVG
+* SVG::Plot
+* Math::RungeKutta
+* Math::Model
+* Add more here :-)
