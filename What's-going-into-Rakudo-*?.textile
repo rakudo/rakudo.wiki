@@ -28,6 +28,7 @@ The following modules will be included in Rakudo * without needing any installat
 * Algorithm::Viterbi
 * Form
 * Config::INI
+* DateTime::Utils
 * Add more here :-)
 
 h2. Editor Support
