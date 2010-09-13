@@ -14,3 +14,8 @@ mberends: ng: if "abcde" ~~ /b(.)d/ { say "ok " ~ $0 }
 Unable to parse blockoid, couldn't find final '}' at line 1
 
 colomon: Lots of stupid little math tests are failing because we cannot define constants yet (as far as I know), so no pi, i, or e.
+
+colomon: ng: (1..10).grep({say $_; 1;}).eager
+[12:31pm] p6eval: ng bb8057: OUTPUT«Mu()␤Mu()␤Mu()␤Mu()␤Mu()␤Mu()␤Mu()␤Mu()␤Mu()␤Mu()␤»
+
+colomon: sink context should be eager.
