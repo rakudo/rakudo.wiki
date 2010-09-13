@@ -12,8 +12,6 @@ The first time you do this you should make your own fork on github.com.
 
 Then after that you should use the following process for each feature that you implement.
 
-**Note**: I recommend not doing anything in the branch except your own work; which means no pulling from upstream.
-
 First make a new branch for the feature
 
 <pre>
@@ -41,7 +39,7 @@ Checkin code as often as you'd like
 </code>
 </pre>
 
-When you are done with the feature squash it all into one commit
+When you are done with the feature squash it all into one commit.  This is really the most complicated part.  You probably want top **pick** your first commit, **squash** your other commits, and remove the lines that are merges.  As long as the merges did not required manual editing this should be fine.  If they did require manual editing, and you made it through that, you know more than me :-)
 
 <pre>
 <code>
@@ -63,11 +61,12 @@ Go to your branch on github and ask for a pull request  (it should be a button n
 
 "http://github.com/frioux/rakudo/tree/array_pop_squash":http://github.com/frioux/rakudo/tree/array_pop_squash  (frioux is your username, and the last part is the remote name of your branch, hopefully the same as the local branch name)
 
-And that's basically it.  Between features it would be fine to do a pull so that you have the latest code.
+And that's basically it.  Feel free to do a pull whenever so that you have the latest code.
 
 <pre>
 <code>
   git pull origin master
+  git merge origin/master array_setting_pop_method
   git push frew_origin master
 </code>
 </pre>
