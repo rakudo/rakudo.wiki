@@ -1,3 +1,5 @@
+The hackathon takes places on 2010-08-03 at the venue, either lobby or first floor.
+
 Topics for discussion at YAPC::EU 2010:
 
 Discussion ideas:
