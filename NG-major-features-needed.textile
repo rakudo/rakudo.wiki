@@ -6,8 +6,8 @@ To Do:
 * whatever indices
 * grammars (Pm)
 * initialize declarations to correct type object (my XYZ $foo)  (jnthn)
-* refactor signature variable declarations
-* correct parameterized Role bug (closure clone)
+* refactor signature variable declarations (jnthn)
+* correct parameterized Role bug (closure clone) (jnthn)
 * convert Any to Cool where appropriate
 
 Done:
