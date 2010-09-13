@@ -19,7 +19,7 @@ These are some methods/functions that might be good candidates for migrating to 
 * Any.capitalize (RT #64060)
 * Any.chop (RT #63796)
 * Any.chomp
-* Any.trim
+* Any.trim (RT #64096)
 * Any.lc (RT #64020)
 * Any.lcfirst (RT #63796)
 * Any.uc (RT #?????)
