@@ -12,3 +12,5 @@ colomon: ng: my @a; @a.push: "a";
 
 mberends: ng: if "abcde" ~~ /b(.)d/ { say "ok " ~ $0 }
 Unable to parse blockoid, couldn't find final '}' at line 1
+
+colomon: Lots of stupid little math tests are failing because we cannot define constants yet (as far as I know), so no pi, i, or e.
