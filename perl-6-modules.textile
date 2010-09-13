@@ -3,15 +3,19 @@ Where to get and how to install perl 6 modules ?
 h1. Methods of Search & Install
 
 h2. Find a module (or set) on github & install manually
+
 Search for "perl6" on github - or see projects.list at http://github.com/masak/proto/tree/master
 
 h2. Use the handy tool 'proto'
+
 See http://github.com/masak/proto/tree/master
 
 h2. Get modules from Pugs
+
 (these are not tested under Rakudo) http://svn.pugscode.org/pugs/ext/
 
 h1. Managing modules on disk
 
 h1. Managing access to modules
+
 See PERL6LIB environment variable.
