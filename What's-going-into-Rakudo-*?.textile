@@ -25,6 +25,7 @@ The following modules will be included in Rakudo * without needing any installat
 * SVG::Plot
 * Math::RungeKutta
 * Math::Model
+* Algorithm::Viterbi
 * Add more here :-)
 
 h2. Editor Support
