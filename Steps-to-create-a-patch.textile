@@ -14,8 +14,7 @@ How to create a patch for Rakudo via git if you aren't a committer
 
 2) make a branch of your fork
 
-   * git branch [branch-name]
-   * git checkout [branch-name]
+   * git checkout -b [branch-name]
 
 3) do work and commit
 
