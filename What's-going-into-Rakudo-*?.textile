@@ -27,6 +27,7 @@ The following modules will be included in Rakudo * without needing any installat
 * Math::Model
 * Algorithm::Viterbi
 * Form
+* Config::INI
 * Add more here :-)
 
 h2. Editor Support
