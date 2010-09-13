@@ -8,7 +8,7 @@ To Do:
 * initialize declarations to correct type object (my XYZ $foo)  (jnthn)
 * refactor signature variable declarations
 * correct parameterized Role bug (closure clone)
-
+* convert Any to Cool where appropriate
 
 Done:
 * -list assignment-, done (Pm)
