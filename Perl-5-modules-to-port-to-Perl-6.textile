@@ -1,0 +1,5 @@
+Starting some common modules from Perl 5 in Perl 6 is a great way to get some traction.  Here are some ideas:
+
+* File::Spec
+* File::Find
+* Term::ANSIColor
