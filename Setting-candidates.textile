@@ -15,7 +15,7 @@ These are some methods/functions that might be good candidates for migrating to 
 * Any.chr
 * Any.unpolar
 * Any.polar
-* Any.rand
+* Any.rand (RT #64108)
 * Any.capitalize (RT #64060)
 * Any.chop (RT #63796)
 * Any.chomp
