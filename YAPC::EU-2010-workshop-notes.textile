@@ -23,3 +23,4 @@ Hacking ideas:
 * Module infrastructure hacking (might have the advantage of offering some Perl 5 tasks, so that mostly uninitiated but willing perl 5 hackers
 can help
 * semi-guided core hacking
+* get m// right, and :i and :s modifiers for m//, rx// and g//
