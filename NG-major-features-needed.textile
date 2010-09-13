@@ -6,7 +6,7 @@ To Do:
 * whatever indices
 * grammars
 * initialize declarations to correct type object (my XYZ $foo)  (jnthn)
-* refactor signature handling
+* refactor signature variable declarations
 * correct parameterized Role bug (closure clone)
 
 
