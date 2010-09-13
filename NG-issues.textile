@@ -9,6 +9,7 @@ colomon: ng: my $a; say $a ~ "hello"
 
 colomon: ng: my @a; @a.push: "a";
 [11:14am] p6eval: ng 46e2ef: OUTPUT«Null PMC access in get_integer()␤current instr.: 'perl6;Seq;elems' pc 268002 (src/gen/core.pir:24115)␤
+Fixed!
 
 mberends: ng: if "abcde" ~~ /b(.)d/ { say "ok " ~ $0 }
 Unable to parse blockoid, couldn't find final '}' at line 1
