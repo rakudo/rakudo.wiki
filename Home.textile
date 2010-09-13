@@ -7,3 +7,7 @@ Moritz Lenz posted a "nice, simple guide":http://perlgeek.de/blog-en/perl-6/wher
 to getting started with git+rakudo
 
 [[Steps to create a patch]]
+
+"Rakudo blogs/news":http://rakudo.org
+
+"Official Perl 6 wiki":http://www.perlfoundation.org/perl6/index.cgi
