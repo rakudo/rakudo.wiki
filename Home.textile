@@ -6,4 +6,4 @@ that runs on the "Parrot virtual machine":http://parrot.org/
 Moritz Lenz posted a "nice, simple guide":http://perlgeek.de/blog-en/perl-6/where-rakudo-lives.writeback
 to getting started with git+rakudo
 
-[[Steps to creating a patch]]
+[[Steps to create a patch]]
