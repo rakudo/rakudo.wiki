@@ -1,1 +1,5 @@
+(On this page we're trying to visualize and draft what we want the release announcement for Rakudo 1.0 to look like, whenever it actually comes out.  Feel free to add your thoughts.)
+
+----
+
 The Rakudo development team is proud to announce a future release of Rakudo 1.0: a useful, working subset of Perl 6.  Contents and Release Date TBD.
