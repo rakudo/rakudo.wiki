@@ -15,3 +15,13 @@ These are some methods/functions that might be good candidates for migrating to 
 * Any.unpolar
 * Any.polar
 * Any.rand
+* Any.capitalize
+* Any.chop
+* Any.chomp
+* Any.trim
+* Any.lc
+* Any.lcfirst
+* Any.uc
+* Any.ucfirst
+* Any.fmt
+* Any.ord
