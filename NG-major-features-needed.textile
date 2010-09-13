@@ -9,6 +9,7 @@ To Do:
 * refactor signature variable declarations (jnthn)
 * correct parameterized Role bug (closure clone) (jnthn)
 * convert Any to Cool where appropriate
+* Range
 
 Done:
 * -list assignment-, done (Pm)
