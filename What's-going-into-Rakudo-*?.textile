@@ -26,3 +26,11 @@ The following modules will be included in Rakudo * without needing any installat
 * Math::RungeKutta
 * Math::Model
 * Add more here :-)
+
+h2. Editor Support
+
+* perl6.vim
+
+h2. Documentation
+
+* A PDF of the Perl 6 book
