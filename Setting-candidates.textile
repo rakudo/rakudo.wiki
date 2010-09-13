@@ -16,7 +16,7 @@ These are some methods/functions that might be good candidates for migrating to 
 * Any.unpolar
 * Any.polar
 * Any.rand
-* Any.capitalize
+* Any.capitalize (RT #64060)
 * Any.chop (RT #63796)
 * Any.chomp
 * Any.trim
