@@ -19,7 +19,7 @@ h2. Modules
 The following modules will be included in Rakudo * without needing any installation through proto. They should, however, be unpalatable to later versions using proto, if that's at all possible to arrange.
 
 * Zavolaj
-* FakeDBI
+* MiniDBI
 * HTTP::Daemon
 * SVG
 * SVG::Plot
