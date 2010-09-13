@@ -1,0 +1,17 @@
+These are some methods/functions that might be good candidates for migrating to the core setting.  If you implement or work on one of these, please attach the RT # to this list (create an RT for the patch as needed).
+
+* List.perl   (RT #63724)
+* Any.floor
+* Any.ceiling
+* Any.round
+* Any.sign
+* Any.exp
+* Any.log10
+* Any.truncate
+* Any.int
+* Any.sqrt
+* Any.abs
+* Any.chr
+* Any.unpolar
+* Any.polar
+* Any.rand
