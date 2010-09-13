@@ -25,7 +25,9 @@ How to create a patch for Rakudo via git if you aren't a committer
    * git add [name-of-file(s) you changed]
    * git commit
 
-4) push the new branch to github.com
+4) run git rebase -i and squash into one commit
+
+5) push the new branch to github.com
 
    * git push origin [branch-name]:[remote-branch-name]
      where you probably want the remote branch name to be the same
@@ -33,17 +35,4 @@ How to create a patch for Rakudo via git if you aren't a committer
    * after that, you can just "git push" subsequent commits
    * On http://github.com/[username]/rakudo find "all branches" and select your branch name to see what you pushed up
 
-5) later, pull more changes from upstream
-
-   * git pull upstream master
-
-if changes upstream conflict, you may need to rebase (and manually merge):
-
-   * git pull --rebase upstream master
-   * git pull --rebase origin [branch-name]
-
-if merge conflicts persist, you will need to resolve it manually:
-
-   * git rebase --skip
-   * git pull upstream <file>
-   * edit file or manually merge your fixes into it
+6) Go to your branch that you pushed up and click "pull request" at the top and choose rakudo
