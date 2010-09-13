@@ -1,9 +1,9 @@
 These are some methods/functions that might be good candidates for migrating to the core setting.  If you implement or work on one of these, please attach the RT # to this list (create an RT for the patch as needed).
 
 * List.perl   (RT #63724)
-* Any.floor (RT #63874)
-* Any.ceiling (RT #63874)
-* Any.round (RT #63874)
+* Any.floor (RT #63874) (Inline PIR version in RT #64020)
+* Any.ceiling (RT #63874) (Inline PIR version in RT #64020)
+* Any.round (RT #63874) (Inline PIR version in RT #64020)
 * Any.sign (RT #63874)
 * Any.exp
 * Any.log10
@@ -19,7 +19,7 @@ These are some methods/functions that might be good candidates for migrating to 
 * Any.chop (RT #63796)
 * Any.chomp
 * Any.trim
-* Any.lc
+* Any.lc (RT #64020)
 * Any.lcfirst (RT #63796)
 * Any.uc
 * Any.ucfirst (RT #63796)
