@@ -12,4 +12,4 @@ The "steps for building rakudo":http://rakudo.org/how-to-get-rakudo page now liv
 
 [[Rakudo 1.0 Release Announcement Draft]]
 
-[[Rakudo * Contents]]
+[[What's going into Rakudo *?]]
