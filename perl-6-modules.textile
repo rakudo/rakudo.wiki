@@ -14,8 +14,10 @@ h2. Get modules from Pugs
 
 (these are not tested under Rakudo) http://svn.pugscode.org/pugs/ext/
 
-h1. Managing modules on disk
+h1. Management
 
-h1. Managing access to modules
+h2. Modules on disk
+
+h2. Access to modules
 
 See PERL6LIB environment variable.
