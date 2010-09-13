@@ -57,9 +57,20 @@ Push to your repo
 </code>
 </pre>
 
-Go to your branch on github and ask for a pull request  (it should be a button near the top) from rakudo
+After squashing everything into one commit email a patch to rt.
 
-"http://github.com/frioux/rakudo/tree/array_pop_squash":http://github.com/frioux/rakudo/tree/array_pop_squash  (frioux is your username, and the last part is the remote name of your branch, hopefully the same as the local branch name)
+<pre>
+<code>
+  git format-patch -1
+</code>
+</pre>
+
+That will generate a single patch from the last commit you made (if you squashed that will be everything).  Email that to "rakudobug@perl.org":mailto:rakudobug@perl.org.
+
+
+-Go to your branch on github and ask for a pull request  (it should be a button near the top) from rakudo-
+
+-"http://github.com/frioux/rakudo/tree/array_pop_squash":http://github.com/frioux/rakudo/tree/array_pop_squash  (frioux is your username, and the last part is the remote name of your branch, hopefully the same as the local branch name)-
 
 And that's basically it.  Feel free to do a pull whenever so that you have the latest code.
 
