@@ -61,7 +61,7 @@ After squashing everything into one commit email a patch to rt.
 
 <pre>
 <code>
-  git format-patch -1
+  git diff master > pop-perl6.patch
 </code>
 </pre>
 
