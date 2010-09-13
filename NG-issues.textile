@@ -3,3 +3,8 @@ colomon: ng: my $a = 3/2; say "$a ";
 colomon: ng: my $a = 3/2; say " $a";
 [11:09am] p6eval: ng 46e2ef: OUTPUT« 1.5␤»
 
+colomon: ng: my $a; say $a ~ "hello"
+[11:13am] p6eval: ng 46e2ef: OUTPUT«Mu()hello␤»
+
+
+
