@@ -39,7 +39,7 @@ Checkin code as often as you'd like
 </code>
 </pre>
 
-When you are done with the feature squash it all into one commit.  This is really the most complicated part.  You probably want top **pick** your first commit, **squash** your other commits, and remove the lines that are merges.  As long as the merges did not required manual editing this should be fine.  If they did require manual editing, and you made it through that, you know more than me :-)
+When you are done with the feature squash it all into one commit.  This is really the most complicated part.  You probably want to **pick** your first commit, **squash** your other commits, and remove the lines that are merges.  As long as the merges did not require manual editing this should be fine.  If they did require manual editing, and you made it through that, you know more than me :-)
 
 <pre>
 <code>
