@@ -18,5 +18,6 @@ colomon: Lots of stupid little math tests are failing because we cannot define c
 
 colomon: ng: (1..10).grep({say $_; 1;}).eager
 [12:31pm] p6eval: ng bb8057: OUTPUT«Mu()␤Mu()␤Mu()␤Mu()␤Mu()␤Mu()␤Mu()␤Mu()␤Mu()␤Mu()␤»
+Fixed!
 
 colomon: sink context should be eager.
