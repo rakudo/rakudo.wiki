@@ -1,4 +1,7 @@
-Welcome to the rakudo wiki!
+Rakudo is an implementation of
+"Perl 6":http://feather.perl6.nl/syn/
+that runs on the "Parrot virtual machine":http://parrot.org/
+
 
 Moritz Lenz posted a "nice, simple guide":http://perlgeek.de/blog-en/perl-6/where-rakudo-lives.writeback
 to getting started with git+rakudo
