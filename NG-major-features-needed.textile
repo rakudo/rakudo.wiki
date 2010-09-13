@@ -13,4 +13,4 @@ To Do:
 Done:
 * -list assignment-, done (Pm)
 * -refactor signature variable declarations-, done (jnthn)
-* -initialize declarations to correct type object- (my XYZ $foo)  (jnthn)
+* -initialize declarations to correct type object (my XYZ $foo)-, done  (jnthn)
