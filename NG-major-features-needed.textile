@@ -4,3 +4,5 @@ This is a list of "big things" that we need to make work in the Rakudo ng branch
 * hash assignment
 * slices
 * whatever indices
+* grammars
+* initialize declarations to correct type object
