@@ -9,6 +9,7 @@ These are some methods/functions that might be good candidates for migrating to 
 * Any.log10
 * Any.truncate
 * Any.int
+* Any.roots
 * Any.sqrt
 * Any.abs (RT #63874)
 * Any.chr
