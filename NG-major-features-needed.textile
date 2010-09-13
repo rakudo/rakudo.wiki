@@ -2,9 +2,9 @@ This is a list of "big things" that we need to make work in the Rakudo ng branch
 
 To Do:
 * hash assignment
-* slices
+* slices (Pm)
 * whatever indices
-* grammars
+* grammars (Pm)
 * initialize declarations to correct type object (my XYZ $foo)  (jnthn)
 * refactor signature variable declarations
 * correct parameterized Role bug (closure clone)
