@@ -8,7 +8,9 @@ Of course, a copy of the Rakudo compiler will be in the release. It may be one o
 
 h2. Installer
 
-There will be a tool to automate as much as possible of the configuration, compiling and installing of Rakudo and Parrot. Most of this code can be extracted from the bootstrap portion of proto. Another tool will install, update or remove Perl 6 modules. Again, the proto project has code that is almost complete for such operations. The proto developers prefer that proto not be used in its entirety, because it was designed to have only a short life, in other words, there should be a better design.
+There will be a tool to automate as much as possible of the configuration, compiling and installing of Rakudo and Parrot. Most of this code can be extracted from the bootstrap portion of "proto":https://github.com/masak/proto/. The proto developers prefer that proto not be used in its entirety, because it was designed to have only a short life, in other words, there should be a better design.
+
+Another tool will install, update or remove Perl 6 modules. The "Panda":https://github.com/tadzik/panda project has code that is almost complete for such operations.
 
 h2. Blizkost
 
@@ -16,7 +18,7 @@ We should include Blizkost in Rakudo *, to allow access to as many Perl 5 module
 
 h2. Modules
 
-The following modules will be included in Rakudo * without needing any installation through proto. They should, however, be unpalatable to later versions using proto, if that's at all possible to arrange.
+The following modules will be included in Rakudo * without needing any installation through Panda. They should, however, be unpalatable to later versions using Panda, if that's at all possible to arrange.
 
 * Zavolaj
 * MiniDBI
