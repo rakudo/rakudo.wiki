@@ -1,1 +1,0 @@
- Crave freelancer Christopher MacManus is now investing his energy writing for CNET just after covering the Sony brand on various Web sites of his own for nearly a .decade In his free time, he enjoys cycling, FPS gaming, and his miniature Australian shepherd. Christopher is a member of your CNET Blog Network and is not an employee of CBS Interactive. E-mail 
