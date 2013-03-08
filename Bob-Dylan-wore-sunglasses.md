@@ -1,3 +1,0 @@
-Bob Dylan wore sunglasses whilst being awarded the Presidential Medal of Freedom by President Obama Tuesday evening.
-The singer-songwriter known for his early radical political views looked stoic and unaffected throughout the ceremony, which bestowed the highest civilian honor given in the United States for "meritorious contributions to the national interest" in the country or the planet. When his name was called, Obama had to catch Bob's attention before bringing him on the stage.
-103. Lots of of Dylan's supporters began speculating what must be going through the 71-year-old's mind even though posin
