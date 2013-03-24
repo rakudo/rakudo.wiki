@@ -6,7 +6,7 @@ This is a list of past and present use of Rakudo in 'real-world' situations. Fee
 * __Description:__ module build automation
 * __Author:__ [gerdr](https://github.com/gerdr)
 * __Link:__ https://gist.github.com/gerdr/2891292
-* __Status:__ FAIL
+* __Status:__ DEAD
 
 Killed by startup time due to slow parsing stage.
 
