@@ -18,7 +18,7 @@ Killed by startup time due to slow parsing stage.
 * **Link:** https://github.com/gerdr/m42
 * **Status:** ONGOING
 
-Runtime performance is 'good enough' right now, but there are [issues with precompilation](https://gist.github.com/gerdr/5106672). See [my take on Rakudo's production-readiness](https://gist.github.com/gerdr/5107342) based on this experience.
+Runtime performance is 'good enough' right now, but there are [issues with precompilation](https://rt.perl.org/rt3/Public/Bug/Display.html?id=117117). See [my take on Rakudo's production-readiness](https://gist.github.com/gerdr/5107342) based on this experience.
 
 ---
 
