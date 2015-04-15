@@ -4,15 +4,13 @@ h1. Methods of Search & Install
 
 h2. Find a module (or set) on github & install manually
 
-Search for "perl6" on github - or see projects.list at http://github.com/masak/proto/tree/master
+Search for "perl6" on github - or see projects.list at:
+http://github.com/masak/proto/tree/master
+http://modules.perl6.org/
 
-h2. Use the handy tool 'proto'
+h2. Use the handy tool 'panda'
 
-See http://github.com/masak/proto/tree/master
-
-h2. Get modules from Pugs
-
-(these are not tested under Rakudo) http://svn.pugscode.org/pugs/ext/
+See https://github.com/tadzik/panda/
 
 h1. Management
 
