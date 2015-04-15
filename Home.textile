@@ -1,6 +1,6 @@
 Rakudo is an implementation of
-"Perl 6":http://feather.perl6.nl/syn/
-that runs on the "Parrot virtual machine":http://parrot.org/
+"Perl 6":http://design.perl6.org/
+that runs on the "Moar virtual machine":http://moarvm.com/ as well as the JVM
 
 The "steps for building rakudo":http://rakudo.org/how-to-get-rakudo page now lives on rakudo.org.
 
@@ -8,7 +8,7 @@ The "steps for building rakudo":http://rakudo.org/how-to-get-rakudo page now liv
 
 "Rakudo blogs/news":http://rakudo.org
 
-"Official Perl 6 wiki":http://www.perlfoundation.org/perl6/index.cgi
+"Official Perl 6 wiki":http://www.perlfoundation.org/perl6/
 
 [[Rakudo 1.0 Release Announcement Draft]]
 
