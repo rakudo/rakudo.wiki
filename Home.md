@@ -12,5 +12,5 @@ The [steps for building rakudo](http://rakudo.org/how-to-get-rakudo) page now li
 
 [[Rakudo 1.0 Release Announcement Draft]]
 
-[[What’s going into Rakudo Star]]
+[[What's going into Rakudo Star]]
 
