@@ -4,7 +4,7 @@ that runs on the [Moar virtual machine](http://moarvm.com/) as well as the JVM
 
 * [Get Rakudo Perl 6](http://rakudo.org/how-to-get-rakudo)
 
-* [[Steps to create a patch]]
+* [Dealing with Rakudo's Ticketing system(s)](rt-introduction)
 
 * [Rakudo blogs/news](http://rakudo.org)
 
