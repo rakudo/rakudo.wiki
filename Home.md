@@ -7,7 +7,3 @@ The [steps for building rakudo](http://rakudo.org/how-to-get-rakudo) page now li
 [[Steps to create a patch]]
 
 [Rakudo blogs/news](http://rakudo.org)
-
-## Archived/Old
-
-[Old Perl 6 Perl Foundation wiki](http://www.perlfoundation.org/perl6/)
