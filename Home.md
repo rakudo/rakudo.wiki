@@ -8,9 +8,10 @@ The [steps for building rakudo](http://rakudo.org/how-to-get-rakudo) page now li
 
 [Rakudo blogs/news](http://rakudo.org)
 
-[Official Perl 6 wiki](http://www.perlfoundation.org/perl6/)
-
 [[Rakudo 1.0 Release Announcement Draft]]
 
 [[What's going into Rakudo Star]]
 
+## Archived/Old
+
+[Old Perl 6 Perl Foundation wiki](http://www.perlfoundation.org/perl6/)
