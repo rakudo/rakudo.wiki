@@ -1,5 +1,5 @@
 ## [Home](Home)
 
-## [Rakudo's Bug Tracker](rt-introduction)
+## [Contributing](contrib-introduction)
 
-## Contributing(contrib-introduction)
+## [Rakudo's Bug Tracker](rt-introduction)
