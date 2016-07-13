@@ -1,6 +1,6 @@
-## [Home](Home)
+### [Home](Home)
 
-## Ticket Topics
+### Ticket Topics
 * [Introduction](rt-introduction)
 * [Basics](rt-basics)
 * [Contributing](rt-contributing)
