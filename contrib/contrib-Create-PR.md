@@ -1,17 +1,17 @@
 How to create a patch for Rakudo via git if you aren’t a committer
 
 1. make your own fork on github.com
-
-* go to github.com
-* create a new account for yourself (follow their instructions to add your SSH key)
-* go to http://github.com/rakudo/rakudo/
-* click “fork”
-* at your command line, make a checkout (replace “[username]” with your github.com user name); add the original project as “upstream”
-```
-    git clone git@github.com:[username]/rakudo.git
-    cd rakudo
-    git remote add upstream git://github.com/rakudo/rakudo.git
-```
+    * go to github.com
+    * create a new account for yourself (follow their instructions to add your SSH key)
+    * go to http://github.com/rakudo/rakudo/
+    * click “fork”
+    * at your command line, make a checkout (replace “[username]” with your github.com user name); add the original project as “upstream”
+        
+        ```
+        git clone git@github.com:[username]/rakudo.git
+        cd rakudo
+        git remote add upstream git://github.com/rakudo/rakudo.git
+        ```
 
 2. make a branch of your fork from your copy of nom. Do this once for every ticket or issue you're working on. This will help keep the PRs separated.
 
