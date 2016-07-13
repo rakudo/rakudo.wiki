@@ -8,14 +8,14 @@ How to create a patch for Rakudo via git if you aren’t a committer
 * click “fork”
 * at your command line, make a checkout (replace “[username]” with your github.com user name); add the original project as “upstream”
 
-`git clone git@github.com:[username]/rakudo.git`
-`cd rakudo`
-`git remote add upstream git://github.com/rakudo/rakudo.git`
+    git clone git@github.com:[username]/rakudo.git
+    cd rakudo
+    git remote add upstream git://github.com/rakudo/rakudo.git
 
 2. make a branch of your fork from your copy of nom. Do this once for every ticket or issue you're working on. This will help keep the PRs separated.
 
-`git checkout nom`
-`git checkout -b [branch-name]`
+    git checkout nom
+    git checkout -b [branch-name]
 
 3. do work and commit
 
@@ -31,7 +31,7 @@ Repeat as necessary.
 
 5. push the new branch to github.com
 
-`git push origin [branch-name]:[remote-branch-name]`
+    git push origin [branch-name]:[remote-branch-name]
 
 6. Additional work before the PR is accepted can be committed and pushed. (and squashed and force-pushed; if you're the only one working in your fork, the force-push to clean up history in your branch is fine)
 
