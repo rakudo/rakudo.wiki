@@ -1,5 +1,7 @@
 ### [Home](Home)
 
+### [Bug Tracker](rt-introduction)
+
 ### Contributing topics
 
 * [Introduction](contrib-introduction)
