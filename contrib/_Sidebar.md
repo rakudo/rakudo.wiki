@@ -1,6 +1,6 @@
 ### [Home](Home)
 
-### Ticket Topics
-* [Introduction](rt-introduction)
-* [Basics](rt-basics)
-* [Contributing](rt-contributing)
+### Contributing topics
+
+* [Introduction](contrib-introduction)
+* [How to Create a PR](contrib-Create-PR)
