@@ -15,28 +15,28 @@ How to create a patch for Rakudo via git if you aren’t a committer
 
 2. make a branch of your fork from your copy of nom. Do this once for every ticket or issue you're working on. This will help keep the PRs separated.
 
-```
-    git checkout nom
-    git checkout -b [branch-name]
-```
+    ```
+        git checkout nom
+        git checkout -b [branch-name]
+    ```
 
 3. do work and commit
 
-* hack, hack, hack
-* git status
-* git diff
-* git add [name-of-file(s) you changed]
-* git commit
+    * hack, hack, hack
+    * git status
+    * git diff
+    * git add [name-of-file(s) you changed]
+    * git commit
 
-Repeat as necessary.
+    Repeat as necessary.
 
 4. Once you're ready for others to work with your commit, you can run `git rebase -i` and squash into one commit (or at least a reasonable number of well separated commits)
 
 5. push the new branch to github.com
 
-```
+    ```
     git push origin [branch-name]:[remote-branch-name]
-```
+    ```
 
 6. Additional work before the PR is accepted can be committed and pushed. (and squashed and force-pushed; if you're the only one working in your fork, the force-push to clean up history in your branch is fine)
 
