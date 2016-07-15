@@ -6,3 +6,4 @@
 
 * [Introduction](contrib-introduction)
 * [How to Create a PR](contrib-Create-PR)
+* [Monetary Donations](contrib-financially)
