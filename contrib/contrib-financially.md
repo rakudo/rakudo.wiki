@@ -8,6 +8,6 @@ so we can keep the incoming grant requests funded; it will
 definitely be helpful to have someone be able to work on Rakudo as their
 primary job.
 
-The Perl Foundation via [donor.com](https://secure.donor.com/pf012/give), 
+The Perl Foundation accepts donations online via [donor.com](https://secure.donor.com/pf012/give), 
 or via a variety of other methods (including Paypal) on [their site](https://donate.perlfoundation.org/). Be sure to selec the Perl 6 Development Fund or mention it when
 submitting your information. Thanks!
