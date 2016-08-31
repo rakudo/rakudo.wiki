@@ -80,3 +80,10 @@ To report issues with the underlying VM, MoarVM, please use
 [MoarVM github issues](https://github.com/MoarVM/MoarVM/issues)
 
 It's unlikely that an end user will report issues at this level.
+
+## Other Repos
+
+Note that there is also https://github.com/perl6/specs/issues - these are
+tied to the historical documents, the synopses, but due to the naming, some
+tickets intended for roast are in this queue instead. Please don't open new
+tickets here, use roast.
