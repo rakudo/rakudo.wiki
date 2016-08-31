@@ -25,7 +25,7 @@ you were trying to build.
 # Community Feedback
 
 You can always join us on #perl6 on freenode to discuss the issue before
-submitting the issue.
+submitting it.
 
 # Ticketing Systems
 
