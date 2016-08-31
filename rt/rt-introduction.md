@@ -19,6 +19,9 @@ please use the RT instance at  http://rt.perl.org/'s perl6 queue.
 To open a ticket, no account is required; you can email to rakudobug at
 perl.org.
 
+If you want to view existing tickets, you can use the links available
+at http://rakudo.org/tickets to provide a pre-selected set of RTs.
+
 # Issues with the Rakudo Star Distribution
 
 If the issue is with the compiler, use RT, as above. If the issue is with
