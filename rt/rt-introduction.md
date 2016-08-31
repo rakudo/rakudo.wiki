@@ -1,8 +1,50 @@
 If you have an issue with Rakudo Perl 6, it's important to know which
-ticketing system you need to interact with.
+ticketing system you need to interact with. Rakudo is not a monolithic
+project, and the ticketing systems are both tied to individual components
+and also have some historic quirks.
 
-The primary ticketing system for Perl 6 is RT; to open a ticket about
-issues with the perl6 executable, send an email to rakudobug at perl.org.
+The most important note about filing bugs: If you have an issue with
+Rakudo Perl 6, please file a ticket; if it turns out to be in the
+wrong system, we'll still address it, but we may move the
+ticket around before we do. Additionally, we understand it may not be
+obvious before
+someone looks at the ticket if it's an issue with the compiler or the
+language spec. So, it's OK if you file the ticket against the
+compiler, and we'll sort it out.
+
+# Issues with the Rakudo Compiler
+
+If you encounter a bug in the Rakudo Perl 6 compiler (the 'perl6' executable),
+please use the RT instance at  http://rt.perl.org/'s perl6 queue.
+To open a ticket, no account is required; you can email to rakudobug at
+perl.org.
+
+# Issues with the Rakudo Star Distribution
+
+If the issue is with the compiler, use RT, as above. If the issue is with
+one of the bundled modules or panda, please report a ticket with the
+ticketing system for that module; See modules.perl6.org for links to
+projects' sites.
+
+# Issues with the Language
+
+Perl 6 is a specification, not just whatever the Rakudo compiler does. 
+If you have an issue with the specification of the language, or a
+suggestion or RFC for us to consider a change to, please file an issue
+with the specification, described by the test suite, at https://github.com/perl6/roast.
+
+# Issues with NQP
+
+Rakudo Perl 6's is implemented on Not Quite Perl; a subset of Perl 6 that
+targets multiple backends. If you can find an issue with the nqp
+executable, please open a ticket with this project at https://github.com/perl6/nqp
+
+# Issues with MoarVM
+
+MoarVM is one of the VMs that is targeted by NQP, and is currently the
+recommended and most fully featured backend.
 
 To report issues with the underlying VM, MoarVM, please use
 [MoarVM github issues](https://github.com/MoarVM/MoarVM/issues)
+
+It's unlikely that an end user will report issues at this level.
