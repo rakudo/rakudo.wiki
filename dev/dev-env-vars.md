@@ -1,1 +1,8 @@
-Placeholder to show Rakudo-specific environment variables
+The following environment variables can impact Rakudo's behavior:
+
+### RAKUDO_DEFAULT_READ_ELEMS
+### RAKUDO_DISABLE_MULTILINE
+### RAKUDO_EXCEPTIONS_HANDLER
+### RAKUDO_HIST
+### RAKUDO_LINE_EDITOR
+### RAKUDO_LOG_PRECOMP
