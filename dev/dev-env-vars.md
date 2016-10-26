@@ -1,3 +1,5 @@
+## Rakudo
+
 The following environment variables can impact Rakudo's behavior:
 
 ### RAKUDO_DEFAULT_READ_ELEMS
@@ -26,3 +28,26 @@ the recommendation message upon REPL startup.
 ### RAKUDO_LOG_PRECOMP
 
 If set to 1, diagnostic information about the precompilation process is emitted.
+
+## MoarVM
+
+If you're using the MoarVM backend for Rakudo, the following variables also have an impact:
+
+### MVM_SPESH_DISABLE           
+Disables all dynamic optimization
+### MVM_SPESH_NODELAY           
+Run dynamic optimization even for cold frames
+### MVM_SPESH_INLINE_DISABLE    
+Disables inlining
+### MVM_SPESH_OSR_DISABLE       
+Disables on-stack replacement
+### MVM_JIT_DISABLE             
+Disables JITting to machine code
+### MVM_SPESH_LOG               
+Specifies a dynamic optimizer log file
+### MVM_JIT_LOG                 
+Specifies a JIT-compiler log file
+### MVM_JIT_BYTECODE_DIR        
+Specifies a directory for JIT bytecode dumps
+### MVM_CROSS_THREAD_WRITE_LOG  
+Log unprotected cross-thread object writes to stderr
