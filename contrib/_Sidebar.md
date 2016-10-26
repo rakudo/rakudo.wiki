@@ -2,6 +2,8 @@
 
 ### [Bug Tracker](rt-introduction)
 
+### [Rakudo Users](dev-introduction)
+
 ### Contributing topics
 
 * [Introduction](contrib-introduction)
