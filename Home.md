@@ -1,6 +1,8 @@
 Rakudo is an implementation of
 [Perl 6](http://design.perl6.org/)
-that runs on the [Moar virtual machine](http://moarvm.com/) as well as the JVM
+that runs on the [Moar virtual machine](http://moarvm.com/) as well as the JVM.
+
+See also: [NQP wiki](https://github.com/perl6/nqp/wiki)
 
 # Users
 
