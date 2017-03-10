@@ -11,3 +11,5 @@ This page is an attempt to find the true meaning of ``is-lazy``. Eventually, thi
 | my $s =      gather for ^∞ { take $++ }; say $s.is-lazy  | False    |
 | my $s = lazy gather for ^∞ { take $++ }; say $s.is-lazy  | True     |
 | lines.is-lazy.say                                        | False    |
+|  ().roll(*).is-lazy.say                                  | False    |
+| (1).roll(*).is-lazy.say                                  | True     |
