@@ -1,12 +1,13 @@
 This page is an attempt to find the true meaning of ``is-lazy``. Eventually, this page will be moved somewhere else.
 
-|                Code                   | .is-lazy |
-|---------------------------------------|----------|
-| say (1..9999999999999).is-lazy        | False    |
-| say (1..∞).is-lazy                    | True     |
-| say (1...9999999999999).is-lazy       | False    |
-| say (1...∞).is-lazy                   | True     |
-| (-∞..42).is-lazy.say                  | True     |
-| (-∞...42).is-lazy.say                 | False    |
-| my $s =      gather for ^∞ { take $++ }; say $s.is-lazy | False |
-| my $s = lazy gather for ^∞ { take $++ }; say $s.is-lazy | True  |
+|                           Code                           | .is-lazy |
+|----------------------------------------------------------|----------|
+| say (1..9999999999999).is-lazy                           | False    |
+| say (1..∞).is-lazy                                       | True     |
+| say (1...9999999999999).is-lazy                          | False    |
+| say (1...∞).is-lazy                                      | True     |
+| (-∞..42).is-lazy.say                                     | True     |
+| (-∞...42).is-lazy.say                                    | False    |
+| my $s =      gather for ^∞ { take $++ }; say $s.is-lazy  | False    |
+| my $s = lazy gather for ^∞ { take $++ }; say $s.is-lazy  | True     |
+| lines.is-lazy.say                                        | False    |
