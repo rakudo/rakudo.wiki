@@ -1,6 +1,7 @@
 This page is an attempt to find the true meaning of ``is-lazy``. Eventually, this page will be moved somewhere else.
 
-Rule of thumb: if you stick ``lazy`` in front of anything, it will be lazy.
+* Rule of thumb №1: if you stick ``lazy`` in front of anything, it will be lazy.
+* Rule of thumb №2: sequences are not lazy unless the endpoint is ``+∞`` or ``*``
 
 |                             Code                             | .is-lazy |
 |--------------------------------------------------------------|----------|
