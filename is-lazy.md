@@ -1,5 +1,7 @@
 This page is an attempt to find the true meaning of ``is-lazy``. Eventually, this page will be moved somewhere else.
 
+Rule of thumb: if you stick ``lazy`` in front of anything, it will be lazy.
+
 |                           Code                           | .is-lazy |
 |----------------------------------------------------------|----------|
 | say (1..9999999999999).is-lazy                           | False    |
@@ -9,7 +11,6 @@ This page is an attempt to find the true meaning of ``is-lazy``. Eventually, thi
 | (-∞..42).is-lazy.say                                     | True     |
 | (-∞...42).is-lazy.say                                    | False    |
 | my $s =      gather for ^∞ { take $++ }; say $s.is-lazy  | False    |
-| my $s = lazy gather for ^∞ { take $++ }; say $s.is-lazy  | True     |
 | lines.is-lazy.say                                        | False    |
 |  ().roll(*).is-lazy.say                                  | False    |
 | (1).roll(*).is-lazy.say                                  | True     |
