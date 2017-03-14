@@ -90,7 +90,8 @@ Note that {{{U+2044 FRACTION SLASH [Sm] (⁄)}}} is also listed on this page bel
 {{{√}}}, {{{∛}}} and {{{∜}}}. Probably as prefix operators. Some argue that we should only add {{{√}}} given that square root is much more common. But if we are adding {{{√}}}, then we should add {{{∛}}} and {{{∜}}} for consistency.
 
 === ⁇ ‼ (DONE)
-(✓ in https://github.com/rakudo/rakudo/pull/1029)
+**✓ in https://github.com/rakudo/rakudo/pull/1029**
+
 {{{⁇ ‼}}} as a non-texas version of {{{?? !!}}}. Again, it is pretty simple.
 
 == Questionable things
