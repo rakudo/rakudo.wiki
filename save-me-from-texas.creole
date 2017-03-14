@@ -4,9 +4,19 @@
 
 Perhaps rakudo wiki is not the best place for this page to live. It will be moved elsewhere once a better home is found.
 
+----
+
 Perl 6 has support for various unicode characters (½ ¹ ∞ × ÷, see [[this link|https://doc.perl6.org/language/unicode_texas]] for a full list), but there are other things we can add. Here is a list of things to think about.
 
-The idea behind this page is to store **all** ideas. In other words, this page is not TODO list, but a blackboard for brainstorming.
+The idea behind this page is to store **all** ideas. In other words, this page is not a TODO list, but a blackboard for brainstorming.
+
+== Before we start
+To keep us all on the same page, here are some thing to note. **Good** reasons to add a Unicode operator are:
+
+# When an established math/compsci notation exists for a Perl 6 feature (and is represented in Unicode).\\
+Example: {{{×}}} for multiplication, {{{∞}}} for {{{Inf}}}, etc.
+# When a Perl 6 operator or syntax is basically ASCII art trying to paint a larger “glyph”, and there's a Unicode character for that exact glyph (not just //resembling// it, but specifically intended for it).\\
+Example: {{{→}}} for {{{->}}} ({{{->}}} is trying to paint a rightwards arrow, which is exactly what the Unicode char U+2192 RIGHTWARDS ARROW is for)
 
 == Things we probably want to add
 
@@ -16,8 +26,6 @@ This section has things that we might want to add (… maybe!).
 **✓ in [[https://github.com/rakudo/rakudo/pull/1032]]**
 
 These are more or less obvious and a lot of people have wondered why Perl 6 does not support them yet.
-
-Most probably we should, but there comes a good question – isn't it a bit too much? Well, most probably it's not.
 
 See also: https://irclog.perlgeek.de/perl6/2016-01-09#i_11859391
 
@@ -60,6 +68,15 @@ my %h = 42 => 62 # noo!
 my %h = 42 ⇒ 62 # yeaah!
 }}}
 
+=== ∕
+{{{∕}}} as an alternative to {{{/}}} and {{{÷}}}. Why? Because we already support {{{−}}}.
+
+{{{U+2215 DIVISION SLASH [Sm] (∕)}}}
+
+(And for those wondering: {{{U+2212 MINUS SIGN [Sm] (−)}}})
+
+Note that {{{U+2044 FRACTION SLASH [Sm] (⁄)}}} is also listed on this page below.
+
 === ¬ ∧ ∨ ⊻
 {{{
 ¬ for logical not
@@ -69,22 +86,20 @@ my %h = 42 ⇒ 62 # yeaah!
 }}}
 
 === √ ∛ ∜
-{{{√}}}, {{{∛}}} and {{{∜}}}. Probably as prefix operators. Some argue that we should only add {{{√}}} given that square root is much more common. I think that we should support all of them for consistency.
+{{{√}}}, {{{∛}}} and {{{∜}}}. Probably as prefix operators. Some argue that we should only add {{{√}}} given that square root is much more common. But if we are adding {{{√}}}, then we should add {{{∛}}} and {{{∜}}} for consistency.
 
 === ⁇ ‼ (DONE)
 (✓ in https://github.com/rakudo/rakudo/pull/1029)
 {{{⁇ ‼}}} as a non-texas version of {{{?? !!}}}. Again, it is pretty simple.
 
-=== ◹
+=== ◺
 Triangular reduce can have its own unicode character too.
 {{{
 .say for [\+] ^10
-.say for [◹+] ^10
+.say for [◺+] ^10
 }}}
-Other possible candidates:
-* ◿ – it looks more natural but it does not look like its ASCII variant
-* ◺ – does not demonstrate the meaning of triangular reduce (or maybe it does? This definitely looks like reduce)
-* ◥ – probably OK
+
+Other possible candidates: ◿, ◥, etc. (which one represents it the most?)
 
 == Questionable things
 
@@ -111,12 +126,16 @@ The problem is that both are not rendered very nicely by current fonts. {{{⩴}}
 }}}
 Good, but there is no corresponding non-texas version of {{{&&}}}. So I guess that there is no reason to add that right now.
 
+=== ∣ ∤
+```
+∣ for  %% (U+2223 DIVIDES [Sm] (∣))
+∤ for |%% (U+2224 DOES NOT DIVIDE [Sm] (∤))
+```
+The problem is obvious.
+If you can see the difference between {{{|}}} and {{{∣}}} right away, leave your name here (and also note what font you are using):
+* …
 === ⩵ ⩶
-Even though there are {{{⩵}}} and {{{⩶}}} characters, how are these supposed to look in a fixed-width font?
-
-Although we tend to push unicode adoption, I don't think there's a way to squeeze these things into a width of one character.
-
-In other words: it does not sound like a good idea.
+While {{{⩵}}} can possibly fit into the width of one character, {{{⩶}}} definitely won't. Normally, this kind of characters are full-width (they take double the size of a narrow character). Does it prevent us from adding it? Probably not, but it is something to think about.
 
 === Subscripts
 We already have superscripts {{{4² # Woohoo!}}}, but what about subscripts ({{{*₂}}})?
@@ -126,15 +145,15 @@ There are two options:
 * Subscripts could be allowed in variable names so that you can write {{{my $x₁ = 5}}}
 * Subscripts could act like array subscripts so that you can write {{{@x₁}}} which will be equivalent to {{{@x[1]}}}
 
-I vote for the second option, but there are some people who strongly want the first one (I just feel like the second one will be more common and more useful).
+@AlexDaniel insists on the second option, but most people strongly want the first one.
 
-If we go for the second one, then there are some other interesting possibilities:
+If we go for the second option, then there are some other interesting possibilities:
 * We can use low asterisk to act like a subscript whatever star: {{{@x⁎₋₁}}}
 * Or we can use {{{ₙ}}} as a last index of the array. Like: {{{@xₙ}}}. Perhaps this would make mathematicians happy.
 
-I'd say that in this case we should do both ⁎ and ₙ (because why not).
+Or we can support both ⁎ and ₙ (because why not).
 
-Another option is to use unicode subscripts as array subscripts if @ sigil is used, but allow subscripts in variable names that have $ sigil. This will probably make all of us happy (but it is going to be so weird…).
+Another option is to use unicode subscripts as array subscripts if @ sigil is used, but allow subscripts in variable names that have $ sigil. This will probably make all of us happy (but it is going to be so weird… what a horrible idea).
 
 === Whatever star
 The most problematic case was with the code like {{{(* * *)(4, 2)}}}.
@@ -150,7 +169,7 @@ There are several classes of proposed characters:
 * Other: ⍰ ⍣
 
 The problem with stars is that they perfectly represent the “star” part, but not so much the “whatever” part.
-Circles are just circles, they just don't have enough meaning in my opinion. ⍰ is an APL char, is it even appropriate to use it?
+Circles are just circles, they just don't have enough meaning in my opinion. ⍰ is an APL char, which we'd much rather leave alone.
 
 **There is one more thing:** besides Whatever ({{{*}}}) there is also HyperWhatever({{{**}}}) which perhaps should also get a unicode symbol.
 This means that not only we have to find one good single character, it would be better if we had a pair of similar characters (e.g. something like ★ and ☆ but better).
@@ -169,6 +188,13 @@ But of course there are many other operators that people use all the time. To so
 
 However, this has a limit of one character per operator, which means that in some cases you will be forced to fall back to Texas {{{[…]}}}.
 
+=== ∑ ∏
+A better idea for {{{[+]}}} and {{{[×]}}} is to add {{{∑}}} and {{{∏}}}.
+{{{
+∑ 1..10 == [+] 1..10 == 55
+∏ 1..10 == [×] 1..10 == 3628800
+}}}
+
 === ⇔
 {{{⇔}}} can be used as a spaceship operator ({{{<=>}}}). But there are other candidates as well:
 {{{
@@ -177,13 +203,6 @@ U+22DB  GREATER-THAN EQUAL TO OR LESS-THAN ⋛
 U+1F680 ROCKET                             🚀
 }}}
 The last one is a joke, of course.
-
-===  ∨ and ∧
-(suggested by teatime)
-{{{
-∨ for || (unicode character name LOGICAL OR)
-∧ for && (unicode character name LOGICAL AND)
-}}}
 
 === -->
 {{{
@@ -202,6 +221,11 @@ There is an idea that 🙼 (VERY HEAVY SOLIDUS) can produce a FatRat, as in:
 sub infix:<🙼> { FatRat.new: $^a, $^b }
 }}}
 
+=== ⁄
+{{{U+2044 FRACTION SLASH [Sm] (⁄)}}}
+
+We may want to support {{{⁄}}} in addition to {{{÷}}}, {{{/}}} and {{{∕}}}… but this one is a little bit special because it meant for creating fractions (like ⅔, but with any other numbers). What is supposed to happen if you have a variable in there?
+
 == 🆕 ideas!
 
 This section is for ideas that have no texas equivalents. That is, addition of these things will also require addition of texas versions.
@@ -215,3 +239,17 @@ say 5 ± 2      # OUTPUT: «3..7␤»
 say 4 ~~ 5 ± 2 # OUTPUT: «True␤»
 say 0 ~~ 5 ± 2 # OUTPUT: «False␤»
 }}}
+
+=== ⌊⌋ ⌈⌉
+{{{
+⌊…⌋ for floor(…)
+⌈…⌉ for ceil(…)
+}}}
+{{{
+U+230A LEFT FLOOR [Ps] (⌊)
+U+230B RIGHT FLOOR [Pe] (⌋)
+U+2308 LEFT CEILING [Ps] (⌈)
+U+2309 RIGHT CEILING [Pe] (⌉)
+}}}
+
+What would the texas variants for this be? {{{|_…_|}}} and {{{|^…^|}}}? These are probably better off without texas equivalents…
