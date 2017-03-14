@@ -11,7 +11,7 @@ Perl 6 has support for various unicode characters (½ ¹ ∞ × ÷, see [[this l
 The idea behind this page is to store **all** ideas. In other words, this page is not a TODO list, but a blackboard for brainstorming.
 
 == Before we start
-To keep us all on the same page, here are some thing to note. **Good** reasons to add a Unicode operator are:
+To keep us all on the same page, here are some things to note. **Good** reasons to add a Unicode operator are:
 
 # When an established math/compsci notation exists for a Perl 6 feature (and is represented in Unicode).\\
 Example: {{{×}}} for multiplication, {{{∞}}} for {{{Inf}}}, etc.
