@@ -215,12 +215,6 @@ The last one is a joke, of course.
 say 2‥5
 }}}
 
-=== 🙼
-There is an idea that 🙼 (VERY HEAVY SOLIDUS) can produce a FatRat, as in:
-{{{
-sub infix:<🙼> { FatRat.new: $^a, $^b }
-}}}
-
 === ⁄
 {{{U+2044 FRACTION SLASH [Sm] (⁄)}}}
 
@@ -253,3 +247,9 @@ U+2309 RIGHT CEILING [Pe] (⌉)
 }}}
 
 What would the texas variants for this be? {{{|_…_|}}} and {{{|^…^|}}}? These are probably better off without texas equivalents…
+
+=== 🙼
+There is an idea that 🙼 (VERY HEAVY SOLIDUS) can produce a FatRat, as in:
+{{{
+sub infix:<🙼> { FatRat.new: $^a, $^b }
+}}}
