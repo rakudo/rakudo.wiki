@@ -224,7 +224,7 @@ sub infix:<🙼> { FatRat.new: $^a, $^b }
 === ⁄
 {{{U+2044 FRACTION SLASH [Sm] (⁄)}}}
 
-We may want to support {{{⁄}}} in addition to {{{÷}}}, {{{/}}} and {{{∕}}}… but this one is a little bit special because it meant for creating fractions (like ⅔, but with any other numbers). What is supposed to happen if you have a variable in there?
+We may want to support {{{⁄}}} in addition to {{{÷}}}, {{{/}}} and {{{∕}}}… but this one is a little bit special because it is meant for creating fractions (like ⅔, but with any other numbers). What is supposed to happen if you have a variable in there?
 
 == 🆕 ideas!
 
