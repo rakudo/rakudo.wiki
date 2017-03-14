@@ -92,6 +92,10 @@ Note that {{{U+2044 FRACTION SLASH [Sm] (⁄)}}} is also listed on this page bel
 (✓ in https://github.com/rakudo/rakudo/pull/1029)
 {{{⁇ ‼}}} as a non-texas version of {{{?? !!}}}. Again, it is pretty simple.
 
+== Questionable things
+
+This section is for things that we probably don't want to add, or at least not in the near future. Still, we will keep all our ideas written down.
+
 === ◺
 Triangular reduce can have its own unicode character too.
 {{{
@@ -100,10 +104,6 @@ Triangular reduce can have its own unicode character too.
 }}}
 
 Other possible candidates: ◿, ◥, etc. (which one represents it the most?)
-
-== Questionable things
-
-This section is for things that we probably don't want to add, or at least not in the near future. Still, we will keep all our ideas written down.
 
 === ⌁
 {{{U+2301 ELECTRIC ARROW ⌁}}} for the {{{~~}}} operator.
