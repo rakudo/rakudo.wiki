@@ -133,7 +133,7 @@ Good, but there is no corresponding non-texas version of {{{&&}}}. So I guess th
 ```
 The problem is obvious.
 If you can see the difference between {{{|}}} and {{{∣}}} right away, leave your name here (and also note what font you are using):
-* …
+# …
 === ⩵ ⩶
 While {{{⩵}}} can possibly fit into the width of one character, {{{⩶}}} definitely won't. Normally, this kind of characters are full-width (they take double the size of a narrow character). Does it prevent us from adding it? Probably not, but it is something to think about.
 
