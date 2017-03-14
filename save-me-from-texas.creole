@@ -69,15 +69,6 @@ my %h = 42 => 62 # noo!
 my %h = 42 ⇒ 62 # yeaah!
 }}}
 
-=== ∕
-{{{∕}}} as an alternative to {{{/}}} and {{{÷}}}. Why? Because we already support {{{−}}}.
-
-{{{U+2215 DIVISION SLASH [Sm] (∕)}}}
-
-(And for those wondering: {{{U+2212 MINUS SIGN [Sm] (−)}}})
-
-Note that {{{U+2044 FRACTION SLASH [Sm] (⁄)}}} is also listed on this page below.
-
 === ¬ ∧ ∨ ⊻
 {{{
 ¬ for logical not
@@ -97,6 +88,17 @@ Note that {{{U+2044 FRACTION SLASH [Sm] (⁄)}}} is also listed on this page bel
 == Questionable things
 
 This section is for things that we probably don't want to add, or at least not in the near future. Still, we will keep all our ideas written down.
+
+=== ∕
+{{{∕}}} as an alternative to {{{/}}} and {{{÷}}}. Why? Because we already support {{{−}}}.
+
+{{{U+2215 DIVISION SLASH [Sm] (∕)}}}
+
+(And for those wondering: {{{U+2212 MINUS SIGN [Sm] (−)}}})
+
+Note that {{{U+2044 FRACTION SLASH [Sm] (⁄)}}} is also listed on this page below.
+
+@Zoffix: supporting `−` has been a nightmare, with conditionals littered all over the codebase. And even after all that work, it's still not fully supported (can't use it in `sprintf` formats for example, as those are handled in NQP and I'm unsure we want to leak all these fancy ops to NQP). So adding an op just-because is a bad idea and we shouldn't add any more slashes.
 
 === ◺
 Triangular reduce can have its own unicode character too.
