@@ -18,6 +18,8 @@ To keep us all on the same page, here are some things to note. **Good** reasons 
 Example: {{{×}}} for multiplication, {{{∞}}} for {{{Inf}}}, etc.
 # When a Perl 6 operator or syntax is basically ASCII art trying to paint a larger “glyph”, and there's a Unicode character for that exact glyph (not just //resembling// it, but specifically intended for it).\\
 Example: {{{→}}} for {{{->}}} ({{{->}}} is trying to paint a rightwards arrow, which is exactly what the Unicode char U+2192 RIGHTWARDS ARROW is for)
+# When it is not possible to implement it in a module (e.g. it is so deep in a parser that implementing it in a module is completely unreasonable)
+Example: You can define your own ≤ ≥ ≠ ops but you cannot get them chain correctly (at least you couldn't at the time)
 
 == Things we probably want to add
 
