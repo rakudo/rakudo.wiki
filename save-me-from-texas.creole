@@ -20,6 +20,8 @@ Example: {{{×}}} for multiplication, {{{∞}}} for {{{Inf}}}, etc.
 Example: {{{→}}} for {{{->}}} ({{{->}}} is trying to paint a rightwards arrow, which is exactly what the Unicode char U+2192 RIGHTWARDS ARROW is for)
 # When it is not possible to implement it in a module (e.g. it is so deep in a parser that trying to reimplement it in a module is completely unreasonable)\\
 Example: You can define your own {{{≤}}} {{{≥}}} {{{≠}}} ops but you cannot get them chain correctly (at least you couldn't at the time)
+# When a particular sequence is often auto-corrected by software.\\
+Example: LibreOffice changes {{{''}}} to {{{‘’}}}, {{{...}}} to {{{…}}}, {{{->}}} to {{{→}}}, etc.
 
 == Things we probably want to add
 
