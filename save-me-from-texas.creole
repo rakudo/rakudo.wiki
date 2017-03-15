@@ -1,10 +1,10 @@
-**⚠ This page is still evolving.**
+** This page is still evolving.**
 
 **This page was moved from [[this gist|https://gist.github.com/AlexDaniel/c89bd2786f9b63f31e4c]]**. See the original gist for comments and previous edit history.
 
 Perhaps rakudo wiki is not the best place for this page to live. It will be moved elsewhere once a better home is found.
 
-👍 **You** can edit this page 👍
+ **You** can edit this page 
 ----
 
 Perl 6 has support for various unicode characters (½ ¹ ∞ × ÷, see [[this link|https://doc.perl6.org/language/unicode_texas]] for a full list), but there are other things we can add. Here is a list of things to think about.
@@ -59,11 +59,11 @@ for ^5 -> $i { say $i } # noo!
 for ^5 → $i { say $i } # yeaah!
 }}}
 
-=== ↔ { }
+===  { }
 Same goes for lambdas with rw signatures:
 {{{
 for @values <-> $even, $odd { $even ÷= 2 } # noo!
-for @values ↔ $even, $odd { $even ÷= 2 } # yeaah!
+for @values  $even, $odd { $even ÷= 2 } # yeaah!
 }}}
 
 === ⇒
@@ -84,10 +84,10 @@ my %h = 42 ⇒ 62 # yeaah!
 === √ ∛ ∜
 {{{√}}}, {{{∛}}} and {{{∜}}}. Probably as prefix operators. Some argue that we should only add {{{√}}} given that square root is much more common. But if we are adding {{{√}}}, then we should add {{{∛}}} and {{{∜}}} for consistency.
 
-=== ⁇ ‼ (DONE)
+=== ⁇  (DONE)
 **✓ in [[https://github.com/rakudo/rakudo/pull/1029]]**
 
-{{{⁇ ‼}}} as a non-texas version of {{{?? !!}}}. Again, it is pretty simple.
+{{{⁇ }}} as a non-texas version of {{{?? !!}}}. Again, it is pretty simple.
 
 == Questionable things
 
@@ -175,9 +175,9 @@ it would be great to have a unicode equivalent to whatever star.
 The problem is, there is no obvious character for that.
 
 There are several classes of proposed characters:
-* Star-like symbols: ★ ☆ ٭ ✪ ✶ ⭐ ✰ 🌟 and so on and so forth, unicode has so many of those it's not even funny…
+* Star-like symbols: ★ ☆ ٭ ✪ ✶  ✰  and so on and so forth, unicode has so many of those it's not even funny…
 * Asterisks: ⊛ ⧆ ⁎ ⁑ ＊ ⁂
-* Chars that look like an empty field to fill: 🞅 ◯ ⭕ 🔾 ◌
+* Chars that look like an empty field to fill: 🞅 ◯  🔾 ◌
 * Other: ⍰ ⍣
 
 The problem with stars is that they perfectly represent the “star” part, but not so much the “whatever” part.
@@ -212,7 +212,7 @@ A better idea for {{{[+]}}} and {{{[×]}}} is to add {{{∑}}} and {{{∏}}}.
 {{{
 U+22DA  LESS-THAN EQUAL TO OR GREATER-THAN ⋚
 U+22DB  GREATER-THAN EQUAL TO OR LESS-THAN ⋛
-U+1F680 ROCKET                             🚀
+U+1F680 ROCKET                             
 }}}
 The last one is a joke, of course.
 
@@ -232,7 +232,7 @@ say 2‥5
 
 We may want to support {{{⁄}}} in addition to {{{÷}}}, {{{/}}} and {{{∕}}}… but this one is a little bit special because it is meant for creating fractions (like ⅔, but with any other numbers). What is supposed to happen if you have a variable in there?
 
-== 🆕 ideas!
+==  ideas!
 
 This section is for ideas that have no texas equivalents. That is, addition of these things will also require addition of texas versions.
 
@@ -244,6 +244,13 @@ sub infix:<±> { Range.new: $^a - $^b, $a + $b };
 say 5 ± 2      # OUTPUT: «3..7␤»
 say 4 ~~ 5 ± 2 # OUTPUT: «True␤»
 say 0 ~~ 5 ± 2 # OUTPUT: «False␤»
+}}}
+
+Alternatively, {{{±}}} could create junctions.  In this case, it'd be both a prefix and an infix operator.
+{{{
+±1 == 1 | -1
+5 ± 2 == 3 | 7
+$x = (-$b ± √($b² - 4×$a×$c)) / (2×$a);
 }}}
 
 === ⌊⌋ ⌈⌉
