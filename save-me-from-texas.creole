@@ -104,6 +104,10 @@ Note that {{{U+2044 FRACTION SLASH [Sm] (⁄)}}} is also listed on this page bel
 
 @Zoffix: supporting `−` has been a nightmare, with conditionals littered all over the codebase. And even after all that work, it's still not fully supported (can't use it in `sprintf` formats for example, as those are handled in NQP and I'm unsure we want to leak all these fancy ops to NQP). So adding an op just-because is a bad idea and we shouldn't add any more slashes.
 
+=== 3⅐
+
+Perl 6 already supports Unicode fractions, like ½ and ⅝.  A logical extension would be to also support literals like 1½.
+
 === ◺
 Triangular reduce can have its own unicode character too.
 {{{
