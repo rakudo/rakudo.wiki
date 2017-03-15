@@ -84,14 +84,18 @@ my %h = 42 ⇒ 62 # yeaah!
 === √ ∛ ∜
 {{{√}}}, {{{∛}}} and {{{∜}}}. Probably as prefix operators. Some argue that we should only add {{{√}}} given that square root is much more common. But if we are adding {{{√}}}, then we should add {{{∛}}} and {{{∜}}} for consistency.
 
-=== ⁇ ‼ (DONE)
-**✓ in [[https://github.com/rakudo/rakudo/pull/1029]]**
-
-{{{⁇ ‼}}} as a non-texas version of {{{?? !!}}}. Again, it is pretty simple.
-
 == Questionable things
 
 This section is for things that we probably don't want to add, or at least not in the near future. Still, we will keep all our ideas written down.
+
+=== ⁇ ‼
+{{{⁇ ‼}}} as a non-texas version of {{{?? !!}}}.
+
+Done in [[https://github.com/rakudo/rakudo/pull/1029]], then reverted.
+
+See this ticket for more information: https://rt.perl.org/Ticket/Display.html?id=131002
+
+TL;DR: it fails to satisfy criteria mentioned on top of this page. That is, there is no reason to add it (and we are not adding unicode ops just for fun).
 
 === ∕
 {{{∕}}} as an alternative to {{{/}}} and {{{÷}}}. Why? Because we already support {{{−}}}.
