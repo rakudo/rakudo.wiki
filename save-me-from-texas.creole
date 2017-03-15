@@ -246,6 +246,13 @@ say 4 ~~ 5 ± 2 # OUTPUT: «True␤»
 say 0 ~~ 5 ± 2 # OUTPUT: «False␤»
 }}}
 
+Alternatively, {{{±}}} could create junctions.  In this case, it'd be both a prefix and an infix operator.
+{{{
+±1 == 1 | -1
+5 ± 2 == 3 | 7
+$x = (-$b ± √($b² - 4×$a×$c)) / (2×$a);
+}}}
+
 === ⌊⌋ ⌈⌉
 {{{
 ⌊…⌋ for floor(…)
