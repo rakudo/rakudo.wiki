@@ -276,3 +276,10 @@ There is an idea that 🙼 (VERY HEAVY SOLIDUS) can produce a FatRat, as in:
 {{{
 sub infix:<🙼> { FatRat.new: $^a, $^b }
 }}}
+
+=== ⟅⟆
+We can use ⟅⟆ for creating bags.
+{{{
+U+27C5 LEFT S-SHAPED BAG DELIMITER [Ps] (⟅)
+U+27C6 RIGHT S-SHAPED BAG DELIMITER [Pe] (⟆)
+}}}
