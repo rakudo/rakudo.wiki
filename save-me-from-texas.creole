@@ -285,4 +285,4 @@ U+27C6 RIGHT S-SHAPED BAG DELIMITER [Pe] (⟆)
 }}}
 
 === RETURN SYMBOL [So] (⏎)
-What about using ``⏎`` for ``return``?
+What about using {{{⏎}}} for {{{return}}}?
