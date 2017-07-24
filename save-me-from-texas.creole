@@ -283,3 +283,6 @@ We can use ⟅⟆ for creating bags.
 U+27C5 LEFT S-SHAPED BAG DELIMITER [Ps] (⟅)
 U+27C6 RIGHT S-SHAPED BAG DELIMITER [Pe] (⟆)
 }}}
+
+=== RETURN SYMBOL [So] (⏎)
+What about using ``⏎`` for ``return``?
