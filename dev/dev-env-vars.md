@@ -59,6 +59,6 @@ Log unprotected cross-thread object writes to stderr
 ### MVM_COVERAGE_LOG
 Specifies a line coverage log file
 ### MVM_COVERAGE_CONTROL
-When set to 1, line coverage is not de-duplicated, and it must be started with a call to nqp::coveragecontrol(1).
-When set to 2, line coverage is not de-duplicated, but starts without requiring a call to nqp::coveragecontrol(1).
-Line coverage can be stopped/restarted with calls to nqp::coveragecontrol(0|1).
+When set to 1, line coverage is not de-duplicated, and it must be started with a call to `nqp::coveragecontrol(1)`.
+When set to 2, line coverage is not de-duplicated, but starts without requiring a call to `nqp::coveragecontrol(1)`.
+Line coverage can be stopped/restarted with calls to `nqp::coveragecontrol(0|1)`.
