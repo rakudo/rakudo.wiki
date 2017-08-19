@@ -35,8 +35,13 @@ If you're using the MoarVM backend for Rakudo, the following variables also have
 
 ### MVM_SPESH_DISABLE           
 Disables all dynamic optimization
+### MVM_SPESH_BLOCKING
+Make threads pause while dynamic optimization work is performed; this effectively makes the
+optimization work take place synchronously rather than in the background, which means bugs
+will manifest themselves more predictably.
 ### MVM_SPESH_NODELAY           
-Run dynamic optimization even for cold frames
+Run dynamic optimization even for cold frames. Useful in conjunction with MVM_SPESH_BLOCKING
+for stress-testing the dynamic optimizer.
 ### MVM_SPESH_INLINE_DISABLE    
 Disables inlining
 ### MVM_SPESH_OSR_DISABLE       
