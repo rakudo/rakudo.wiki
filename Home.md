@@ -4,6 +4,8 @@ that runs on the [Moar virtual machine](http://moarvm.com/) as well as the JVM.
 
 See also: [NQP wiki](https://github.com/perl6/nqp/wiki)
 
+* ⚠ [Bug Squash Day (a.k.a. Community Bug SQUASHathon)](https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-Day)
+
 # Users
 
 If you just want to use Perl 6, you can read about it and download it at these sites:
