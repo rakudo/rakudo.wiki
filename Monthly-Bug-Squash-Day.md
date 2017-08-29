@@ -16,3 +16,7 @@ When contributing yourself, try to **focus on resolving bugs**. Comments and oth
 If you don't have push access to the repo, **ask for a commit bit** on [#perl6](https://webchat.freenode.net/?channels=#perl6) channel.
 
 When you start working on some github issue, please **self-assign yourself** to make sure that no work is wasted.
+
+During the day things may be going fast, don't let that make you rush. **When in doubt, ask others to review**. Usually this means that you can just leave a comment with whatever you have on your mind and move on to the next ticket.
+
+If you spot any issues, feel free to **file new bug reports**. We will count the number of resolved issues separately from the total number of open tickets, so it's OK if it happens that we end up with more open tickets by the end of the day.
