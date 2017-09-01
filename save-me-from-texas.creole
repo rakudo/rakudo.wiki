@@ -84,6 +84,7 @@ my %h = 42 ⇒ 62 # yeaah!
 === √ ∛ ∜
 {{{√}}}, {{{∛}}} and {{{∜}}}. Probably as prefix operators. Some argue that we should only add {{{√}}} given that square root is much more common. But if we are adding {{{√}}}, then we should add {{{∛}}} and {{{∜}}} for consistency.
 
+----
 == Questionable things
 
 This section is for things that we probably don't want to add, or at least not in the near future. Still, we will keep all our ideas written down.
@@ -235,6 +236,9 @@ say 2‥5
 {{{U+2044 FRACTION SLASH [Sm] (⁄)}}}
 
 We may want to support {{{⁄}}} in addition to {{{÷}}}, {{{/}}} and {{{∕}}}… but this one is a little bit special because it is meant for creating fractions (like ⅔, but with any other numbers). What is supposed to happen if you have a variable in there?
+
+
+----
 
 == 🆕 ideas!
 
