@@ -13,7 +13,7 @@ During the day keep an eye on [#perl6](https://webchat.freenode.net/?channels=#p
 
 When contributing yourself, try to **focus on resolving bugs**. Comments and other progress on RFCs and feature requests is welcome too, but the primary goal of the event is to reduce the amount of [technical debt](https://en.wikipedia.org/wiki/Technical_debt), not increase it. Therefore, refrain from implementing completely new things. Mostly this does not apply to perl6/roast or perl6/doc repos (more tests and more documentation is exactly what we want).
 
-If you don't have push access to the repo, **ask for a commit bit** on [#perl6](https://webchat.freenode.net/?channels=#perl6) channel.
+If you don't have push access to the repo, **ask for a commit bit** on [#perl6](https://webchat.freenode.net/?channels=#perl6) channel. Contributing to [rakudo](https://github.com/rakudo/rakudo/) requires signing a CLA, so use Pull Requests instead.
 
 When you start working on some github issue, please **self-assign yourself** to make sure that no work is wasted.
 
