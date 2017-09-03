@@ -2,8 +2,8 @@ Every first Saturday of a month is a Bug Squash Day (a.k.a. Community Bug SQUASH
 
 ## Dates
 |   Date     | Repository  |  How to contribute | Before | Result |
-|------------|-------------|--------------------|--------|-------|
-| [2017-09-02](http://blogs.perl.org/users/zoffix_znet/2017/08/youre-invited-community-bug-squashathon.html) | [perl6/doc](https://github.com/perl6/doc/issues) | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | 280 issues | [264 commits, 51 issues closed, 28 opened](https://gist.github.com/Whateverable/fea65db631511cb1913352df5cd397d8) | 
+|------------|-------------|--------------------|--------|--------|
+| [2017-09-02](http://blogs.perl.org/users/zoffix_znet/2017/08/youre-invited-community-bug-squashathon.html) | [perl6/doc](https://github.com/perl6/doc/issues) | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | 280 issues | [21 contributors, 264 commits, 51 issues closed, 28 opened](https://gist.github.com/Whateverable/fea65db631511cb1913352df5cd397d8) | 
 | 2017-10-07 | TBA | | | |
 | 2017-11-04 | TBA | | | |
 | 2017-12-02 | TBA | | | |
