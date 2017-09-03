@@ -4,7 +4,7 @@ Every first Saturday of a month is a Bug Squash Day (a.k.a. Community Bug SQUASH
 |   Date     | Repository  |  How to contribute | Before | Result |
 |------------|-------------|--------------------|--------|--------|
 | [2017-09-02](http://blogs.perl.org/users/zoffix_znet/2017/08/youre-invited-community-bug-squashathon.html) | [perl6/doc](https://github.com/perl6/doc/issues) | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | 280 issues | [contributors: 21 <br> commits: 264 <br> issues closed: 51 <br> issues opened: 28](https://gist.github.com/Whateverable/fea65db631511cb1913352df5cd397d8) | 
-| 2017-10-07 | [rakudo](https://github.com/rakudo/rakudo/) ([tickets](https://rt.perl.org/Search/Results.html?Query=Queue%20%3D%20%27perl6%27%20AND%20(Status%20%3D%20%27new%27%20OR%20Status%20%3D%20%27open%27%20OR%20Status%20%3D%20%27stalled%27)))| [CONTRIBUTING.md](https://github.com/rakudo/rakudo/blob/nom/CONTRIBUTING.md) | 1675 tickets | |
+| **2017-10-07** | [rakudo](https://github.com/rakudo/rakudo/) ([tickets](https://rt.perl.org/Search/Results.html?Query=Queue%20%3D%20%27perl6%27%20AND%20(Status%20%3D%20%27new%27%20OR%20Status%20%3D%20%27open%27%20OR%20Status%20%3D%20%27stalled%27)))| [CONTRIBUTING.md](https://github.com/rakudo/rakudo/blob/nom/CONTRIBUTING.md) | 1675 tickets | |
 | 2017-11-04 | TBA | | | |
 | 2017-12-02 | TBA | | | |
 
