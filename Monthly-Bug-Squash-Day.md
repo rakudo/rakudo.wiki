@@ -20,3 +20,7 @@ When you start working on some github issue, please **self-assign yourself** to 
 During the day things may be going fast, don't let that make you rush. **When in doubt, ask others to review**. Usually this means that you can just leave a comment with whatever you have on your mind and move on to the next ticket.
 
 If you spot any issues, feel free to **file new bug reports**. We will count the number of resolved issues separately from the total number of open tickets, so it's OK if it happens that we end up with more open tickets by the end of the day.
+
+When you come across an old ticket that is unclear or unnecessarily overloaded, **be bold**. If you don't understand what is requested, write a comment asking what exactly should be done to resolve the issue. Ping or assign people who may know more about it. If possible, come up with a crude solution and ask what further improvements should be done to close the ticket.
+
+If the ticket is asking for more than one thing, **replace with new smaller tickets** and close it. If you see a lot of out-of-place discussion, try to understand the main point and create a new highly-specific ticket to replace it.
