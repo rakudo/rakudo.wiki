@@ -158,9 +158,10 @@ While {{{⩵}}} can possibly fit into the width of one character, {{{⩶}}} defi
 We already have superscripts {{{4² # Woohoo!}}}, but what about subscripts ({{{*₂}}})?
 The choice of unicode characters is pretty much obvious, but what should be the meaning?
 
-There are two options:
+There are *three* options:
 * Subscripts could be allowed in variable names so that you can write {{{my $x₁ = 5}}}
 * Subscripts could act like array subscripts so that you can write {{{@x₁}}} which will be equivalent to {{{@x[1]}}}
+* **UPDATE:** Numbers in other bases: HU08₃₆
 
 @AlexDaniel insists on the second option, but most people strongly want the first one.
 
