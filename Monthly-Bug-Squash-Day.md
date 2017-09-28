@@ -24,3 +24,6 @@ If you spot any issues, feel free to **file new bug reports**. We will count the
 When you come across an old ticket that is unclear or unnecessarily overloaded, **be bold**. If you don't understand what is requested, write a comment asking what exactly should be done to resolve the issue. Ping or assign people who may know more about it. If possible, come up with a crude solution and ask what further improvements should be done to close the ticket.
 
 If the ticket is asking for more than one thing, **replace with new smaller tickets** and close it. If you see a lot of out-of-place discussion, try to understand the main point and create a new highly-specific ticket to replace it.
+
+## Notes
+In October, [Hacktoberfest](https://hacktoberfest.digitalocean.com/) and SQUASHathon happen at the same time, so people participating in SQUASHathon are also hacktoberfesting.
