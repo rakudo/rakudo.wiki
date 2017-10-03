@@ -1,8 +1,8 @@
 There are many different ways you can help. This page lists some of them:
-* [Resolving ``testneeded`` tickets](https://github.com/rakudo/rakudo/wiki/_new#resolving-testneeded-tickets)
-* [Reviewing older tickets](https://github.com/rakudo/rakudo/wiki/_new#reviewing-older-tickets)
-  * [Using *ables](https://github.com/rakudo/rakudo/wiki/_new#using-ables)
-* [Hacking on Rakudo Compiler](https://github.com/rakudo/rakudo/wiki/_new#hacking-on-rakudo-compiler)
+* [Resolving ``testneeded`` tickets](https://github.com/rakudo/rakudo/wiki/Rakudo-SQUASHathon-Guide#resolving-testneeded-tickets)
+* [Reviewing older tickets](https://github.com/rakudo/rakudo/wiki/Rakudo-SQUASHathon-Guide#reviewing-older-tickets)
+  * [Using *ables](https://github.com/rakudo/rakudo/wiki/Rakudo-SQUASHathon-Guide#using-ables)
+* [Hacking on Rakudo Compiler](https://github.com/rakudo/rakudo/wiki/Rakudo-SQUASHathon-Guide#hacking-on-rakudo-compiler)
 
 ## Resolving ``testneeded`` tickets
 * Go to http://fail.rakudo.party/t/TESTNEEDED
