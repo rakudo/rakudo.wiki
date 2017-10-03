@@ -36,6 +36,8 @@ What happened? Most *ables use 2015.12 as a starting point, so anything older th
 > \<AlexDaniel\> committable6: 563abdd4684^,563abdd4684 say (10 ** -1).WHAT<br>
 > \<committable6\> AlexDaniel, ¦563abdd4684^: «(Num)» ¦563abdd: «(Rat)»
 
+This confirms the result from bisectable.
+
 * Sometimes the commit message will mention the ticket number. If so, then we can go to that ticket and see if there are tests for it already and if these tests cover the ticket that we were reviewing. In this particular case we are out of luck, so we just have to leave a comment saying that the fix was bisected to [563abdd4684](https://github.com/rakudo/rakudo/commit/563abdd46845d70483a21180c817de516003309c).
 
 ## Hacking on Rakudo Compiler
