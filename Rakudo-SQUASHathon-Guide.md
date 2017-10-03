@@ -1,8 +1,30 @@
-There are many different ways you can help. This page lists some of them:
+There are many different ways you can help. This page discusses some of them.
+
+Consider joining [#perl6-dev](https://webchat.freenode.net/?channels=#perl6-dev) and talking to humans. Chances are it will be much easier for you to join the channel and ask for guidance rather than read all the details that this page provides.
+
+## Table of Contents:
+* [Commenting on tickets](https://github.com/rakudo/rakudo/wiki/Rakudo-SQUASHathon-Guide#commenting-on-tickets)
+  * [Creating a new ticket](https://github.com/rakudo/rakudo/wiki/Rakudo-SQUASHathon-Guide#creating-a-new-ticket)
+  * [Writing a comment](https://github.com/rakudo/rakudo/wiki/Rakudo-SQUASHathon-Guide#writing-a-comment)
 * [Resolving ``testneeded`` tickets](https://github.com/rakudo/rakudo/wiki/Rakudo-SQUASHathon-Guide#resolving-testneeded-tickets)
 * [Reviewing older tickets](https://github.com/rakudo/rakudo/wiki/Rakudo-SQUASHathon-Guide#reviewing-older-tickets)
   * [Using *ables](https://github.com/rakudo/rakudo/wiki/Rakudo-SQUASHathon-Guide#using-ables)
 * [Hacking on Rakudo Compiler](https://github.com/rakudo/rakudo/wiki/Rakudo-SQUASHathon-Guide#hacking-on-rakudo-compiler)
+
+## Using RT
+Most actions with [rakudo](https://github.com/rakudo/rakudo/), [nqp](https://github.com/perl6/nqp/), and [roast](https://github.com/perl6/roast/) repos require a GitHub account, and chances are you already know how everything works there. However, Rakudo tickets are kept on https://rt.perl.org/, so this section describes how to perform some basic actions there.
+
+Generally, *you don't need to create a new account* to use RT.
+
+### Creating a new ticket
+Just send an emailed to “rakudobug@perl.org” and a ticket will be created automatically. You can attach files and use any HTML formatting. You'll get a reply with the id of the ticket that you've just created.
+
+If you managed to create an account you can go to https://rt.perl.org/m/ and submit a ticket there.
+
+### Writing a comment
+Writing a comment can be done by email too. Send your email to perl6-bugs-followup@perl.org and don't forget to include the ticket id in the title, for example “[perl #128520]”. Your comment will appear a few minutes later.
+
+If you managed to create an account then you'll be able to use the “Reply” button.
 
 ## Resolving ``testneeded`` tickets
 * Go to http://fail.rakudo.party/t/TESTNEEDED
