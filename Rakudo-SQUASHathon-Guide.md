@@ -3,7 +3,7 @@ There are many different ways you can help. This page discusses some of them in 
 Consider joining [#perl6-dev](https://webchat.freenode.net/?channels=#perl6-dev) and talking to humans. Chances are it will be much easier for you to join the channel and ask for guidance rather than read all the details that this page provides.
 
 ## Table of Contents:
-* [Commenting on tickets](https://github.com/rakudo/rakudo/wiki/Rakudo-SQUASHathon-Guide#commenting-on-tickets)
+* [Using RT](https://github.com/rakudo/rakudo/wiki/Rakudo-SQUASHathon-Guide#commenting-on-tickets)
   * [Creating a new ticket](https://github.com/rakudo/rakudo/wiki/Rakudo-SQUASHathon-Guide#creating-a-new-ticket)
   * [Writing a comment](https://github.com/rakudo/rakudo/wiki/Rakudo-SQUASHathon-Guide#writing-a-comment)
 * [Resolving ``testneeded`` tickets](https://github.com/rakudo/rakudo/wiki/Rakudo-SQUASHathon-Guide#resolving-testneeded-tickets)
