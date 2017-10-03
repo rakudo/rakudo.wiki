@@ -17,7 +17,7 @@ Go to https://fail.rakudo.party/ and scroll to the second part of the page. Star
 
 ### Using *ables
 We will take an [existing ticket as an example](https://rt.perl.org/Ticket/Display.html?id=125215).
-* If the ticket says that ``say (10 ** -1).WHAT`` used to produce ``(Num)`` instead of ``(Rat)``, thet we can first use [``committable6``](https://github.com/perl6/whateverable/wiki/Committable) to get a bigger picture:
+* If the ticket says that ``say (10 ** -1).WHAT`` used to produce ``(Num)`` instead of ``(Rat)``, then we can first use [``committable6``](https://github.com/perl6/whateverable/wiki/Committable) to get a bigger picture:
 > \<AlexDaniel\> committable6: releases say (10 ** -1).WHAT<br>
 > \<committable6\> AlexDaniel, ¦releases (23 commits): «(Rat)»
 
