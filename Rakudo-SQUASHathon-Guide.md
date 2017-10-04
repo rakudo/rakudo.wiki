@@ -35,7 +35,7 @@ Alternatively, if you managed to create an account on RT then you'll be able to 
 Go to https://fail.rakudo.party/ and scroll to the second part of the page. Start going through the tickets one by one.
 * If the ticket has steps to reproduce the problem, try to reproduce it with the latest rakudo. Chances are it is resolved already. If it is, write a comment describing the current behavior. Otherwise consider leaving a comment saying that the issue is still reproducible. If it seems that the issue is resolved then go to the next step.
 * If you have permissions, mark the ticket with ``testneeded`` tag. If not, ask people on #perl6 or #perl6-dev to do that for you. Please note that almost any ticket needs tests before we can close it.
-* There is a chance that not only the issue is already resolved, but there are tests for it too. To find out you will have to bisect rakudo to find the commit that resolved the issue. You don't *have* to do it, but sometimes it helps a lot. Please don't bother doing it manually, [there's a bot](https://github.com/perl6/whateverable/wiki/Bisectable) that can do it for you. Next section will describe how to do that
+* There is a chance that not only the issue is already resolved, but there are tests for it too. To find out you will have to bisect rakudo to find the commit that resolved the issue. You don't *have* to do it, but sometimes it helps a lot. Please don't bother doing it manually, [there's a bot](https://github.com/perl6/whateverable/wiki/Bisectable) that can do it for you. Next section will describe how to do that.
 
 ### Using *ables
 We will take an [existing ticket as an example](https://rt.perl.org/Ticket/Display.html?id=125215).
