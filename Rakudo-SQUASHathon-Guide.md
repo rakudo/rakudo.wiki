@@ -19,12 +19,12 @@ Generally, *you don't need to create a new account* to use RT.
 ### Creating a new ticket
 Just send an emailed to “rakudobug@perl.org” and a ticket will be created automatically. You can attach files and use any HTML formatting. You'll get a reply with the id of the ticket that you've just created.
 
-Alternatively, if you managed to create an account you can go to https://rt.perl.org/m/ and submit a ticket there.
+Alternatively, if you managed to create an account on RT you can go to https://rt.perl.org/m/ and submit a ticket there.
 
 ### Writing a comment
 Writing a comment can be done by email too. Send your email to perl6-bugs-followup@perl.org and don't forget to include the ticket id in the title, for example “[perl #128520]”. Your comment will appear a few minutes later.
 
-Alternatively, if you managed to create an account then you'll be able to use the “Reply” button.
+Alternatively, if you managed to create an account on RT then you'll be able to use the “Reply” button.
 
 ## Resolving ``testneeded`` tickets
 * Go to http://fail.rakudo.party/t/TESTNEEDED
