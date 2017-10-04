@@ -64,3 +64,5 @@ This confirms the result from bisectable.
 
 ## Hacking on Rakudo Compiler
 See [Hacking on Rakudo Compiler](https://www.youtube.com/watch?v=adUdmol7cLU) video.
+
+You can try looking through [LHF (long-hanging fruit) tickets](https://fail.rakudo.party/t/LHF), but normally these are resolved very quickly (so chances are you'll have to find a “normal” ticket to work on).
