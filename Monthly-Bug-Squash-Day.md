@@ -8,7 +8,7 @@ Every first Saturday of a month is a Bug Squash Day (a.k.a. Community Bug SQUASH
 | **2017-11-04** | TBA | | | |
 | 2017-12-02 | TBA | | | |
 
-*ᵃ – (optimistic) the number of commits is known to be over-estimated due to branch synchronizations.*<br>
+*ᵃ – (optimistic) the number of commits is known to be over-estimated due to branch synchronizations*<br>
 *ᵇ – (pessimistic) only shows the number of people who interacted with one of the tracked repos on GitHub; interactions with [RT](https://rt.perl.org/) are not included*<br>
 
 ## Recommendations
