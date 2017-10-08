@@ -8,7 +8,7 @@ Every first Saturday of a month is a Bug Squash Day (a.k.a. Community Bug SQUASH
 | **2017-11-04** | TBA | | | |
 | 2017-12-02 | TBA | | | |
 
-//ᵃ – the number of commits is known to be over-estimated due to branch synchronizations. 
+*ᵃ – the number of commits is known to be over-estimated due to branch synchronizations.*
 
 ## Recommendations
 During the day keep an eye on [#perl6](https://webchat.freenode.net/?channels=#perl6) channel and try to **help others**. Some people will likely be contributing to the chosen repo for the first time, so be ready to guide them. While doing that, see if CONTRIBUTING docs can be improved to make the process easier.
