@@ -29,4 +29,4 @@ When you come across an old ticket that is unclear or unnecessarily overloaded, 
 If the ticket is asking for more than one thing, **replace with new smaller tickets** and close it. If you see a lot of out-of-place discussion, try to understand the main point and create a new highly-specific ticket to replace it.
 
 ## Notes
-In October, [Hacktoberfest](https://hacktoberfest.digitalocean.com/) and SQUASHathon happen at the same time, so people participating in SQUASHathon are also hacktoberfesting. Unfortunately, this only applies to those who have no commit bit.
+In October, [Hacktoberfest](https://hacktoberfest.digitalocean.com/) and SQUASHathon happen at the same time, so people participating in SQUASHathon are also hacktoberfesting.
