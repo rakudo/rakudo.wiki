@@ -8,7 +8,7 @@ Every first Saturday of a month is a Bug Squash Day (a.k.a. Community Bug SQUASH
 | [~2017-11-04~](https://twitter.com/zoffix/status/924232852551716864)<br>[(欢迎参加)](https://zhuanlan.zhihu.com/p/30618098) | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | 294 issues | [contributors: 12 <br> commits: 74ᵃ <br> issues closed: 23 <br> issues opened: 8](https://gist.github.com/Whateverable/88c95ec07093bf7a5934be4d4494b541) |
 | **2017-12-02** | TBA | | | |
 
-*ᵃ – (optimistic) the number of commits may be over-estimated due to branch synchronizations*<br>
+*ᵃ – (optimistic) the number of commits is known be over-estimated due to branch synchronizations*<br>
 *ᵇ – (pessimistic) only shows the number of people who interacted with one of the tracked repos on GitHub; interactions with [RT](https://rt.perl.org/) are not included*<br>
 
 ## Recommendations
