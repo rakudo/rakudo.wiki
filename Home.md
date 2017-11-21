@@ -6,7 +6,7 @@ See also: [NQP wiki](https://github.com/perl6/nqp/wiki)
 
 *Note:* some things on this wiki are not related to rakudo, but to 6lang/Perl 6. Language wiki will be created soon and these pages will be moved.
 
-* [ChangeLog Draft]
+* [[ChangeLog Draft]]
 * [Bug Squash Day (a.k.a. Community Bug SQUASHathon)](https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-Day)
 
 # Users
