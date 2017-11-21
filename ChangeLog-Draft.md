@@ -1,4 +1,4 @@
-⚠ Feel free to edit this page.
+**⚠ Feel free to edit this page.**
 
 New in 2017.12:
  + SPECIAL NOTES:
