@@ -10,4 +10,6 @@ The goal of this type of squashathon is to go through all of these tickets and u
 * For tickets that have “Roast rakudo skip/todo test” in their title, look at the mentioned test and think if the issue (or the test) is still relevant, update the ticket accordingly. Look for more descriptive tickets about the same issue (dups), and merge the tickets accordingly.
 * In other cases feel free to do something else: resolve, split, move, leave your opinion, ask for clarification, discuss with others, etc.
 
+**If you are a rakudo dev**, then another thing to look at is [old rakudo pull requests](https://github.com/rakudo/rakudo/pulls).
+
 **This type of squashathon involves working with RT, possibly interacting with bots and hacking on Rakudo. See [[Rakudo SQUASHathon Guide]] for more info on these topics.**
