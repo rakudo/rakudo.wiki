@@ -15,7 +15,7 @@ Every first Saturday of a month is a Bug Squash Day (a.k.a. Community Bug SQUASH
 
 *ᵃ – (optimistic) the number of commits is known be over-estimated due to branch synchronizations*<br>
 *ᵇ – (pessimistic) only shows the number of people who interacted with one of the tracked repos on GitHub; interactions with [RT](https://rt.perl.org/) are not included*<br>
-*ᶜ – (optimistic) may include unrelated progress
+*ᶜ – (optimistic) may include unrelated progress*
 
 ## Recommendations
 During the day keep an eye on [#perl6](https://webchat.freenode.net/?channels=#perl6) channel and try to **help others**. Some people will likely be contributing to the chosen repo for the first time, so be ready to guide them. While doing that, see if CONTRIBUTING docs can be improved to make the process easier.
