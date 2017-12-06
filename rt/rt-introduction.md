@@ -51,6 +51,7 @@ the []'s to your subject line) depending on the issue you're filing.
 * [NATIVECALL] - nativecall ("is native") support
 * [SEGV] - a segfault occurred
 * [UNI] - the problem is related to handling of Unicode
+* [POD] - the problem is related to handling of Perl 6 POD
 
 ## Issues with the Rakudo Star Distribution
 
