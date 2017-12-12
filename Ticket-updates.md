@@ -1,0 +1,22 @@
+## Monthly
+
+| Month | Time span |
+|-------|-----------|
+| [2017-11 (Nov)](https://gist.github.com/da2317696a8aa7dcfb82cf724ed2e123) | ≈2017-11-05T12:53:21Z ⌁ ≈2017-12-01T05:10:00Z |
+| [2017-10 (Oct)](https://gist.github.com/3503236c49e78b76cf6adda3d06b1438) | ≈2017-10-06T02:26:20Z ⌁ ≈2017-11-05T12:53:21Z |
+
+## Weekly
+
+| Week | Time span |
+|------|-----------|
+| [Week 49](https://gist.github.com/7d691db38e28192c2cc5f2c174f36aa6) | ≈2017-12-04T06:07:00Z ⌁ ≈2017-12-11T00:00:00Z |
+| [Week 48](https://gist.github.com/49326ba3f95a4f3ee3d1b722e8d48519) | ≈2017-11-26T22:21:12Z ⌁ ≈2017-12-04T06:07:00Z |
+| [Week 47](https://gist.github.com/79d0affe1e23344f76e958959d3e074e) | ≈2017-11-19T14:04:30Z ⌁ ≈2017-11-26T22:21:12Z |
+| [Week 46](https://gist.github.com/7d02b58573bd9b5f5c16bef8c7961c8b) | ≈2017-11-13T22:37:40Z ⌁ ≈2017-11-19T14:04:30Z |
+| [Week 45](https://gist.github.com/1685c942123f6d41a38c1b1b0e0abc82) | ≈2017-11-05T12:53:21Z ⌁ ≈2017-11-13T22:37:40Z |
+| [Week 44](https://gist.github.com/5abca8af46308661c3d30cdad53d17bf) | ≈2017-10-29T11:13:12Z ⌁ ≈2017-11-05T12:53:21Z |
+| [Week 43](https://gist.github.com/5c5e56f79c26f69247d342ecc2482b05) | ≈2017-10-24T09:58:18Z ⌁ ≈2017-10-29T11:13:12Z |
+| [Week 42](https://gist.github.com/ddb9b5af958bd304b445f709f75adb54) | ≈2017-10-15T11:58:37Z ⌁ ≈2017-10-24T09:58:18Z |
+| [Week 41](https://gist.github.com/79d0affe1e23344f76e958959d3e074e) | ≈2017-10-08T10:02:03Z ⌁ ≈2017-10-15T11:58:37Z |
+
+_Some of the older snapshots are done at irregular times because back then the script had to be kicked off manually._
