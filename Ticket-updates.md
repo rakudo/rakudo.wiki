@@ -11,7 +11,7 @@
 |------|-----------|
 | [Week 49](https://gist.github.com/7d691db38e28192c2cc5f2c174f36aa6) | ≈2017-12-04T06:07:00Z ⌁ ≈2017-12-11T00:00:00Z |
 | [Week 48](https://gist.github.com/49326ba3f95a4f3ee3d1b722e8d48519) | ≈2017-11-26T22:21:12Z ⌁ ≈2017-12-04T06:07:00Z |
-| [Week 47](https://gist.github.com/79d0affe1e23344f76e958959d3e074e) | ≈2017-11-19T14:04:30Z ⌁ ≈2017-11-26T22:21:12Z |
+| [Week 47](https://gist.github.com/a1f860270afb3df84cc9e76daf395082) | ≈2017-11-19T14:04:30Z ⌁ ≈2017-11-26T22:21:12Z |
 | [Week 46](https://gist.github.com/7d02b58573bd9b5f5c16bef8c7961c8b) | ≈2017-11-13T22:37:40Z ⌁ ≈2017-11-19T14:04:30Z |
 | [Week 45](https://gist.github.com/1685c942123f6d41a38c1b1b0e0abc82) | ≈2017-11-05T12:53:21Z ⌁ ≈2017-11-13T22:37:40Z |
 | [Week 44](https://gist.github.com/5abca8af46308661c3d30cdad53d17bf) | ≈2017-10-29T11:13:12Z ⌁ ≈2017-11-05T12:53:21Z |
