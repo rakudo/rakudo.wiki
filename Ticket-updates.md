@@ -19,4 +19,4 @@
 | [Week 42](https://gist.github.com/ddb9b5af958bd304b445f709f75adb54) | ≈2017-10-15T11:58:37Z ⌁ ≈2017-10-24T09:58:18Z |
 | [Week 41](https://gist.github.com/79d0affe1e23344f76e958959d3e074e) | ≈2017-10-08T10:02:03Z ⌁ ≈2017-10-15T11:58:37Z |
 
-_Some of the older snapshots are done at irregular times because back then the script had to be kicked off manually._
+_Some of the older snapshots are done at irregular times because back then the script had to be kicked off manually. This shouldn't be a problem anymore because [Reportable](https://github.com/perl6/whateverable/wiki/Reportable) takes care of it now._
