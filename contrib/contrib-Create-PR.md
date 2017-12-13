@@ -13,7 +13,7 @@ How to create a patch for Rakudo via git if you aren’t a committer
         git remote add upstream git://github.com/rakudo/rakudo.git
         ```
 
-2. make a branch of your fork from your copy of nom. Do this once for every ticket or issue you're working on. This will help keep the PRs separated.
+2. make a branch of your fork from your copy of master. Do this once for every ticket or issue you're working on. This will help keep the PRs separated.
 
     ```
         git checkout master
