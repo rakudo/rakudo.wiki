@@ -16,7 +16,7 @@ How to create a patch for Rakudo via git if you aren’t a committer
 2. make a branch of your fork from your copy of nom. Do this once for every ticket or issue you're working on. This will help keep the PRs separated.
 
     ```
-        git checkout nom
+        git checkout master
         git checkout -b [branch-name]
     ```
 
