@@ -1,7 +1,5 @@
 **⚠ Feel free to edit this page.**
 
-**⚠ WIP, needs some rewording and refactoring**
-
 New in 2017.12:
  + Fixes:
     + Various POD-related fixes [41514235][11d90cac][061c36d6][2cd266fe]
@@ -40,7 +38,7 @@ New in 2017.12:
     + Streamlined INDIRECT_NAME_LOOKUP a bit [76158136]
     + Made &[-]/&[+] with Rationals 30%-50% faster [6c299bf9]
     + Made DIVIDE-NUMBERS 6%-15% faster [78aeaf46]
-    + Streamlined Hash.AT-KEY, jnthn++ for the pointer [6601da5c]
+    + Streamlined Hash.AT-KEY [6601da5c]
     + Streamlined Array.Slip.AT-POS like Hash.AT-KEY [fe8312b7]
     + Streamlined Array.AT-POS for better inlineability [af29a227]
     + Streamlined List.AT-POS a bit [9a2f5325]
@@ -48,7 +46,7 @@ New in 2017.12:
     + Made R:It:ReifiedArray 15% to 30% faster [a974de9b]
     + Streamlined Array.iterator.push-until-lazy a bit [ae02bc29]
  + Internal:
-    + Abstracted prefix:<temp|let> logic into R:I, use it [47f23fc6][126d7b55][6fb5c8c8]
+    + Abstracted prefix:<temp|let> logic into R:I [47f23fc6][126d7b55][6fb5c8c8]
     + Implemented Sequence.Numeric [6061f0bc]
     + Various improvements for the JVM backend [0a24efc3][f40c3818]
         [fbf7beca][928ada08][74a13ae1]
