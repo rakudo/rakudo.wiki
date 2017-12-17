@@ -5,7 +5,7 @@ New in 2017.12:
     + Various POD-related fixes [41514235][11d90cac][061c36d6][2cd266fe]
         [8ea7a46f][2c951798]
     + Fixed resolve of IO::Path for Windows [eed733e2]
-    + Fixed ∖ op to first turn Hashes into Sets before making them a Mix [eacf9b27]
+    + Fixed ∖ op to do Hash→Mix conversion through Sets [eacf9b27]
     + Fixed incorrect attribute name in X::AdHoc.new [3166400d]
     + Fixed Supply.zip() to call `done` when some supply is `done` [1d0dae86]
     + Fixed Supply.throttle() when the source supply becomes `done` [c8370f21]
@@ -13,7 +13,6 @@ New in 2017.12:
     + Fixed many cases of enum creation [d9021cf1][754664ed][65301756]
     + Fixed crash when using allomorphs as enum values [fc52143b]
     + Fixed <:Digit> to match digits correctly [0339b0f8]
-    + Fixed alphabeticalization error [2658fcdf]
     + Fixed some Telemetry.EXISTS-KEY issues [f3b1289f][91798547]
     + Fixed gut spillage in pseudopackages [cd24b1c5][a82e0e7d][1c7d15d7]
     + Fixed introspection on Mixins to Code:U objects [e31a414b]
@@ -30,8 +29,8 @@ New in 2017.12:
     + Various improvements to produced messages [d85585ea][9fd5042b]
         [c9699ab2][1da698ab]
  + Additions:
-    + Implemented .toggle [694f534a][78caeb6b][ca7d0483][e7c0a644]
     + Implemented TR/// [f6958624][3d2fa915][8b27166f]
+    + Implemented .toggle [694f534a][78caeb6b][ca7d0483][e7c0a644]
     + Consistified &[but] and &[does] with non-roles [575d31e2]
     + Added While/Until iterators [2c1a2860]
     + Added proper Supply.Seq method [aa3c2c5b]
@@ -42,7 +41,7 @@ New in 2017.12:
     + Made DIVIDE-NUMBERS 6%-15% faster [78aeaf46]
     + Streamlined Hash.AT-KEY [6601da5c]
     + Streamlined Array.Slip.AT-POS like Hash.AT-KEY [fe8312b7]
-    + Streamlined Array.AT-POS for better inlineability [af29a227]
+    + Streamlined Array.AT-POS for better inlinability [af29a227]
     + Streamlined List.AT-POS a bit [9a2f5325]
     + Made Array.ASSIGN-POS about 1.7x faster [c5afc97e]
     + Made R:It:ReifiedArray 15% to 30% faster [a974de9b]
@@ -59,6 +58,7 @@ New in 2017.12:
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
+    + Fixed alphabeticalization error [2658fcdf] ?
     + update this branch with recent npq changes as well as changing branch parent to master [6f357af0]
     + uncuddled 'else's [03e099d7]
     + Point to rakudo wiki for the next changelog [47ebc4ab]
