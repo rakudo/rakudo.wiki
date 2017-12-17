@@ -24,9 +24,11 @@ New in 2017.12:
     + Fixed incorrect .count-only/.bool-only implementation [af9812fa][0e228fab]
     + Made sure each Seq.skip gets a new Seq [854c10c2]
     + Moved attribute settage inside the lock [8df8ce09]
-    + Made print/say/put/note handle junctions correctly [07616eff][9de4a60e][8155c4b8][3405001d]
+    + Made print/say/put/note handle junctions correctly [07616eff]
+        [9de4a60e][8155c4b8][3405001d]
     + Fixed WhateverCode curries losing `use fatal` [31db3acc]
-    + Various improvements to produced messages [d85585ea][9fd5042b][c9699ab2]
+    + Various improvements to produced messages [d85585ea][9fd5042b]
+        [c9699ab2][1da698ab]
  + Additions:
     + Implemented .toggle [694f534a][78caeb6b][ca7d0483][e7c0a644]
     + Implemented TR/// [f6958624][3d2fa915][8b27166f]
@@ -94,3 +96,4 @@ New in 2017.12:
     + Fix `make test` on Windows [11613475]
     + Merge pull request #1307 from softmoth/pod-text-newlines [46eae469]
     + Revert "Use '+=' and '-=' instead of postfix ops" [664967d0]
+    + Bump NQP [53a94fe5]
