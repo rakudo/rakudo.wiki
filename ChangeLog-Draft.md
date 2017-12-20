@@ -1,99 +1,26 @@
 **⚠ Feel free to edit this page.**
 
-New in 2017.12:
- + Fixes:
-    + Various POD-related fixes [41514235][11d90cac][061c36d6][2cd266fe]
-        [8ea7a46f][2c951798]
-    + Fixed resolve of IO::Path for Windows [eed733e2]
-    + Fixed ∖ op to do Hash→Mix conversion through Sets [eacf9b27]
-    + Fixed incorrect attribute name in X::AdHoc.new [3166400d]
-    + Fixed Supply.zip() to call `done` when some supply is `done` [1d0dae86]
-    + Fixed Supply.throttle() when the source supply becomes `done` [c8370f21]
-    + Fixed silent failures on invalid `is export` values [1668b4f0]
-    + Fixed many cases of enum creation [d9021cf1][754664ed][65301756]
-    + Fixed crash when using allomorphs as enum values [fc52143b]
-    + Fixed <:Digit> to match digits correctly [0339b0f8]
-    + Fixed some Telemetry.EXISTS-KEY issues [f3b1289f][91798547]
-    + Fixed gut spillage in pseudopackages [cd24b1c5][a82e0e7d][1c7d15d7]
-    + Fixed introspection on Mixins to Code:U objects [e31a414b]
-    + Fixed let/temp to be able to take Mu [75229976]
-    + Fixed autovivification container issues with `no strict` [e5b49ce3]
-    + Fixed shaped array indexing to accept non-Ints [00632edb]
-    + Fixed List.new to not create containers [d80df073]
-    + Fixed incorrect .count-only/.bool-only implementation [af9812fa][0e228fab]
-    + Made sure each Seq.skip gets a new Seq [854c10c2]
-    + Moved attribute settage inside the lock [8df8ce09]
-    + Made print/say/put/note handle junctions correctly [07616eff]
-        [9de4a60e][8155c4b8][3405001d]
-    + Fixed WhateverCode curries losing `use fatal` [31db3acc]
-    + Various improvements to produced messages [d85585ea][9fd5042b]
-        [c9699ab2][1da698ab]
- + Additions:
-    + Implemented TR/// [f6958624][3d2fa915][8b27166f]
-    + Implemented .toggle [694f534a][78caeb6b][ca7d0483][e7c0a644]
-    + Consistified &[but] and &[does] with non-roles [575d31e2]
-    + Added While/Until iterators [2c1a2860]
-    + Added proper Supply.Seq method [aa3c2c5b]
- + Efficiency:
-    + Made multi-needle split setup cheaper [5929887c]
-    + Streamlined INDIRECT_NAME_LOOKUP a bit [76158136]
-    + Made &[-]/&[+] with Rationals 30%-50% faster [6c299bf9]
-    + Made DIVIDE-NUMBERS 6%-15% faster [78aeaf46]
-    + Streamlined Hash.AT-KEY [6601da5c]
-    + Streamlined Array.Slip.AT-POS like Hash.AT-KEY [fe8312b7]
-    + Streamlined Array.AT-POS for better inlinability [af29a227]
-    + Streamlined List.AT-POS a bit [9a2f5325]
-    + Made Array.ASSIGN-POS about 1.7x faster [c5afc97e]
-    + Made R:It:ReifiedArray 15% to 30% faster [a974de9b]
-    + Streamlined Array.iterator.push-until-lazy a bit [ae02bc29]
- + Internal:
-    + Abstracted prefix:<temp|let> logic into R:I [47f23fc6][126d7b55][6fb5c8c8]
-    + Implemented Sequence.Numeric [6061f0bc]
-    + Various improvements for the JVM backend [0a24efc3][f40c3818]
-        [fbf7beca][928ada08][74a13ae1]
-    + Added tests for previously resolved issues [20d67a3d][831dab14]
-        [1b0be0f6][062c27f3][1101fea1][fed56be2][47552282][ced4af66]
-        [d4ad6fa9][eaf609ed][04eb1da6]
+New in 2018.01:
 
+  + SPECIAL NOTES:
+    + …
+  + Security:
+    + … [abcd1234]
+  + Deprecations:
+    + … [abcd1234]
+  + Fixes:
+    + … [abcd1234]
+  + Additions:
+    + … [abcd1234]
+  + Removals:
+    + … [abcd1234]
+  + Build system:
+    + … [abcd1234]
+  + Efficiency:
+    + … [abcd1234]
+  + Internal:
+    + … [abcd1234]
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
-    + Fixed alphabeticalization error [2658fcdf] ?
-    + update this branch with recent npq changes as well as changing branch parent to master [6f357af0]
-    + uncuddled 'else's [03e099d7]
-    + Point to rakudo wiki for the next changelog [47ebc4ab]
-    + Expose new R:I:While/Until in .head/.tail [76fcea1e]
-    + Revert "Expose new R:I:While/Until in .head/.tail" [c967cb6c]
-    + Fix typo in comment; MasterDuke17++ [79390147]
-    + Don't create BUILDALL if we don't need it [f768623d]
-    + Revert "Don't create BUILDALL if we don't need it" [e5b660ee]
-    + Allow parse of Callable's signatures constraints without `:` [c0f99a39]
-    + Revert "Allow parse of Callable's signatures constraints without `:`" [2f955d55]
-    + Replace postfix ++/-- with prefix where possible [0a2e5172]
-    + Replace postfix ++/-- with prefix where possible [1fb51895]
-    + optimize postfix incr to prefix when unwanted [d98ccea2]
-    + Revert "Replace postfix ++/-- with prefix where possible" [370073fc]
-    + Revert "optimize postfix incr to prefix when unwanted" [8159e383]
-    + Revert "Revert "Replace postfix ++/-- with prefix where possible"" [ae6177ca]
-    + Merge pull request #1267 from FCO/supply-zip [f82433bf]
-    + save work [e5879c64][5eb299fb][1fbb9c80][a37a4e52][6a78b9ed][345ea806][790ae04c][c8891791][e13d5b6e][20b6b848][7a0eba64]
-    + Tiny corrections (whitespace and comments) [4003b93f]
-    + Merge pull request #1271 from FCO/fix-throttle [a9ec5f92]
-    + change $.foo to self.foo [80dfb30c]
-    + Merge pull request #1273 from FCO/issue-1258 [b285aaf3]
-    + Ignore .DS_Store [deb88aa5]
-    + Merge pull request #1279 from W4anD0eR96/patch-2 [4a32089f]
-    + Bump to latest NQP_REVISION [f78fd7c1]
-    + Fix typo in comment, MasterDuke17++ [f6c2e70b]
-    + Merge pull request #1249 from ufobat/path_3rd [f70e20bd]
-    + Add MISC/bug-coverage.t to list of tests to run [1dbf5f58]
-    + Merge pull request #1303 from tbrowder/fix-table-caption [f1be29c0]
-    + Restructure test code a bit for nicer look [a5635446]
-    + Rename Test::Helper's is-run `$status` to `$exitcode` [e57c771c]
-    + Bump NQP for the latest goodies [83eac0e4]
-    + Remove extraneous comma in test description [21555412]
-    + Merge pull request #1300 from softmoth/pod-fc-fixes [c398eb7e]
-    + Fix `make test` on Windows [11613475]
-    + Merge pull request #1307 from softmoth/pod-text-newlines [46eae469]
-    + Revert "Use '+=' and '-=' instead of postfix ops" [664967d0]
-    + Bump NQP [53a94fe5]
+    + … [abcd1234]
