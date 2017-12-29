@@ -154,6 +154,11 @@ If you can see the difference between {{{|}}} and {{{∣}}} right away, leave yo
 === ⩵ ⩶
 While {{{⩵}}} can possibly fit into the width of one character, {{{⩶}}} definitely won't. Normally, this kind of characters are full-width (they take double the size of a narrow character). Does it prevent us from adding it? Probably not, but it is something to think about.
 
+=== ⏨
+It's called DECIMAL EXPONENT SYMBOL after all, that's its *job*; might as well permit it as a synonym for {{{e}}} in floating-point scientific notation, so that {{{6.02⏨23}}} is the same as {{{6.02e23}}}.  It's at least as prominent as not-a-digit as {{{e}}} is (and rather more so than {{{E}}}), and has quite a natural reading, as the subscript {{{10}}} thus places the exponent as its, well, exponent.  It's a one-character change to the parser, of course.
+
+Note that this is not the same as discussions of Subscripts in general, below.
+
 === Subscripts
 We already have superscripts {{{4² # Woohoo!}}}, but what about subscripts ({{{*₂}}})?
 The choice of unicode characters is pretty much obvious, but what should be the meaning?
