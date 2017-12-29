@@ -159,6 +159,8 @@ It's called DECIMAL EXPONENT SYMBOL after all, that's its *job*; might as well p
 
 Note that this is not the same as discussions of Subscripts in general, below.
 
+Rakudo PR: https://github.com/rakudo/rakudo/pull/1348
+
 === Subscripts
 We already have superscripts {{{4² # Woohoo!}}}, but what about subscripts ({{{*₂}}})?
 The choice of unicode characters is pretty much obvious, but what should be the meaning?
