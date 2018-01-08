@@ -10,17 +10,18 @@
 
 | Week | Time span |
 |------|-----------|
+| [Week 53](https://gist.github.com/b21cf622ff66fe897dad9e32ff375f18) | ≈2018-01-01T00:00:00Z ⌁ ≈2018-01-08T00:00:00Z|
 | [Week 52](https://gist.github.com/a4306a264bece406d7d4211114230644) | ≈2017-12-25T00:00:00Z ⌁ ≈2018-01-01T00:00:00Z|
-| [Week 51](https://gist.github.com/e022960874b13561a8cb9dd9e98e9769) | ≈2017-12-18T00:00:00Z ⌁ ≈2017-12-25T00:00:00Z |
-| [Week 50](https://gist.github.com/2313f13e789ae400f58ff2f41ef60f4e) | ≈2017-12-11T00:00:00Z ⌁ ≈2017-12-18T00:00:00Z |
-| [Week 49](https://gist.github.com/7d691db38e28192c2cc5f2c174f36aa6) | ≈2017-12-04T06:07:00Z ⌁ ≈2017-12-11T00:00:00Z |
-| [Week 48](https://gist.github.com/49326ba3f95a4f3ee3d1b722e8d48519) | ≈2017-11-26T22:21:12Z ⌁ ≈2017-12-04T06:07:00Z |
-| [Week 47](https://gist.github.com/a1f860270afb3df84cc9e76daf395082) | ≈2017-11-19T14:04:30Z ⌁ ≈2017-11-26T22:21:12Z |
-| [Week 46](https://gist.github.com/7d02b58573bd9b5f5c16bef8c7961c8b) | ≈2017-11-13T22:37:40Z ⌁ ≈2017-11-19T14:04:30Z |
-| [Week 45](https://gist.github.com/44d5028345ec26cd43a747fb1d297670) | ≈2017-11-05T12:53:21Z ⌁ ≈2017-11-13T22:37:40Z |
-| [Week 44](https://gist.github.com/5abca8af46308661c3d30cdad53d17bf) | ≈2017-10-29T11:13:12Z ⌁ ≈2017-11-05T12:53:21Z |
-| [Week 43](https://gist.github.com/5c5e56f79c26f69247d342ecc2482b05) | ≈2017-10-24T09:58:18Z ⌁ ≈2017-10-29T11:13:12Z |
-| [Week 42](https://gist.github.com/ddb9b5af958bd304b445f709f75adb54) | ≈2017-10-15T11:58:37Z ⌁ ≈2017-10-24T09:58:18Z |
-| [Week 41](https://gist.github.com/79d0affe1e23344f76e958959d3e074e) | ≈2017-10-08T10:02:03Z ⌁ ≈2017-10-15T11:58:37Z |
+| [Week 51](https://gist.github.com/e022960874b13561a8cb9dd9e98e9769) | ≈2017-12-18T00:00:00Z ⌁ ≈2017-12-25T00:00:00Z|
+| [Week 50](https://gist.github.com/2313f13e789ae400f58ff2f41ef60f4e) | ≈2017-12-11T00:00:00Z ⌁ ≈2017-12-18T00:00:00Z|
+| [Week 49](https://gist.github.com/7d691db38e28192c2cc5f2c174f36aa6) | ≈2017-12-04T06:07:00Z ⌁ ≈2017-12-11T00:00:00Z|
+| [Week 48](https://gist.github.com/49326ba3f95a4f3ee3d1b722e8d48519) | ≈2017-11-26T22:21:12Z ⌁ ≈2017-12-04T06:07:00Z|
+| [Week 47](https://gist.github.com/a1f860270afb3df84cc9e76daf395082) | ≈2017-11-19T14:04:30Z ⌁ ≈2017-11-26T22:21:12Z|
+| [Week 46](https://gist.github.com/7d02b58573bd9b5f5c16bef8c7961c8b) | ≈2017-11-13T22:37:40Z ⌁ ≈2017-11-19T14:04:30Z|
+| [Week 45](https://gist.github.com/44d5028345ec26cd43a747fb1d297670) | ≈2017-11-05T12:53:21Z ⌁ ≈2017-11-13T22:37:40Z|
+| [Week 44](https://gist.github.com/5abca8af46308661c3d30cdad53d17bf) | ≈2017-10-29T11:13:12Z ⌁ ≈2017-11-05T12:53:21Z|
+| [Week 43](https://gist.github.com/5c5e56f79c26f69247d342ecc2482b05) | ≈2017-10-24T09:58:18Z ⌁ ≈2017-10-29T11:13:12Z|
+| [Week 42](https://gist.github.com/ddb9b5af958bd304b445f709f75adb54) | ≈2017-10-15T11:58:37Z ⌁ ≈2017-10-24T09:58:18Z|
+| [Week 41](https://gist.github.com/79d0affe1e23344f76e958959d3e074e) | ≈2017-10-08T10:02:03Z ⌁ ≈2017-10-15T11:58:37Z|
 
 _Some of the older snapshots were done at irregular times because back then the script had to be kicked off manually. This shouldn't be a problem anymore because [Reportable](https://github.com/perl6/whateverable/wiki/Reportable) takes care of it now._
