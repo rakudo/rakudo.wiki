@@ -10,6 +10,7 @@
 
 | Week | Time span |
 |------|-----------|
+| [Week 54](https://gist.github.com/e32f56c162a27c4e018b49c035964fbc) | ≈2018-01-08T00:00:00Z ⌁ ≈2018-01-15T00:00:00Z|
 | [Week 53](https://gist.github.com/b21cf622ff66fe897dad9e32ff375f18) | ≈2018-01-01T00:00:00Z ⌁ ≈2018-01-08T00:00:00Z|
 | [Week 52](https://gist.github.com/a4306a264bece406d7d4211114230644) | ≈2017-12-25T00:00:00Z ⌁ ≈2018-01-01T00:00:00Z|
 | [Week 51](https://gist.github.com/e022960874b13561a8cb9dd9e98e9769) | ≈2017-12-18T00:00:00Z ⌁ ≈2017-12-25T00:00:00Z|
