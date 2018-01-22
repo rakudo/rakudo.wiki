@@ -70,7 +70,6 @@ New in 2018.01:
     + Made |(1,2,3) xx 42 about 3x faster [014f1712]
     + Slightly speeded up adding of `whenever`s [7230b765]
     + Slightly optimized Array.ASSIGN-POS [6e13bfa2][86d91f2d]
-    + Use faster nqp::elems instead of + on QAST nodes [0dc4f731]
     + Second-pass optimize &META_ASSIGN opt [5dd9ed10]
     + Made constraint checks Num/Int/Str literals 1.1x-10x faster [65d4876d]
     + Micro-opted exit_handler [0415bb5f][b5b6e23b][421504bd][21bc5916]
@@ -87,29 +86,7 @@ New in 2018.01:
     + Made Promise construction slightly faster [2ac1ceaa]
     + Assorted internal improvements to CPU/memory use [00797d07][2130c097]
         [7a3d9ce6][9c0db1cd][fbf432f9][4804003a][229b03fd][163f275b]
-        [83a619ec][64de571b][773d2b9e]
+        [83a619ec][64de571b][773d2b9e][0dc4f731]
   + Internal:
     + Introduced ValueObjAt, the .WHICH for value types [202459ce][4790587f]
     + Introduced Proc!set-status [7a4743be]
-
-
-<br><br><br><br><br><br><br>
-  + IGNORE&DELETE:
-    c51f1796 7df750a1 8275c03d bbf95dbc cf7b01ef e5c38ad6 1f99aa14
-    8943f7c5 57d164b4 f10e8b13 b7f93bee ec0021bb 9606aea2 9cb2170b
-    98be6ab5 1ac1a125 ff34ab35 d9ce5e9b f35d0203 8746b534 e5bb9bd2
-    3b48dfba 1ea0c908 33b645b9 de1d073e 0eb1c97a ca157d90 495fe6e3
-    a59930ea 3a8a50b5 5b147fc8 8aa17f27 c4d6c164 b13a073f c10b8fe9
-    096c4ead f982d9e0 08c97d61 9d8bd490 1d772dc0 d78297fc 6f36b021
-    18e34689 42d7d74d bf6451da 7b0240e3 8fd776fd d6f81c85 e9b2dc41
-    fc99d5e1 6373961a 3fc98485 f8d8481c f9f8e443 867d5ed5 f6fbcaa7
-    ffabfdb6 5ed59dd8 fc2a3fd4 8023d212 395acb99 d7203784 a3825a4a
-    66328796 2bfc8824 a0634e5f 880dbfaa dbea11cc 7b4a3b11 14c2cdb3
-    5a76b3cf 31c2f531 6709166f b688d439 e820f309 376d9880 c3449a60
-    8c5af9b9 a0486e54 0be9d552 8265efe8 b6004362 31b3b773 f41d5e87
-    992b8055 62ad19ad d7b160c7 90495b1d 7248ac06 0fd88f72 c3a83afa
-    d0453b7b d73d8871 b4ec49d3 07978370 062dc3f0 60566cfc 728acf59
-    2805b15d b2bf8e10 f25fdbdf cc19507a ade7c466 1ed8f5de 577808ec
-    fd44f702 bdbfdff2 1b21292e 20354470 6977680b a1fd0b73 bfb5279a
-    4f865671 78166e1e e2c7bcae 6cca2766 b41a9176 729caa8f 029226fe
-    3172ef7f
