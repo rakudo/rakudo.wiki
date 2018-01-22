@@ -49,7 +49,8 @@ New in 2018.01:
     + Added Str.uniparse as an alias to Str.parse-names [2a8287cf]
     + Added Cool candidate for .is-prime [f01c50f1][23701966][b2b39bad][893d09ff]
     + Introduced EmptySeq constant [b4df753d]
-    + Added compile time error for misplaced whenever [7672e34c]
+    + Added compile time error for misplaced whenever in v6.d.PREVIEW [7672e34c]
+        [0ec8e088]
   + Removals:
     + Removed deprecation fudge for native type instantiations [e0af68a0]
     + Removed :$CWD param in IO::Path.dir [b3e73b64]
@@ -107,5 +108,5 @@ New in 2018.01:
     [d0453b7b] [d73d8871] [b4ec49d3] [07978370] [062dc3f0] [60566cfc] [728acf59]
     [2805b15d] [b2bf8e10] [f25fdbdf] [cc19507a] [ade7c466] [1ed8f5de] [577808ec]
     [fd44f702] [bdbfdff2] [1b21292e] [20354470] [6977680b] [a1fd0b73] [bfb5279a]
-    [4f865671] [78166e1e] [e2c7bcae] [6cca2766] [b41a9176] [729caa8f] [029226fe]
-    [3172ef7f]
+    [4f865671] [c52f323e] [78166e1e] [e2c7bcae] [6cca2766] [b41a9176] [729caa8f]
+    [029226fe] [3172ef7f] [efed4105] [d987bf82] [c6f05001] [5cbd5528] [35df90b3]
