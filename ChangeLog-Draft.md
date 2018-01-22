@@ -53,6 +53,7 @@ New in 2018.01:
   + Removals:
     + Removed deprecation fudge for native type instantiations [e0af68a0]
     + Removed :$CWD param in IO::Path.dir [b3e73b64]
+    + Removed :$buffer param in IO::Handle.open [f415d61e]
     + Removed MONKEY BUSINESS env var [ac2e50c8]
     + Removed UInt64 (not to be confused with uint64) [cf154355]
   + Build system:
