@@ -1,6 +1,3 @@
-See https://github.com/rakudo/rakudo/wiki/ChangeLog-Draft for the draft changelog
-since the previous release.
-
 New in 2018.01:
   + Fixes:
     + Fixed IO::CatHandle.read switching handles too soon [dc800d89]
