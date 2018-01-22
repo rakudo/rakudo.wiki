@@ -90,3 +90,22 @@ New in 2018.01:
   + Internal:
     + Introduced ValueObjAt, the .WHICH for value types [202459ce][4790587f]
     + Introduced Proc!set-status [7a4743be]
+  + <br><br><br><br><br><br><br>IGNORE&DELETE:
+    c51f1796 7df750a1 8275c03d bbf95dbc cf7b01ef e5c38ad6 1f99aa14
+    8943f7c5 57d164b4 f10e8b13 b7f93bee ec0021bb 9606aea2 9cb2170b
+    98be6ab5 1ac1a125 ff34ab35 d9ce5e9b f35d0203 8746b534 e5bb9bd2
+    3b48dfba 1ea0c908 33b645b9 de1d073e 0eb1c97a ca157d90 495fe6e3
+    a59930ea 3a8a50b5 5b147fc8 8aa17f27 c4d6c164 b13a073f c10b8fe9
+    096c4ead f982d9e0 08c97d61 9d8bd490 1d772dc0 d78297fc 6f36b021
+    18e34689 42d7d74d bf6451da 7b0240e3 8fd776fd d6f81c85 e9b2dc41
+    fc99d5e1 6373961a 3fc98485 f8d8481c f9f8e443 867d5ed5 f6fbcaa7
+    ffabfdb6 5ed59dd8 fc2a3fd4 8023d212 395acb99 d7203784 a3825a4a
+    66328796 2bfc8824 a0634e5f 880dbfaa dbea11cc 7b4a3b11 14c2cdb3
+    5a76b3cf 31c2f531 6709166f b688d439 e820f309 376d9880 c3449a60
+    8c5af9b9 a0486e54 0be9d552 8265efe8 b6004362 31b3b773 f41d5e87
+    992b8055 62ad19ad d7b160c7 90495b1d 7248ac06 0fd88f72 c3a83afa
+    d0453b7b d73d8871 b4ec49d3 07978370 062dc3f0 60566cfc 728acf59
+    2805b15d b2bf8e10 f25fdbdf cc19507a ade7c466 1ed8f5de 577808ec
+    fd44f702 bdbfdff2 1b21292e 20354470 6977680b a1fd0b73 bfb5279a
+    4f865671 78166e1e e2c7bcae 6cca2766 b41a9176 729caa8f 029226fe
+    3172ef7f
