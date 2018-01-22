@@ -90,7 +90,7 @@ New in 2018.01:
   + Internal:
     + Introduced ValueObjAt, the .WHICH for value types [202459ce][4790587f]
     + Introduced Proc!set-status [7a4743be]
-  + <br><br><br><br><br><br><br>IGNORE&DELETE:
+  + <br><br><br><br><br><br><br>IGNORE:
     [c51f1796] [7df750a1] [8275c03d] [bbf95dbc] [cf7b01ef] [e5c38ad6] [1f99aa14]
     [8943f7c5] [57d164b4] [f10e8b13] [b7f93bee] [ec0021bb] [9606aea2] [9cb2170b]
     [98be6ab5] [1ac1a125] [ff34ab35] [d9ce5e9b] [f35d0203] [8746b534] [e5bb9bd2]
