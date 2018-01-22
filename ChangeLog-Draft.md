@@ -1,30 +1,25 @@
-**⚠⚠ TODO finishing touches**
+See https://github.com/rakudo/rakudo/wiki/ChangeLog-Draft for the draft changelog
+since the previous release.
 
 New in 2018.01:
-  + Deprecations:
-    + Renamed Str.parse-names to Str.uniparse [2a8287cf]
   + Fixes:
     + Fixed IO::CatHandle.read switching handles too soon [dc800d89]
     + Ensured &await can handle flattenable Iterables [1a4df4e1]
-    + Made Array.gist limit output to 100 els [08539c43]
+    + Made Array.gist limit output to 100 elements [08539c43]
     + Fixed .[count|bool]-only of combinations/permutations [5eed2b00]
         [cda4a4d7][2c27eeaa][d4f53ed5][19604c2d]
-    + Make sure <<$a b c>> is also a value type [729caa8f] ?????????????????
     + Made sure subclasses of List create consistent .WHICH [18557da9]
-    + Streamlined Range.pick/roll in light of degenerate Ranges [5c228333] ???????????????? does not work?
+    + Fixed Range.pick/roll in light of degenerate Ranges [5c228333][55cb8f3d]
     + Fixed Whatever.ACCEPTS with Mu:U [89d85baa]
     + Fixed signatures that had Int when Int:D was meant [3e044dc7]
     + Guarded subbuf against negative ranges [24f4609e]
     + Fixed some export issues [38897d19]
     + Fixed Slip wrapping of quoteword with one word [ad684de3]
-    + Use IEEE-style Rationals for ±Inf/NaN Num conversions [042cb741][c91bcc2a]
+    + Fixed ±Inf/NaN Num to Rat conversions [042cb741][c91bcc2a]
     + Fixed USAGE with subsets/where and variables with quotes [27fbd7ab]
     + Fixed .gist dumping too much output in some cases [de21da30][53a85080]
     + Fixed crash in `eqv` with conted Versions [72ee58e2]
-    + Parse DefiniteHOWs as target type in coercers [a177fa99] ?????????
-    + Coerce to base_type of DefiniteHOWs [8dcf9dac] ??????????
-    + Improved DefiniteHOW coercers [3947a4c1] ??????
-    + Do not crash on parameterization of DefiniteHOWs [354a3848] ????????
+    + Fixed issues with smiley-ed coercers [a177fa99][8dcf9dac][3947a4c1][354a3848]
     + Made sure Rat calculation does not use type objects [9910b393][9adc58c3]
     + Fixed handling of type objects in Date.new [1d034df8][dfaa2282][038b1ea7]
     + Fixed CURFS/CURI .perl output [9cf2f998]
@@ -38,13 +33,14 @@ New in 2018.01:
     + Fixed `--optimize` flag propagation in EVAL code [e509c1a9]
     + Fixed RatStr .succ/.pred explosion [631875fc]
     + Fixed silent failure when binding to map keys [6a3db334]
-    + Fix R::I::Rotor calling .pull-one one too many times [4a82b4b6]
+    + Fix R::I::Rotor calling .pull-one too many times [4a82b4b6]
     + Fixed `need` with versions [7537f899][0cdd82a2][0a73f19a][4d5e097a]
     + Fixed the lookup of many core symbols [efdbfeca]
     + Made .range consistently a Str in OutOfRange exceptions [90246e65]
-    + Fixed duplicated parse ∞ [626991e0]
-    + Many POD improvements and fixes [14c28cae]
-    + Various fixes for the JVM backend [4945dc40][4909430c][333efa0b][00b7832a][70c57c3a][1e8c9762]
+    + Fixed superfluous parsing of ∞ [626991e0]
+    + Fixed many POD issues [14c28cae]
+    + Various fixes for the JVM backend [4945dc40][4909430c][333efa0b]
+        [00b7832a][70c57c3a][1e8c9762]
     + Various improvements to useless use warnings [d30e5b1e][c6b7012a]
         [64803b0a][ef2dc1b8][99da4a5a][00188757][e9c9dc46]
     + Various improvements to other produced messages [a04c6164][548dcf46]
@@ -53,6 +49,7 @@ New in 2018.01:
         [f02606ce][cad66b72][79600d69][2dc93ac3][4ec5936c][ad60b947][732a25c3]
         [f8953ee8][ddbf07e8][fa136be2]
   + Additions:
+    + Added Str.uniparse as an alias to Str.parse-names [2a8287cf]
     + Added Cool candidate for .is-prime [f01c50f1][23701966][b2b39bad][893d09ff]
     + Introduced EmptySeq constant [b4df753d]
     + Added compile time error for misplaced whenever [7672e34c]
@@ -88,13 +85,34 @@ New in 2018.01:
     + Improved first touch of Array/Hash variables [eeb3cc72]
     + Optimized more cases of private method calls [b6a236b9]
     + Tuned Lock::Async code stucture [f36a1f4e]
-    + Special-cased one top-level whenever supply/react [e5f412d6][2192ddd1][2dbc2bcb]
+    + Special-cased one top-level whenever supply/react [e5f412d6][2192ddd1]
+        [2dbc2bcb][e072474e]
     + Made Promise construction slightly faster [2ac1ceaa]
     + Assorted internal improvements to CPU/memory use [00797d07][2130c097]
         [7a3d9ce6][9c0db1cd][fbf432f9][4804003a][229b03fd][163f275b]
         [83a619ec][64de571b][773d2b9e]
   + Internal:
-    + Introduced ValueObjAt, the .WHICH for value types [202459ce]
-    + Use logic of List.WHICH also on Pair.WHICH [4790587f]
+    + Introduced ValueObjAt, the .WHICH for value types [202459ce][4790587f]
     + Introduced Proc!set-status [7a4743be]
-    + Sanitized one-whenever supply input [e072474e]
+
+
+<br><br><br><br><br><br><br>
+  + IGNORE&DELETE:
+    c51f1796 7df750a1 8275c03d bbf95dbc cf7b01ef e5c38ad6 1f99aa14
+    8943f7c5 57d164b4 f10e8b13 b7f93bee ec0021bb 9606aea2 9cb2170b
+    98be6ab5 1ac1a125 ff34ab35 d9ce5e9b f35d0203 8746b534 e5bb9bd2
+    3b48dfba 1ea0c908 33b645b9 de1d073e 0eb1c97a ca157d90 495fe6e3
+    a59930ea 3a8a50b5 5b147fc8 8aa17f27 c4d6c164 b13a073f c10b8fe9
+    096c4ead f982d9e0 08c97d61 9d8bd490 1d772dc0 d78297fc 6f36b021
+    18e34689 42d7d74d bf6451da 7b0240e3 8fd776fd d6f81c85 e9b2dc41
+    fc99d5e1 6373961a 3fc98485 f8d8481c f9f8e443 867d5ed5 f6fbcaa7
+    ffabfdb6 5ed59dd8 fc2a3fd4 8023d212 395acb99 d7203784 a3825a4a
+    66328796 2bfc8824 a0634e5f 880dbfaa dbea11cc 7b4a3b11 14c2cdb3
+    5a76b3cf 31c2f531 6709166f b688d439 e820f309 376d9880 c3449a60
+    8c5af9b9 a0486e54 0be9d552 8265efe8 b6004362 31b3b773 f41d5e87
+    992b8055 62ad19ad d7b160c7 90495b1d 7248ac06 0fd88f72 c3a83afa
+    d0453b7b d73d8871 b4ec49d3 07978370 062dc3f0 60566cfc 728acf59
+    2805b15d b2bf8e10 f25fdbdf cc19507a ade7c466 1ed8f5de 577808ec
+    fd44f702 bdbfdff2 1b21292e 20354470 6977680b a1fd0b73 bfb5279a
+    4f865671 78166e1e e2c7bcae 6cca2766 b41a9176 729caa8f 029226fe
+    3172ef7f
