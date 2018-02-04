@@ -18,7 +18,7 @@ Every first Saturday of a month is a Bug Squash Day (a.k.a. Community Bug SQUASH
 | 2018-09-01 | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | | |
 | 2018-10-06 | TBA |  |  | |
 | 2018-11-03 | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | | |
-| 2018-03-03 | TBA |  |  | |
+| 2018-12-03 | TBA |  |  | |
 
 *ᵃ – (optimistic) the number of commits is known be over-estimated due to branch synchronizations*<br>
 *ᵇ – (pessimistic) only shows the number of people who interacted with one of the tracked repos on GitHub; interactions with [RT](https://rt.perl.org/) are not included*<br>
