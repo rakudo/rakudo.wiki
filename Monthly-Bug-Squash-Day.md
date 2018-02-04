@@ -9,17 +9,16 @@ Every first Saturday of a month is a Bug Squash Day (a.k.a. Community Bug SQUASH
 | ~2017-12-02~ | MOLD ([tickets](https://fail.rakudo.party/t/MOLD)) | [[MOLD Removal SQUASHathon]] | 224 ``MOLD`` tickets | 121 ticket updated<br>(103 left)<br>[updated ticketsᶜ](https://gist.github.com/d9a9f76e6470f80be8b03a463464c6cb)<br>[other statsᵃᵇᶜ](https://gist.github.com/2286b5029e04bfb1aa5552f2a72879ea) |
 | ~2018-01-06~ | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | 304 issues | 8 issues closed<br>[other statsᵃ](https://gist.github.com/5e9e3c83cd360c1dd8a63da6da59265a) |
 | 🍕 **2018-02-03** 🍕 | **testneeded**<br>([tickets RT](https://fail.rakudo.party/t/TESTNEEDED),<br>[tickets GH](https://github.com/rakudo/rakudo/issues?q=is%3Aopen+is%3Aissue+label%3Atestneeded))<br>[perl6/roast](https://github.com/perl6/roast)<br>[rakudo/rakudo](https://github.com/rakudo/rakudo) | [CONTRIBUTING.md](https://github.com/perl6/roast/blob/master/CONTRIBUTING.md)<br>[CONTRIBUTING.md](https://github.com/rakudo/rakudo/blob/master/CONTRIBUTING.md) | 31+7<br>`testneeded` | |
+| 2018-03-03 | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | | |
+| 2018-04-07 | TBA |  |  | |
+| 2018-05-05 | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | | |
+| 2018-06-02 | TBA |  |  | |
+| 2018-07-07 | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | | |
+| 2018-08-04 | TBA |  |  | |
+| 2018-09-01 | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | | |
+| 2018-10-06 | TBA |  |  | |
+| 2018-11-03 | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | | |
 | 2018-03-03 | TBA |  |  | |
-| 2018-04-07 | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | | |
-| 2018-05-05 | TBA |  |  | |
-| 2018-06-02 | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | | |
-| 2018-07-07 | TBA |  |  | |
-| 2018-08-04 | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | | |
-| 2018-09-01 | TBA |  |  | |
-| 2018-10-06 | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | | |
-| 2018-11-03 | TBA |  |  | |
-| 2018-12-01 | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | | |
-
 
 *ᵃ – (optimistic) the number of commits is known be over-estimated due to branch synchronizations*<br>
 *ᵇ – (pessimistic) only shows the number of people who interacted with one of the tracked repos on GitHub; interactions with [RT](https://rt.perl.org/) are not included*<br>
