@@ -1,4 +1,4 @@
-Every first Saturday of a month is a 🐞🔨 Bug Squash Day (a.k.a. Community Bug SQUASHathon). This falls approximately between rakudo release dates, so everyone is expected to hang around on [#perl6](https://webchat.freenode.net/?channels=#perl6) channel and have fun. Each month a repository is chosen, and the goal is to resolve as many bugs as possible in that repository.
+Every first Saturday of a month is a Bug Squash Day 🐞🔨 (a.k.a. Community Bug SQUASHathon). This falls approximately between rakudo release dates, so everyone is expected to hang around on [#perl6](https://webchat.freenode.net/?channels=#perl6) channel and have fun. Each month a repository is chosen, and the goal is to resolve as many bugs as possible in that repository.
 
 ## Dates
 |   Date     | Repository  |  How to contribute | Before | Result |
