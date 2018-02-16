@@ -1,6 +1,6 @@
 **⚠ Feel free to edit this page.**
 
-**⚠ Obviously unfinished; TODO: reword and clean up**
+**⚠ TODO: reword slightly and clean up**
 
 New in 2018.02:
   + Fixes:
