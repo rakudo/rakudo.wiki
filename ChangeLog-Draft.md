@@ -52,8 +52,8 @@ New in 2018.02:
     + Made Str.subst-mutate always return a List on :g [77794a28]
     + Made Str.match(:x) constistently return a non-Slip List [829ea8e3]
     + Fixed return of multi-match options of Str.subst-mutate [e0d39321]
-    + Various fixes for the JVM backend [a2499c90][1f223190][f2188e45]
     + Fixed .Numeric/.Real on :U numerics (and .Real on :D allomorphs) [1dc1f038]
+    + Various fixes for the JVM backend [a2499c90][1f223190][f2188e45]
     + Various improvements to produced messages [8ffbc43b][7f07f68f][34b3356f][de2d8296][1c894e41][d419afe4]
   + Additions:
     + Added windows-1251 encoding to the list of possible encodings [c73cb78f][4507a565]
