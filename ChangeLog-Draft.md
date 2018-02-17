@@ -25,7 +25,6 @@ New in 2018.02:
     + Fixed semantics of :b quoter tweak [deffe54b]
     + Fixed error when throwing error during setting compilation [c820e4be]
     + Fixed crashes with compile time evalution of Whatever curry [7c1f0b41]
-    + Fixed `where` optimization for Junction args [264a1a27]
     + Fixed crash in Proxy.perl [902f45f5]
     + Fixed state vars in `do`-ed loops [299e8526]
     + Fixed whatever curry with regexes [d80fc376]
@@ -57,7 +56,7 @@ New in 2018.02:
     + Various improvements to produced messages [8ffbc43b][7f07f68f][34b3356f][de2d8296][1c894e41][d419afe4]
   + Additions:
     + Added windows-1251 encoding to the list of possible encodings [c73cb78f][4507a565]
-    + Implemented support for .= to init sigilless vars [8ba3c86e]
+    + Added support for .= to init sigilless vars [8ba3c86e]
   + Efficiency:
     + Made `$ where Type1|Type2|Type…` typecheck ~8x faster [43b9c829]
     + Many compunit speedups [5bd33669][6fa1e78f][c268f55c][5be174bb]
@@ -71,7 +70,7 @@ New in 2018.02:
     + Made list assignment with roll up to 20% faster [65d6fe48]
     + Moved `Perl` initialization to BEGIN time to save runtime [bdb4d34d]
     + Made Version.new 82x faster [02d2e2ca]
-    + Added native type post-inc/dec to pre- optimization [4a5cc2c2][13e6ed8c]
+    + Added native `num` post-inc/dec to pre- optimization [4a5cc2c2][13e6ed8c]
         [888328ef][971d17c4]
     + Use raw param on default egarizer in &POSITIONS [a4aceb08]
     + Made `.=` up to 63x faster [abea3242][01237782][2ba7634c]
@@ -174,3 +173,4 @@ New in 2018.02:
     + Avoid parsing versions in Systemic's default [68f7c04b]
     + Prepare Version.new for running at BEGIN time [46a7baff]
     + Differentiate failed version from git describe [0bf735aa]
+    + Fixed `where` optimization for Junction args [264a1a27]
