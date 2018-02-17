@@ -58,7 +58,7 @@ New in 2018.02:
     + Added windows-1251 encoding to the list of possible encodings [c73cb78f][4507a565]
     + Added support for .= to init sigilless vars [8ba3c86e]
   + Efficiency:
-    + Made `$ where Type1|Type2|Type…` typecheck ~8x faster [43b9c829]
+    + Made `$ where Type1|Type2|Type…` typecheck ~8x faster [43b9c829][264a1a27]
     + Many compunit speedups [5bd33669][6fa1e78f][c268f55c][5be174bb]
         [b188cc82][838beab9][a9a9e1c9][00cde175][ed9b287c]
     + Improved dynamic optimization of nativecast [3ed2fbd5]
@@ -173,4 +173,3 @@ New in 2018.02:
     + Avoid parsing versions in Systemic's default [68f7c04b]
     + Prepare Version.new for running at BEGIN time [46a7baff]
     + Differentiate failed version from git describe [0bf735aa]
-    + Fixed `where` optimization for Junction args [264a1a27]
