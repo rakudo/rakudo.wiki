@@ -52,11 +52,13 @@ New in 2018.02:
     + Made Str.subst-mutate always return a List on :g [77794a28]
     + Made Str.match(:x) constistently return a non-Slip List [829ea8e3]
     + Fixed return of multi-match options of Str.subst-mutate [e0d39321]
-    + Various fixes for the JVM backend [a2499c90][1f223190]
+    + Various fixes for the JVM backend [a2499c90][1f223190][f2188e45]
+    + Fixed .Numeric/.Real on :U numerics (and .Real on :D allomorphs) [1dc1f038]
     + Various improvements to produced messages [8ffbc43b][7f07f68f][34b3356f][de2d8296][1c894e41][d419afe4]
   + Additions:
     + Added windows-1251 encoding to the list of possible encodings [c73cb78f][4507a565]
     + Added support for .= to init sigilless vars [8ba3c86e]
+    + Added compile time LiteralType error for native vars [e930e253][63a1d25a][30b82b98]
   + Efficiency:
     + Made `$ where Type1|Type2|Type…` typecheck ~8x faster [43b9c829][264a1a27]
     + Many compunit speedups [5bd33669][6fa1e78f][c268f55c][5be174bb]
@@ -173,3 +175,7 @@ New in 2018.02:
     + Avoid parsing versions in Systemic's default [68f7c04b]
     + Prepare Version.new for running at BEGIN time [46a7baff]
     + Differentiate failed version from git describe [0bf735aa]
+    + Merge pull request #1509 from rakudo/rework-dot-equals-opt [300f2f74]
+    + [NQP Bump] Brings 28 commits [beaad7b9]
+    + Remove trailing whitespace [7a15d9de]
+    + Test whatever curries with 3+ args do not duplicate p6bindsig op [0d0fe793]
