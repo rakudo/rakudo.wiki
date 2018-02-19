@@ -76,7 +76,6 @@ New in 2018.02:
     + Made Version.new 82x faster [02d2e2ca]
     + Added native `num` post-inc/dec to pre- optimization [4a5cc2c2][13e6ed8c]
         [888328ef][971d17c4]
-    + Use raw param on default eagerizer in &POSITIONS [a4aceb08]
     + Made `.=` up to 63x faster [abea3242][01237782][2ba7634c]
 
 <br><br><br><br><br><br>
@@ -182,3 +181,4 @@ New in 2018.02:
     + Test whatever curries with 3+ args do not duplicate p6bindsig op [0d0fe793]
     + [NQP Bump] Brings 10 commits [704b1cfb]
     + Cover spesh crash in duplicate `use Test` [f7489055]
+    + Use raw param on default eagerizer in &POSITIONS [a4aceb08]
