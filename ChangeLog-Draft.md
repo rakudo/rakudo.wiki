@@ -58,8 +58,9 @@ New in 2018.02:
     + Various fixes for the JVM backend [a2499c90][1f223190][f2188e45]
     + Various improvements to produced messages [8ffbc43b][7f07f68f][34b3356f]
         [de2d8296][1c894e41][d419afe4]
+    + Fixed encoding of ›, ˜, œ, ž, Ÿ, ™ and š with the windows-1252 (Latin) encoding
   + Additions:
-    + Added windows-1251 encoding to the list of possible encodings [c73cb78f]
+    + Added windows-1251 (Cyrillic) encoding to the list of possible encodings [c73cb78f]
         [4507a565]
     + Added support for .= to init sigilless vars [8ba3c86e]
     + Added compile time LiteralType error for native vars [e930e253]
