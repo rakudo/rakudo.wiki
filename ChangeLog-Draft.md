@@ -180,3 +180,5 @@ New in 2018.02:
     + [NQP Bump] Brings 28 commits [beaad7b9]
     + Remove trailing whitespace [7a15d9de]
     + Test whatever curries with 3+ args do not duplicate p6bindsig op [0d0fe793]
+    + [NQP Bump] Brings 10 commits [704b1cfb]
+    + Cover spesh crash in duplicate `use Test` [f7489055]
