@@ -27,6 +27,7 @@ New in 2018.02:
     + Fixed error when throwing error during setting compilation [c820e4be]
     + Fixed crashes with compile time evaluation of Whatever curry [7c1f0b41]
     + Fixed crash in Proxy.perl [902f45f5]
+    + Fixed encoding of ›, ˜, œ, ž, Ÿ, ™ and š with the windows-1252 (Latin) encoding [4507a565]
     + Fixed state vars in `do`-ed loops [299e8526]
     + Fixed whatever curry with regexes [d80fc376]
     + Fixed crashes with compile time evaluation of `where` thunks [95f23a56]
@@ -58,7 +59,6 @@ New in 2018.02:
     + Various fixes for the JVM backend [a2499c90][1f223190][f2188e45]
     + Various improvements to produced messages [8ffbc43b][7f07f68f][34b3356f]
         [de2d8296][1c894e41][d419afe4]
-    + Fixed encoding of ›, ˜, œ, ž, Ÿ, ™ and š with the windows-1252 (Latin) encoding
   + Additions:
     + Added windows-1251 (Cyrillic) encoding to the list of possible encodings [c73cb78f]
         [4507a565]
