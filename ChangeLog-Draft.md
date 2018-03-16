@@ -1,26 +1,63 @@
 **⚠ Feel free to edit this page.**
 
 New in 2018.03:
-
   + SPECIAL NOTES:
-    + …
-  + Security:
-    + … [abcd1234]
-  + Deprecations:
-    + … [abcd1234]
+    + !!TODO!! mention .comb change again?
   + Fixes:
-    + … [abcd1234]
+    + Fixed various sleep() issues [e3c4db73]
+    + Fixed <0/0> to be False [748d1a57]
+    + Improved Test.pm6's like/unlike [7c1a6cac]
+    + Fixed failure to sink last statements of `for` loops [4c5b81fe]
+    + Removed unneeded candidates in &say and &note [3a0d53ce]
+    + Made Str.comb(Regex) return a Seq [1da07530]
+    + Fixed &say and &note to not auto-thread [b62e0eb7][355b2eb5]
+    + Differentiated precomp NC sub setup markers [b27c548f][ec5edcae]
+    + Moved chrs() logic to List.chrs and made chrs() the gateway [1894eace]
+    + Moved ords() logic to Str.ords [61176475]
+    + Removed Range.clone-with-op / Fixed bug on ops with subclasses of Range [440fceac]
+    + Fixed wrong assumption of Junction execution order [207313be][89f33bbe][e9cff795]
+    + Fixed cases of mis-scoped QAST::Block of regexes [fb882d49]
+    + Fixed .grep(Regex) on Hyper/Race Seqs [5e462e12]
+    + Fixed &dd to not handle Failures [7773c3d5][65874b15]
+    + HLLize items before testing for type in Buf [29fdb75a][3d735975]
+    + Made Int:D (elem) Range:D be independent of size of Range [de30c162]
+    + Straightened up `$/` handling in Str.subst[-mutate] [874fcdda]
+    + Fixed Metamodel shortname assignments [ce08683f]
+    + Fixed Pair.clone [5031dab3]
+    + Various improvements to produced messages [a4f9090e][235d3f1c]
+        [3b350739][5ae1bbe1][52176c3c]
   + Additions:
-    + … [abcd1234]
+    + Implemented IO::CatHandle.handles [d5baa036][eb064922]
+    + Made signal handlers cancellable [db010b84][a31579c7]
+    + “datagram”-oriented API for udp sockets [67f36e36][b406b320][dd2c9019]
+    + Added support for replacement and strict setting with Buf.decode [0d796fb0]
+    + Added support to Encoding::Decoder to use replacements [ea92f550]
   + Removals:
-    + … [abcd1234]
-  + Build system:
-    + … [abcd1234]
+    + Removed no longer used DELETEKEY helper sub [6f2cbcf7]
   + Efficiency:
-    + … [abcd1234]
+    + Optimized Uni.list to reify 15x faster (on 10000-char str) [8b7385d8]
+    + Made Str.perl 43x faster for some chars [ba6b84bd]
+    + Optimize Str.perl by making uniprop(Int, Str) 2.7x faster [6ac56cc0]
+    + Made Rational.Str 28% faster [008b9279]
+    + Made internal RETURN-LIST sub faster for common case [3a4056bf]
+    + Made Num.Bool 9x faster [2a42cdbb]
+    + Nano-optimized supervisor thread sleep [4617976d][85ad0eba]
+    + Add special cases for infix:<,> thar are 10% faster [b6e5d7fc][48c46fa7]
+        [90079357][ddf00078][d5a148c0]
+    + Made Channel.receive/receive-nil-on-close 2.5% faster [4054ca68]
+    + Reduced the number of DYNAMIC calls when hypering (significantly) [598832cc]
+    + Made Channel.poll 2x fast [eff92f94]
+    + Made HyperIteratorBatcher.produce-batch 3.6x faster [8026cef8]
   + Internal:
-    + … [abcd1234]
-
-<br><br><br><br><br><br>
-  + IGNORE&DELETE:
-    + … [abcd1234]
+    + Make all explicit only subs a multi [16b57af5][55bc053c][182b7ea5][63775474][c2d0d3ac][cdb45fa5][4f473867][bf5e3357][5210d702][b704a175][4c67498f]
+[7d72387b][838782b7][abfbd1ab][6d6a69fd][c1d2a5bc][4da2418a][62fc3118][d3f50dba][b9f40fea][dfef8283][9a0a7bdd][32b08035][51fccdfe][474c512c][4f04698f][423e7cc0][ae4204c5][8cba0846][1b94ff6f][5490bacd][e1b711ae][a23684f3][804c009a][f5b23a55]
+    + Marked many subs as “only” [1be26afb][25bedf88]
+    + Marked set ops as “pure” on their proto only [af353894]
+    + Made unicode operators aliases of corresponding ascii subs [254f477e][aadd3c12][bc52fefa][a2100ec7][2e7a0e59]
+    + Privatize the cat of IO::CatHandle [639c6da0]
+    + Added nqp::getppid [fed92e3b]
+    + Many profiler improvements [fed92e3b][a5a6c778][dd2c9019]
+    + Made substr() just a front for Str.substr [7835652d][b688a6f3]
+    + Made substr-rw() just a front for Str.substr-rw [038837f8]
+    + Moved substr/substr-rw catcher methods from Any to Cool [aad79f8a]
+    + Remote Debug Support on MoarVM [ffeff74e][e32bda21]
