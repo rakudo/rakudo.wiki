@@ -51,7 +51,7 @@ New in 2018.03:
     + Made Channel.poll 2x fast [eff92f94]
     + Made HyperIteratorBatcher.produce-batch 3.6x faster [8026cef8]
   + Internal:
-    + Make all explicit only subs a multi [16b57af5][55bc053c][182b7ea5][63775474][c2d0d3ac][cdb45fa5][4f473867][bf5e3357][5210d702][b704a175][4c67498f]
+    + Turned many subs into multis [16b57af5][55bc053c][182b7ea5][63775474][c2d0d3ac][cdb45fa5][4f473867][bf5e3357][5210d702][b704a175][4c67498f]
 [7d72387b][838782b7][abfbd1ab][6d6a69fd][c1d2a5bc][4da2418a][62fc3118][d3f50dba][b9f40fea][dfef8283][9a0a7bdd][32b08035][51fccdfe][474c512c][4f04698f][423e7cc0][ae4204c5][8cba0846][1b94ff6f][5490bacd][e1b711ae][a23684f3][804c009a][f5b23a55]
     + Marked many subs as “only” [1be26afb][25bedf88]
     + Marked set ops as “pure” on their proto only [af353894]
