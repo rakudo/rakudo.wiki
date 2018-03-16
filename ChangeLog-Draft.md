@@ -1,5 +1,7 @@
 **⚠ Feel free to edit this page.**
 
+**⚠ TODO: slight fixes + rewording**
+
 New in 2018.03:
   + SPECIAL NOTES:
     + !!TODO!! mention .comb change again?
