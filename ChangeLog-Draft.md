@@ -1,6 +1,6 @@
 **⚠ Feel free to edit this page.**
 
-**⚠ TODO: slight fixes + rewording**
+**⚠ TODO: proofread**
 
 New in 2018.03:
   + SPECIAL NOTES:
