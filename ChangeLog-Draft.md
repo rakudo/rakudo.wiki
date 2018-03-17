@@ -32,6 +32,8 @@ New in 2018.03:
     + Fixed precomp files of NativeCall users containing absolute paths [51c4d4d8]
     + Made sure `samewith`-using routines aren't inlined [e12e305a]
     + Made sure MERGESORT-* don't leak low-level types [511bec0a]
+    + Fixed code generation bug affecting private methods calls in roles
+      where the target private method used a role parameter [21997b62]
     + Various improvements to produced messages [a4f9090e][235d3f1c]
         [3b350739][5ae1bbe1][52176c3c]
   + Additions:
