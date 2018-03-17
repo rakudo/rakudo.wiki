@@ -28,6 +28,10 @@ New in 2018.03:
     + Straightened up `$/` handling in Str.subst[-mutate] [874fcdda]
     + Fixed Metamodel shortname assignments [ce08683f]
     + Fixed Pair.clone [5031dab3]
+    + Indent pod tables in pod to text [57af8b84][dffbd68a]
+    + Fixed precomp files of NativeCall users containing absolute paths [51c4d4d8]
+    + Made sure `samewith`-using routines aren't inlined [e12e305a]
+    + Made sure MERGESORT-* don't leak low-level types [511bec0a]
     + Various improvements to produced messages [a4f9090e][235d3f1c]
         [3b350739][5ae1bbe1][52176c3c]
   + Additions:
@@ -52,9 +56,11 @@ New in 2018.03:
     + Reduced the number of DYNAMIC calls when hypering (significantly) [598832cc]
     + Made Channel.poll 2x fast [eff92f94]
     + Made HyperIteratorBatcher.produce-batch 3.6x faster [8026cef8]
+    + Many HyperToIterator speedups [0194ef46][6232d29e][34889beb]
+    + Gave IterationBuffer an .append for IterationBuffers [3e8ee991]
   + Internal:
     + Turned many subs into multis [16b57af5][55bc053c][182b7ea5][63775474][c2d0d3ac][cdb45fa5][4f473867][bf5e3357][5210d702][b704a175][4c67498f]
-[7d72387b][838782b7][abfbd1ab][6d6a69fd][c1d2a5bc][4da2418a][62fc3118][d3f50dba][b9f40fea][dfef8283][9a0a7bdd][32b08035][51fccdfe][474c512c][4f04698f][423e7cc0][ae4204c5][8cba0846][1b94ff6f][5490bacd][e1b711ae][a23684f3][804c009a][f5b23a55]
+[7d72387b][838782b7][abfbd1ab][6d6a69fd][c1d2a5bc][4da2418a][62fc3118][d3f50dba][b9f40fea][dfef8283][9a0a7bdd][32b08035][51fccdfe][474c512c][4f04698f][423e7cc0][ae4204c5][8cba0846][1b94ff6f][5490bacd][e1b711ae][a23684f3][804c009a][f5b23a55][4513c279]
     + Marked many subs as “only” [1be26afb][25bedf88]
     + Marked set ops as “pure” on their proto only [af353894]
     + Made Unicode operators aliases of corresponding ASCII subs [254f477e][aadd3c12][bc52fefa][a2100ec7][2e7a0e59]
