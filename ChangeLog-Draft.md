@@ -6,7 +6,7 @@ New in 2018.03:
   + SPECIAL NOTES:
     + Str.comb(Regex) was fixed to return a Seq instead of a
       List, making Str.comb always return a Seq. Code relying
-      on the specifics of the previous behavior might require little tweaks.
+      on the specifics of the previous behavior might require some tweaks.
   + Fixes:
     + Fixed various sleep() issues [e3c4db73]
     + Fixed <0/0> to be False [748d1a57]
