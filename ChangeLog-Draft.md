@@ -4,7 +4,9 @@
 
 New in 2018.03:
   + SPECIAL NOTES:
-    + !!TODO!! mention .comb change again?
+    + Str.comb(Regex) was fixed to return a Seq instead of a
+      List, making Str.comb always return a Seq. Code relying
+      on the specifics of the previous behavior might require little tweaks.
   + Fixes:
     + Fixed various sleep() issues [e3c4db73]
     + Fixed <0/0> to be False [748d1a57]
@@ -39,7 +41,7 @@ New in 2018.03:
   + Efficiency:
     + Optimized Uni.list to reify 15x faster (on 10000-char str) [8b7385d8]
     + Made Str.perl 43x faster for some chars [ba6b84bd]
-    + Optimize Str.perl by making uniprop(Int, Str) 2.7x faster [6ac56cc0]
+    + Optimized Str.perl by making uniprop(Int, Str) 2.7x faster [6ac56cc0]
     + Made Rational.Str 28% faster [008b9279]
     + Made internal RETURN-LIST sub faster for common case [3a4056bf]
     + Made Num.Bool 9x faster [2a42cdbb]
