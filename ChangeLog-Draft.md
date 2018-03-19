@@ -67,7 +67,7 @@ New in 2018.03:
     + Made Unicode operators aliases of corresponding ASCII subs [254f477e][aadd3c12][bc52fefa][a2100ec7][2e7a0e59]
     + Added nqp::getppid [fed92e3b]
     + Many profiler improvements, it now supports multi-threaded programs [fed92e3b][a5a6c778][dd2c9019]
-    + Made substr() just a front for Str.substr [7835652d][b688a6f3]
+    + Made substr() just a front for Str.substr [7835652d][b688a6f3][15ccfd33]
     + Made substr-rw() just a front for Str.substr-rw [038837f8]
     + Moved substr/substr-rw catcher methods from Any to Cool [aad79f8a]
     + Remote debug support on MoarVM [ffeff74e][e32bda21]
