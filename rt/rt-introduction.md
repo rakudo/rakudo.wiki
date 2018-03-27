@@ -32,9 +32,9 @@ submitting it.
 ## Issues with the Rakudo Compiler
 
 If you encounter a bug in the Rakudo Perl 6 compiler (the 'perl6' executable),
-please use the RT instance at perl6 queue on http://rt.perl.org/.
+please use github issue tracker: https://github.com/rakudo/rakudo/issues
 
-To open a ticket, no account is required. **Send an email to rakudobug *at* perl.org**.
+If you don't have a github account or just don't want to use it, you can also **send an email to rakudobug *at* perl.org** (no account is required).
 
 If you want to view existing tickets, you can use the links available
 at http://rakudo.org/tickets to provide a pre-selected set of RTs.
