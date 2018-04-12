@@ -54,6 +54,7 @@ New in 2018.04:
     + Add missing tools/build/check-nqp-version.pl [26518055]
     + Use correct nqp binary instead of relying on $PATH [eb71edcc]
     + Fix the Makefile on Solaris [affeaa79]
+    + Fix build system not noticing change to BOOTSTRAP.nqp [2ae3f484]
   + Efficiency:
     + Give R:I.IntRange its own .push-exactly [684a50d1]
     + Micro-optimize Channel.send [dc921b60]
@@ -165,6 +166,7 @@ New in 2018.04:
     + Merge pull request #1706 from ronaldxs/rakudo-t-RT-132238-match-hash-2 [9ff65564]
     + Merge pull request #1712 from ronaldxs/rakudo-t-RT-132238-match-hash-2 [318a9b09]
     + Merge pull request #1715 from ronaldxs/test-RT-122980-wrong-msg-semi [95481e26]
+    + Merge pull request #1727 from MasterDuke17/use_explicit_native_types_in_some_places [72c7c5bf]
 
     + [NQP Bump] a116cfb [MoarVM Bump] Brings 5 commits [a2a2a745]
     + [NQP Bump] 8b5d8e3 [MoarVM Bump] Brings 2 commits [63617a8d]
@@ -215,3 +217,4 @@ New in 2018.04:
     + Update 05-messages/03-errors.t to add test for RT #122980 and check for the invalid "missing semicolon" message. The rakudo versions with the problem were over three years old and the Test libraries were not compatible with 2018 03-errors.t so testing with a symptomatic version had to be manually jury rigged. If test is still wanted think about the best that can be done. [1c33453c]
     + Fix new test on Windows [404f3021]
     + Remove superfluous > 0 [28c9ae4f]
+    + Use explicit native types in some places [9d52444d]
