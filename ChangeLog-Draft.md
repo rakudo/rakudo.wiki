@@ -1,5 +1,6 @@
 **⚠ Feel free to edit this page.**
-**⚠ ATM This is a very rough draft, everything will change ⚠**
+
+**⚠ This is a very rough draft, everything will change ⚠**
 
 New in 2018.04:
   + SPECIAL NOTES:
