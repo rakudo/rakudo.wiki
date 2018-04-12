@@ -6,9 +6,9 @@ New in 2018.04:
   + SPECIAL NOTES:
     + …
   + Security:
-    + … [abcd1234]
+    + …
   + Deprecations:
-    + … [abcd1234]
+    + …
   + Fixes:
     + Fix bug mapping windows1252/windows1251 without a dash [c9c5f341]
     + Make sure .encode and .decode accept the same encoding aliases [5298b7aa]
