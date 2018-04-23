@@ -1,6 +1,6 @@
 Rakudo is an implementation of
-[Perl 6](http://design.perl6.org/)
-that runs on the [Moar virtual machine](http://moarvm.com/) as well as the JVM.
+[Perl 6](https://github.com/perl6/roast)
+that runs on the [Moar virtual machine](https://moarvm.com/) as well as the JVM.
 
 See also: [NQP wiki](https://github.com/perl6/nqp/wiki)
 
@@ -13,15 +13,15 @@ See also: [NQP wiki](https://github.com/perl6/nqp/wiki)
 
 If you just want to use Perl 6, you can read about it and download it at these sites:
 
-* [Get Rakudo Perl 6](http://rakudo.org/how-to-get-rakudo)
+* [Get Rakudo Perl 6](https://rakudo.org/files)
 
-* [Perl 6](http://perl6.org)
+* [Perl 6](https://perl6.org)
 
-* [Perl 6 Language Documentation](http://doc.perl6.org)
+* [Perl 6 Language Documentation](https://docs.perl6.org)
 
-* [Rakudo blogs/news](http://rakudo.org)
+* [Rakudo blogs/news](https://rakudo.org)
 
-* [Perl 6 Modules](http://modules.perl6.org)
+* [Perl 6 Modules](https://modules.perl6.org)
 
 # Helpers, Developers
 
