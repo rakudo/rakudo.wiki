@@ -1,7 +1,5 @@
 **⚠ Feel free to edit this page.**
 
-**⚠ TODO: Proofread and do minor touches ⚠**
-
 New in 2018.04:
   + Fixes:
     + Fixed bug mapping windows1252/windows1251 without a dash [c9c5f341]
@@ -69,11 +67,10 @@ New in 2018.04:
     + Made List.roll about 20x faster [c53fde3e]
     + Made Map/TypedHash.roll about 30% faster [6a6bb23d][5981f81b]
     + Made unwrapped `dispatch:<var>` curriable (`*.&uc` 7.6x faster) [f174d4b4]
-    + Gave `%h<a>:delete` and `%h<a>:exists` their own candidates [d3eefa21]
-    + Gave `@a[1]:delete` and `@a[1]:exists` their own candidates [6ad6dcbb]
-    + Implement optimized Iterator methods for `42 xx ...` [5f256bae]
-    + Mark reification target .push / .append as --> Nil [d9869e53]
-    + Use nqp::elems instead of .elems for native arrays [5ec4a5ab]
+    + Gave `%h<a>:delete` and `%h<a>:exists` their own candidates (1.5x faster) [d3eefa21]
+    + Gave `@a[1]:delete` and `@a[1]:exists` their own candidates (1.5x faster) [6ad6dcbb]
+    + Implemented optimized Iterator methods for `42 xx ...` [5f256bae]
+    + Made copying native arrays about 9% faster [5ec4a5ab]
     + Made CurriedRoleHOW.accept_type 1% faster [8c265f9b]
     + Made `my int @a = ^100` about 40% faster [e8ec81db]
     + Made initialization of int(8|16|32|64)/num(32|64) arrays 9x as fast [40815d16]
@@ -94,6 +91,7 @@ New in 2018.04:
         [eefccc18][0756076b][a3da6ac5][8e2ee64e][29b7f464][111f67a4]
         [7c510611][82b19b1f][12a38f1f][74b75599][850765f7][1f98b1bb]
         [617624f5][a53811cd][7b5ccaa6][518f2c31][d393b828][31b072c6]
+        [d9869e53]
   + Internal:
     + Moved proto method splice: Mu -> Any [88d61bd9]
     + ±Inf/NaN are now treated as any other Num [e348b8f2]
