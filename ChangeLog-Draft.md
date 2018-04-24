@@ -154,6 +154,7 @@ New in 2018.04:
     + [NQP Bump] Brings 2 commits [b0cc3543]
     + [NQP Bump] 888e05af8 [MoarVM Bump] 05d589e5c f […] [1c6701b9]
     + [NQP Bump] a24e43d [MoarVM Bump] 876aa90 Ensur […] [db7e79a0]
+    + [NQP Bump] Brings 4 commits [79ed89ba]
 
     + Clear up nqp code in IO::Handle.open [18eda3ea]
     + Oops. 2018.0𝟯 [96570c5c]
@@ -200,3 +201,5 @@ New in 2018.04:
     + Merge pull request #1620 from Kaiepi/nativecall [a138dcf5]
     + Use better conditional [ae9486c7][c103459d]
     + Direct users to rakudo.org bugs page for info on bug reporting [d4a6b92f]
+    + [jvm] Skip the type check for Associative for slurpy names when compiling the setting [1ae4d2d4]
+    + List setting JAVA_OPTS as an alternative to avoid out-of-mem error [f0522df0]
