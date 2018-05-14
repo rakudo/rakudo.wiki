@@ -14,6 +14,7 @@
 
 | Week | Time span |
 |------|-----------|
+| [Week 19](https://gist.github.com/61ec075bdfab44d1b1dac02c150f4d94) | ≈2018-05-07T00:00:00Z ⌁ ≈2018-05-14T00:00:00Z|
 | [Week 18](https://gist.github.com/ea59754327f31447c21d1e8be869f03b) | ≈2018-04-30T00:00:00Z ⌁ ≈2018-05-07T00:00:00Z|
 | [Week 17](https://gist.github.com/d7518e2e6e778658497535dd3fcce8cf) | ≈2018-04-23T00:00:00Z ⌁ ≈2018-04-30T00:00:00Z|
 | [Week 16](https://gist.github.com/7de3eeed5906f78022d8e3d05011b558) | ≈2018-04-16T00:00:00Z ⌁ ≈2018-04-23T00:00:00Z|
