@@ -1,26 +1,93 @@
 **⚠ Feel free to edit this page.**
 
-New in 2018.05:
+**⚠ TODO: reword some commits**
 
-  + SPECIAL NOTES:
-    + …
-  + Security:
-    + …
-  + Deprecations:
-    + …
+New in 2018.05:
   + Fixes:
-    + …
+    + Move .assuming from Block to Code [6e8dc6f1]
+    + Do not .Int `second` units in DateTime.later/.earlier [656ff77b]
+    + Fix spurious unhandled Failures caused by require [666eb3ab]
+    + Make sure to wrap error string in Exception object [7b336519]
+    + IO::Handle.seek is documented as returning True [24a90774]
+    + Make CallFrame skip over thunk-like things [0d216bef]
+    + X::NYI uses optional $.feature in method message [a7c03101]
+    + Reduce Rats before generating WHICH [8cd70d1e]
+    + Fix smartmach exception explosion [97d5d83e]
+    + More robust code detection in subsets [ede507b7][febcb917]
+    + Make build of BOOTSTRAP.moarvm reproducible [39227d54][56c03572]
+    + Simplify Signature.perl/gist for unnamed invocants [71159bed][f14dc6bd]
+    + Make sure we can .perl uninitialized native strings [b12fba38]
+    + .gist of native arrays [4e88fa15]
+    + Finetune postcircumfix:<[ ]>(array,Range) [c69179cc][e0ad668e]
+    + [JVM] Handle generic types in coercions on params [7d2940ee]
+    + [JVM] Typed exception if parameter constraint fails [cc57d06a]
+    + Fix overzealous X::Syntax::NoSelf throwage [9b915f09]
+    + Various improvements to produced messages [0de80523][b4973115][22d08069]
   + Additions:
-    + …
+    + Support shapes for HAS scoped attributes [4c3807c5][7847768c]
+    + Implement NativeCall CArray.allocate method [a02131d5]
   + Removals:
-    + …
+    + Remove 5to6 perlform error messages [3f350912]
+    + Remove 4to6 error messages [4ac9915e]
+    + Remove 5to6 error message for deprecated var [cf35764d]
+    + Remove unused/unimplemented/unhelpful 5to6 messages [44538f50]
+    + Re-add $#foo 5to6 error message [5ce24929]
   + Build system:
-    + …
+    + Don't hardcode gmake locations (#1774) [abd88a94]
   + Efficiency:
-    + …
+    + Use new tryfindmeth op for the sink code-gen [d53fe90a]
+    + Make Int.lsb 2x faster [9e2dacd4]
+    + Make Int.msb 2x faster [775a42ee]
+    + Micro-optimize Rational.Str [aa18140e]
+    + Make [^42] slices on native arrays about 23x faster [67a31600][f038e12d][09cbe679]
+    + Make native array.splice(offset) about 2x faster [ee1ba153]
+    + Make native array.splice(offset,size) about 25% faster [4ab2f2cd]
+    + Extract CLONE_SLICE to none-type specific part [da646aa2]
+    + Avoid calling STORE with huge number of arguments for array literals [776ff354]
+    + Rewrote Rat / FatRat stringification to be much faster. [e0dca0cc]
+    + Turn MAKE_REGEX into multis [32a78996]
+    + Make @a.splice(offset) about 20% faster [8d12d5b4]
+    + Make @a.splice(offset,length,...) about 20% faster [a5d46b42]
   + Internal:
-    + …
+    + nqp::slice op [090432bb]
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
-    + …
+    + Condense three IO::Path.new multis down to one... [4120b226]
+    + Revert "Condense three IO::Path.new multis down to one..." [50f76831]
+
+    + Merge branch 'master' into post-release-2018.04 [df0b95df]
+    + Merge pull request #1773 from rakudo/post-release-2018.04 [8c617cfa]
+    + Merge branch 'better-sink-code-gen' [c40fc5d7]
+    + Merge pull request #1766 from MasterDuke17/condense_IO_Path.new_multis [93baa290]
+
+    + Bump MoarVM/nqp [6c1983a9]
+    + Bump MoarVM/NQP and update Unicode name tests for changes [94b4783d]
+    + Bump NQP to correct failing nqp test [a51112eb]
+    + Bump NQP to get latest NFA fixes [29b092c9]
+    + [NQP Bump] Brings 5 commits [3d6e25c6]
+    + Bump nqp/moar for inlined fixed sized CArray support [dbc527d4]
+    + Bump MoarVM/NQP [305c1d6c]
+    + [NQP Bump] Brings 2 commits [086980d4]
+    + Use new nqp::numify op for Num parsing [40d887c8]
+    + Merge pull request #1784 from ufobat/patch-1 [ed740406]
+    + Bump NQP [eac5ae1d]
+    + Update the Unicode name test for the recent changes [a1aa1b62]
+    + Merge branch 'release/2018.04.1+' [a957b712]
+    + Merge pull request #1792 from jsimonet/master [1447f41e]
+    + Bump NQP/Moar + jvm/js fixes [6ae0526f] # ⚠⚠ maybe something to mention
+    + Bump NQP to get the latest bunch of jit fu [852464a6]
+    + Proper spelling of Paweł Murias [df4de34a]
+    + Merge pull request #1802 from MasterDuke17/micro-optimization_of_Rational.Str [f8c48450]
+    + Merge pull request #1779 from Kaiepi/nativecall [e5b10f2b]
+    + Remove some trailing whitespace [4264c9e5]
+    + Add test for RT#123380 (REPL tests go in rakudo tree) [755627cb]
+    + Merge pull request #1806 from skids/rt123380test [16bc0cce]
+    + Bump NQP to get the latest JITted opcodes [a16eeac7]
+    + Bump NQP to hopefully fix #1810 [c66a6f0e]
+    + Merge pull request #1814 from gfldex/#1813 [284f16da]
+    + Merge pull request #1823 from MasterDuke17/speed_up_MAKE_REGEX [79af50f6]
+    + Merge pull request #1822 from thundergnat/fast-fatrats [f72a6a49]
+    + Bump NQP to get the latest JIT improvements [fb86392c]
+    + Bump NQP to get the latest MoarVM improvements [20e2f1d2]
+    + Bump Moar to get the latest fixes / improvements [9aa6747f]
