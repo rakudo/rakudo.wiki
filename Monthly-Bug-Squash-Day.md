@@ -2,7 +2,7 @@ Every first Saturday of a month is a Bug Squash Day 🐞🔨 (a.k.a. Community B
 
 ## Dates
 |   Date     | Repository  |  How to contribute | Before | Result |
-|------------|-------------|--------------------|--------|--------|
+|:----------:|:-----------:|:------------------:|--------|--------|
 | [~2017-09-02~](http://blogs.perl.org/users/zoffix_znet/2017/08/youre-invited-community-bug-squashathon.html) | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | 280 issues | [contributors: 21 <br> commits: 264ᵃ <br> issues closed: 51 <br> issues opened: 28](https://gist.github.com/Whateverable/fea65db631511cb1913352df5cd397d8) | 
 | [~2017-10-07~](https://raw.githubusercontent.com/perl6/marketing/master/TablePosters/SQUASHathon/2017.10/v1--CommunityBugSquashathon.jpg) | **[rakudo](https://github.com/rakudo/rakudo/) ([tickets](https://fail.rakudo.party/))**<br>Also tracked:<br>[NQP](https://github.com/perl6/nqp), [MoarVM](https://github.com/MoarVM/MoarVM), [roast](https://github.com/perl6/roast)| [**Rakudo SQUASHathon Guide**](https://github.com/rakudo/rakudo/wiki/Rakudo-SQUASHathon-Guide)<br>[CONTRIBUTING.md](https://github.com/rakudo/rakudo/blob/nom/CONTRIBUTING.md) | 1676 tickets | [contributors: 18ᵇ <br> tickets resolved: 17<br>tickets half‑resolved: 6<br>tickets updated: 20<br>tickets opened: 11](https://gist.github.com/AlexDaniel/0cdb8ea5bd55a7a3feabc4b0701a20e1)<br>[other statsᵃ](https://gist.github.com/f60a0b881294d527565d9ecd2b5a1cbf) |
 | [~2017-11-04~](https://twitter.com/zoffix/status/924232852551716864) | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | 294 issues | [contributors: 12 <br> commits: 74ᵃ <br> issues closed: 23 <br> issues opened: 8](https://gist.github.com/Whateverable/88c95ec07093bf7a5934be4d4494b541) |
@@ -14,9 +14,9 @@ Every first Saturday of a month is a Bug Squash Day 🐞🔨 (a.k.a. Community B
 | [~2018-05-05~](https://dev.to/jj/squashing-perl-6-documentation-bugs-one-at-a-time-4ojn) | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | 257 issues | [contributors: 18<br>commits: 97ᵃ<br>issues closed: 31<br>issues opened: 7](https://gist.github.com/11966854630519253293585849bb5d91) |
 | 🍕🍕🍕🍕🍕<br>**2018-06-02**<br>🍕🍕🍕🍕🍕 | [whateverable](https://github.com/perl6/whateverable/) |  |  | |
 | 2018-07-07 | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | | |
-| 2018-08-04 | TBA |  |  | |
+| 2018-08-04 | Ecosystem<br>[unbitrot](https://en.wikipedia.org/wiki/Software_rot) |  |  | |
 | 2018-09-01 | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | | |
-| 2018-10-06 | TBA |  |  | |
+| 2018-10-06 | Modules that<br>need help |  |  | |
 | 2018-11-03 | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | | |
 | 2018-12-03 | TBA |  |  | |
 
