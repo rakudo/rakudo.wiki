@@ -10,7 +10,7 @@ New in 2018.05:
     + Make sure to wrap error string in Exception object [7b336519]
     + Make IO::Handle.seek always return True [24a90774]
     + Make CallFrame skip over thunk-like things [0d216bef]
-    + X::NYI uses optional $.feature in method message [a7c03101]
+    + Fix unwanted warnings in X::NYI when $.feature is omited [a7c03101]
     + Reduce Rats before generating WHICH [8cd70d1e]
     + Fix smartmach exception explosion [97d5d83e]
     + More robust code detection in subsets [ede507b7][febcb917]
