@@ -8,7 +8,7 @@ New in 2018.05:
     + Do not .Int `second` units in DateTime.later/.earlier [656ff77b]
     + Fix spurious unhandled Failures caused by require [666eb3ab]
     + Make sure to wrap error string in Exception object [7b336519]
-    + IO::Handle.seek is documented as returning True [24a90774]
+    + Make IO::Handle.seek always return True [24a90774]
     + Make CallFrame skip over thunk-like things [0d216bef]
     + X::NYI uses optional $.feature in method message [a7c03101]
     + Reduce Rats before generating WHICH [8cd70d1e]
