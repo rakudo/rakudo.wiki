@@ -1,6 +1,6 @@
 **⚠ Feel free to edit this page.**
 
-**⚠ TODO: reword some commits**
+**⚠ TODO: reword many commits and add missing ones**
 
 New in 2018.05:
   + Fixes:
