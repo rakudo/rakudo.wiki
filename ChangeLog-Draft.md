@@ -31,7 +31,7 @@ New in 2018.05:
     + Various improvements to produced messages [7b336519][0de80523][b4973115][22d08069]
   + Additions:
     + Added shapes support for HAS scoped attributes [4c3807c5][7847768c]
-    + Implemented NativeCall CArray.allocate method [a02131d5]
+    + Added NativeCall CArray.allocate method [a02131d5]
     + Added "use p5isms" pragma to stop complaints about Perl 5 traps [8ae82a55][8ccda189][7bde26fc]
   + Removals:
     + Removed some 5to6 error messages [3f350912][4ac9915e]
