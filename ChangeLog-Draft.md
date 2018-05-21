@@ -41,14 +41,13 @@ New in 2018.05:
   + Efficiency:
     + Made Int.lsb 2x faster [9e2dacd4]
     + Made Int.msb 2x faster [775a42ee]
-    + Micro-optimize Rational.Str [aa18140e]
     + Made Range slices on native arrays about 23x faster [67a31600][f038e12d][09cbe679][c69179cc]
     + Made .splice on native arrays up to 2x faster [ee1ba153][4ab2f2cd][da646aa2][e0ad668e]
     + Made Rat / FatRat stringification up to 200x faster [e0dca0cc]
     + Made creation of regexes up to 30% faster [32a78996]
     + Made @a.splice(offset) about 20% faster [8d12d5b4][a5d46b42][8bde96d2]
     + Made module loading 10ms faster by avoiding IO::relative [849ba56d]
-    + Other minor optimizations [d53fe90a][776ff354][ac6e26e8][073a7f50][54e390f5]
+    + Other minor optimizations [d53fe90a][aa18140e][776ff354][ac6e26e8][073a7f50][54e390f5]
   + Internal:
     + Introduced nqp::slice op [090432bb]
 
