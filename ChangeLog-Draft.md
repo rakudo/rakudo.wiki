@@ -3,6 +3,11 @@
 **⚠ TODO: final touches and slight rewording of remaining commits**
 
 New in 2018.05:
+  + SPECIAL NOTES:
+    + Corresponding MoarVM release introduces hash randomization to prevent
+      DDoS attacks. Among other things, this may affect user tests that
+      expect keys or values returned from a Hash object to be in the
+      same order every run.
   + Fixes:
     + Made .assuming available in WhateverCodes [6e8dc6f1]
     + Fixed truncation of seconds in DateTime.later/.earlier [656ff77b]
@@ -17,14 +22,12 @@ New in 2018.05:
     + Simplified Signature.perl/gist for unnamed invocants [71159bed][f14dc6bd]
     + Made it possible to call .perl on uninitialized native strings [b12fba38]
     + Made .gist on native / non-native arrays similar [4e88fa15]
-    + [JVM] Handle generic types in coercions on params [7d2940ee]
-    + [JVM] Typed exception if parameter constraint fails [cc57d06a]
     + Fixed overzealous X::Syntax::NoSelf throwage [9b915f09]
-    + Remove warning when smartmatching an Iterable type object [385308d3]
+    + Fixed smartmatching an Iterable type object [385308d3]
     + Fixed unexpected POD table failures [2cda7a19]
     + Made pass() and flunk() more consistent [82b3a894]
-    + [JVM] Implement output buffering for file handles [be35160d]
     + Fixed distribution path format on windows [4cacbf66]
+    + Various fixes for the JVM backend [7d2940ee][cc57d06a][be35160d]
     + Various improvements to produced messages [7b336519][0de80523][b4973115][22d08069]
   + Additions:
     + Added shapes support for HAS scoped attributes [4c3807c5][7847768c]
@@ -34,21 +37,20 @@ New in 2018.05:
     + Removed some 5to6 error messages [3f350912][4ac9915e]
         [5ce24929][cf35764d][44538f50]
   + Build system:
-    + Don't hardcode gmake locations [abd88a94]
+    + Fixed Configure script to not assume gmake location [abd88a94]
   + Efficiency:
-    + Use new tryfindmeth op for the sink code-gen [d53fe90a]
     + Made Int.lsb 2x faster [9e2dacd4]
     + Made Int.msb 2x faster [775a42ee]
     + Micro-optimize Rational.Str [aa18140e]
     + Made Range slices on native arrays about 23x faster [67a31600][f038e12d][09cbe679][c69179cc]
     + Made .splice on native arrays up to 2x faster [ee1ba153][4ab2f2cd][da646aa2][e0ad668e]
-    + Avoid calling STORE with huge number of arguments for array literals [776ff354][ac6e26e8][073a7f50][54e390f5]
     + Made Rat / FatRat stringification up to 200x faster [e0dca0cc]
     + Made creation of regexes up to 30% faster [32a78996]
     + Made @a.splice(offset) about 20% faster [8d12d5b4][a5d46b42][8bde96d2]
     + Made module loading 10ms faster by avoiding IO::relative [849ba56d]
+    + Other minor optimizations [d53fe90a][776ff354][ac6e26e8][073a7f50][54e390f5]
   + Internal:
-    + nqp::slice op [090432bb]
+    + Introduced nqp::slice op [090432bb]
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
@@ -101,3 +103,8 @@ New in 2018.05:
     + Temporarily remove 2018.05 section [450663bc]
     + Revert "Make @a.splice(offset,length,...) about 20% faster" [3642a879]
     + Revert "Revert "Make @a.splice(offset,length,...) about 20% faster"" [fb0654cf]
+    + Limit slice end index in splice implementation [f93ee2d1]
+    + Merge pull request #1845 from jstuder-gh/splice_slice_end [4537a8e5]
+    + Fix reentrance of array initialization [f98ea64d]
+    + [NQP Bump] Brings 3 commits [faaa2f24]
+    + Minor release_guide tweaks [791c3e35]
