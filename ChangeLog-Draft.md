@@ -1,6 +1,6 @@
 **⚠ Feel free to edit this page.**
 
-**⚠ TODO: final touches and slight rewording of remaining commits**
+**⚠ TODO: proofreading**
 
 New in 2018.05:
   + SPECIAL NOTES:
