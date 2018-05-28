@@ -17,7 +17,7 @@ Every first Saturday of a month is a Bug Squash Day 🐞🔨 (a.k.a. Community B
 | 2018-08-04 | Ecosystem<br>[unbitrot](https://en.wikipedia.org/wiki/Software_rot) |  |  | |
 | 2018-09-01 | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | | |
 | 2018-10-06 | Modules that<br>need help |  |  | |
-| 2018-11-03 | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | | |
+| 2018-11-03 | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md)<br>(coming soon)| | |
 | 2018-12-03 | TBA |  |  | |
 
 *ᵃ – (optimistic) the number of commits can be over-estimated due to branch synchronizations*<br>
