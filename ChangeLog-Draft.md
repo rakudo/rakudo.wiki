@@ -17,7 +17,6 @@ New in 2018.06:
     + clean up code, expand space chars considered when normalizing text [cb66dfcc][6f1b1cb6][e1e7e4c6][cc28ce37][e776ded7]
     + Execute code in elided duplicate argument pair values [fc57f9f0][73297600]
     + Make sure "use isms <Perl5>" also works for "rand" [d1d31fd5]
-    + Look up DEPRECATED at the *end* of compilation 
     + We don't need HLL Bools here [154d9855]
     + Move &DEPRECATED to Rakudo::Deprecations.DEPRECATED [472f6e48][89a4cf0d][afbbf8f8][2fa08d5e]
     + Reinstate &DEPRECATED as a shim to fix ecosystem fallout [874ead51]
