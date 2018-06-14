@@ -41,7 +41,7 @@ New in 2018.06:
     + Streamline creation of HyperWorkBatchIterator a bit [20bf96f9]
     + Make .minpairs/.maxpairs about 25% faster [788cda94]
   + Internal:
-    + Turn BIND-KEY into multis [1c1acbc2]
+    + Turn Hash.BIND-KEY into multis [1c1acbc2]
     + Support hllization of Perl 6 hashes -> NQP hashes [e4ecf5e5]
     + Use a MoarVM spesh plugin for private method calls [51ff83c7]
     + Use a spesh plugin for $foo.Qual::Ified::meth() [f6f43d58]
