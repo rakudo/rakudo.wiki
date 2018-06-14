@@ -16,7 +16,7 @@ New in 2018.06:
     + Fix for GH #1852: pod converts non-breaking space into normal space [75430ac9]
     + clean up code, expand space chars considered when normalizing text [cb66dfcc][6f1b1cb6][e1e7e4c6][cc28ce37][e776ded7]
     + Execute code in elided duplicate argument pair values [fc57f9f0][73297600]
-    + Make sure "use p5isms" also works for "rand" [d1d31fd5]
+    + Make sure "use isms <Perl5>" also works for "rand" [d1d31fd5]
     + Look up DEPRECATED at the *end* of compilation 
     + We don't need HLL Bools here [154d9855]
     + Move &DEPRECATED to Rakudo::Deprecations.DEPRECATED [472f6e48][89a4cf0d][afbbf8f8][2fa08d5e]
@@ -28,7 +28,7 @@ New in 2018.06:
     + Fix arg type in X::Str::Sprintf::Directives::Count [4b28f2cd]
 
   + Additions:
-    + Allow for :api<something> [affc218f]
+    + Allow for :api<something> in preparation for full zef / ecosystem support [affc218f]
     + Add .perl method to Distributions [18f9de61]
   + Removals:
     + Revert "Fix backwards compatibility with installers using the old Distribution class" [2acbe7fc]
