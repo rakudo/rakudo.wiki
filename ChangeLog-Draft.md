@@ -32,7 +32,7 @@ New in 2018.06:
   + Removals:
     + Revert "Fix backwards compatibility with installers using the old Distribution class" [2acbe7fc]
     + Move pack/unpack support to lib/experimental.pm6 (no functional change) [9472fdfd][edc6ac6b]
-    + Rename 'use p5isms' to more general 'use isms <Perl5>' [4109ce36][c80ea2f2][56dbd735][148d7c56][95aa77c9]
+    + Rename 'use p5isms' to more general 'use isms \<Perl5>' [4109ce36][c80ea2f2][56dbd735][148d7c56][95aa77c9]
   + Build system:
     + …
   + Efficiency:
