@@ -83,6 +83,7 @@ my %h = 42 ⇒ 62 # yeaah!
 
 === √ ∛ ∜
 {{{√}}}, {{{∛}}} and {{{∜}}}. Probably as prefix operators. Some argue that we should only add {{{√}}} given that square root is much more common. But if we are adding {{{√}}}, then we should add {{{∛}}} and {{{∜}}} for consistency.
+The argument against adding any of the roots is variant precedence: {{{sqrt 4+5}}} is {{{3}}}, but {{{√4+5}}} would need to be {{7}} if you're following the standard mathematical precedence.
 
 ----
 == Questionable things
