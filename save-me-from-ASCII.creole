@@ -7,7 +7,7 @@ Perhaps rakudo wiki is not the best place for this page to live. It will be move
 👍 **You** can edit this page 👍
 ----
 
-Perl 6 has support for various unicode characters (½ ¹ ∞ × ÷, see [[this link|https://doc.perl6.org/language/unicode_texas]] for a full list), but there are other things we can add. Here is a list of things to think about.
+Perl 6 has support for various unicode characters (½ ¹ ∞ × ÷, see [[this link|https://doc.perl6.org/language/unicode_ASCII]] for a full list), but there are other things we can add. Here is a list of things to think about.
 
 The idea behind this page is to store **all** ideas. In other words, this page is not a TODO list, but a blackboard for brainstorming.
 
@@ -90,7 +90,7 @@ my %h = 42 ⇒ 62 # yeaah!
 This section is for things that we probably don't want to add, or at least not in the near future. Still, we will keep all our ideas written down.
 
 === ⁇ ‼
-{{{⁇ ‼}}} as a non-texas version of {{{?? !!}}}.
+{{{⁇ ‼}}} as a non-ASCII version of {{{?? !!}}}.
 
 Done in [[https://github.com/rakudo/rakudo/pull/1029]], then reverted.
 
@@ -128,7 +128,7 @@ Other possible candidates: ◿, ◥, etc. (which one represents it the most?)
 By the way, we can't use {{{≈}}} for anything because it brings a confusion about whether it is an approximation or a smartmatch. In that sense {{{≅}}} (already supported by Perl 6) and {{{⌁}}} will play well together.
 
 === ≔ ⩴ 
-{{{≔}}} as a non-texas version of {{{:=}}}. Pretty obvious.
+{{{≔}}} as a non-ASCII version of {{{:=}}}. Pretty obvious.
 
 However, if we are going to add that, then we cannot just leave out {{{::=}}}, which also has a corresponding unicode character:
 {{{
@@ -141,7 +141,7 @@ The problem is that both are not rendered very nicely by current fonts. {{{⩴}}
 {{{
 ‖ for the || operator
 }}}
-Good, but there is no corresponding non-texas version of {{{&&}}}. So I guess that there is no reason to add that right now.
+Good, but there is no corresponding non-ASCII version of {{{&&}}}. So I guess that there is no reason to add that right now.
 
 === ∣ ∤
 ```
@@ -211,7 +211,7 @@ But of course there are many other operators that people use all the time. To so
 
 **÷⃞  –  [÷]**
 
-However, this has a limit of one character per operator, which means that in some cases you will be forced to fall back to Texas {{{[…]}}}.
+However, this has a limit of one character per operator, which means that in some cases you will be forced to fall back to ASCII {{{[…]}}}.
 
 === ∑ ∏
 A better idea for {{{[+]}}} and {{{[×]}}} is to add {{{∑}}} and {{{∏}}}.
@@ -250,7 +250,7 @@ We may want to support {{{⁄}}} in addition to {{{÷}}}, {{{/}}} and {{{∕}}}�
 
 == 🆕 ideas!
 
-This section is for ideas that have no texas equivalents. That is, addition of these things will also require addition of texas versions.
+This section is for ideas that have no ASCII equivalents. That is, addition of these things will also require addition of ASCII versions.
 
 === ±
 
@@ -281,7 +281,7 @@ U+2308 LEFT CEILING [Ps] (⌈)
 U+2309 RIGHT CEILING [Pe] (⌉)
 }}}
 
-What would the texas variants for this be? {{{|_…_|}}} and {{{|^…^|}}}? These are probably better off without texas equivalents…
+What would the ASCII variants for this be? {{{|_…_|}}} and {{{|^…^|}}}? These are probably better off without ASCII equivalents…
 
 === 🙼
 There is an idea that 🙼 (VERY HEAVY SOLIDUS) can produce a FatRat, as in:
