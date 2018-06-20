@@ -27,6 +27,9 @@ New in 2018.06:
   + Efficiency:
     + Streamlined creation of HyperWorkBatchIterator a bit [20bf96f9]
     + Made .minpairs/.maxpairs about 25% faster [788cda94]
+    + Privatized a lot of methods for (now) better performance
+        [c940a0ed][ec5e51c8][7284a30f][c49bbc93][0ac5c4ff][09a9bbc0]
+        [caafcb38][0c265d49][48864774][0e835805][5621b262]
   + Internal:
     + Turned Hash.BIND-KEY into multis [1c1acbc2]
     + Added support hllization of Perl 6 hashes → NQP hashes [e4ecf5e5]
@@ -36,9 +39,6 @@ New in 2018.06:
     + Fixed attribute Initialization of meta model roles when used from Perl 6 [23af3491]
     + Fixed ^method_table and ^submethod_table when written in Perl 6 [7bc6e46f]
     + Added support for containerized type objects in REPRComposeProtocol [cbb5ee5f]
-    + Privatized a lot of methods for (now) better performance
-        [c940a0ed][ec5e51c8][7284a30f][c49bbc93][0ac5c4ff][09a9bbc0]
-        [caafcb38][0c265d49][48864774][0e835805][5621b262]
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
