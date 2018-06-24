@@ -247,6 +247,9 @@ say 2‥5
 We may want to support {{{⁄}}} in addition to {{{÷}}}, {{{/}}} and {{{∕}}}… but this one is a little bit special because it is meant for creating fractions (like ⅔, but with any other numbers). What is supposed to happen if you have a variable in there?
 
 
+=== RETURN SYMBOL [So] (⏎)
+What about using {{{⏎}}} for {{{return}}}?
+
 ----
 
 == 🆕 ideas!
@@ -296,6 +299,3 @@ We can use ⟅⟆ for creating bags.
 U+27C5 LEFT S-SHAPED BAG DELIMITER [Ps] (⟅)
 U+27C6 RIGHT S-SHAPED BAG DELIMITER [Pe] (⟆)
 }}}
-
-=== RETURN SYMBOL [So] (⏎)
-What about using {{{⏎}}} for {{{return}}}?
