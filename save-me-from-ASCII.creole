@@ -7,7 +7,7 @@ Perhaps rakudo wiki is not the best place for this page to live. It will be move
 👍 **You** can edit this page 👍
 ----
 
-Perl 6 has support for various unicode characters (½ ¹ ∞ × ÷, see [[this link|https://doc.perl6.org/language/unicode_ASCII]] for a full list), but there are other things we can add. Here is a list of things to think about.
+Perl 6 has support for various unicode characters (½ ¹ ∞ × ÷, see [[this link|https://doc.perl6.org/language/unicode_ascii]] for a full list), but there are other things we can add. Here is a list of things to think about.
 
 The idea behind this page is to store **all** ideas. In other words, this page is not a TODO list, but a blackboard for brainstorming.
 
