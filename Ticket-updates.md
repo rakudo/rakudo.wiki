@@ -16,6 +16,7 @@
 
 | Week | Time span |
 |------|-----------|
+| [Week 26](https://gist.github.com/e92ec2d3e43c60ecebea853d974861a2) | ≈2018-06-25T00:00:00Z ⌁ ≈2018-07-02T18:00:00Z|
 | [Week 25](https://gist.github.com/98943a4b749345aa5db5b567d962496b) | ≈2018-06-18T00:54:00Z ⌁ ≈2018-06-25T00:00:00Z|
 | [Week 24](https://gist.github.com/69e0f9fb2b44eef6b43e60e68f7f02ac) | ≈2018-06-10T12:00:00Z ⌁ ≈2018-06-18T00:54:00Z|
 | [Week 23](https://gist.github.com/60d69b6d7872e8b704b804fc230443e9) | ≈2018-06-04T00:00:00Z ⌁ ≈2018-06-10T12:00:00Z|
