@@ -1,7 +1,9 @@
 **⚠ Feel free to edit this page.**
 
-Deliberatelly not logged: fadc256 0a32c62 ecbf44f f8f4ae3 c2db40b 9dce633 db5cc06
-032c6c0 321306a 4b0f398 587cd4f 2177ee2 23045bc 4dcf592 b36f54b 4854c05
+Deliberately not logged:
+fadc256 0a32c62 ecbf44f f8f4ae3 c2db40b 9dce633 db5cc06 032c6c0 321306a 4b0f398
+587cd4f 2177ee2 23045bc 4dcf592 b36f54b 4854c05 dd0cea3 1ad3432 9abc102 7848cdb
+5a9168e f830bf3 5a4c95e ea16138
 
 
 New in 2018.07:
