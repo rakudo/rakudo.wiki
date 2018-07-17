@@ -22,20 +22,28 @@ New in 2018.07:
     + Fixed failure to set up encoder/decoder in IO::Handle via `.encoding` call
       in certain cases/encodings [86846ac]
     + Fixed several crashes and bugs involving meta assign operator [b9b0838]
+    + Fixed `is required($reason)` [7c349b7]
+    + Errors thrown from generated `BUILDALL` no longer shown in backtrace [7a7e5e9]
+    + Swapped `QuantHash`.hash/Hash return values [7629820]
+    + `Map.WHICH` would not reflect subclasses correctly [199d276]
   + Additions:
     + Type constraints on constants are now fully enforced [1dea303]
     + Improved auto-coercion of values to `@`- and `%`-sigilled constants
       (the `%`- one requires use of `v6.d.PREVIEW` pragma) [1dea303]
     + Added `X::ParametricConstant` exception [b6cd612]
   + Removals:
-    + Use of syntax for parametarized constants now throws (such
+    + Use of syntax for parameterized constants now throws (such
       constrains were never enforced) [1dea303]
   + Build system:
     + …
   + Efficiency:
     + Made nested meta assign operators 3.9x as fast [b9b0838]
+    + Refactor `Map` initialization logic, 1.5x to 4x as fast [6850a64 ae6058c 9f524d0]
+    + Made `Map.WHICH` about 8x as fast [ac2fa03]
   + Internal:
     + Implemented `Perl6::World.lang-ver-before` for easier language version check [4dcf592]
+    + `PseudoStash` "pseudoers" hash is now a native hash [8a8ce95]
+    + Simplify `Hash` -> `Map` coercion [c567af7]
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
