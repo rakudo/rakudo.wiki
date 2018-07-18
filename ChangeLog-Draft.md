@@ -35,6 +35,7 @@ New in 2018.07:
     + Fixed roundtrippability of `QuantHash`es [ddf496c 84f60ad]
     + Fixed `Pair.perl` to show containerness [3cbf25e]
     + Fixed sanity check in `BagHash` wrt to assignment of big int values [fd77910]
+    + Fixed `Range.roll(*)`/`roll(N)`/`pick(N)` with regards to big ints [b30800c]
   + Additions:
     + Type constraints on constants are now fully enforced [1dea303]
     + Improved auto-coercion of values to `@`- and `%`-sigilled constants
@@ -63,6 +64,7 @@ New in 2018.07:
     + Add "in sink context" only once [6c62be6]
     + Merge two `CREDITS` entries for "cognominal" [e93032a]
     + Removed `Set`, `Bag`, `Mix` `.clone` special casing [7865bfa]
+    + Various `Range` internal changes [6ad096c 806752f]
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
