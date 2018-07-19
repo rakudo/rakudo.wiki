@@ -66,6 +66,7 @@ New in 2018.07:
     + Removed `Set`, `Bag`, `Mix` `.clone` special casing [7865bfa]
     + Various `Range` internal changes [6ad096c 806752f]
     + Made `infix:<!=>` for `Ints` consistent with the other infix operators [46e7640]
+    + Tighten up some `trait_mod:<is>` signatures [f6209d7]
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
