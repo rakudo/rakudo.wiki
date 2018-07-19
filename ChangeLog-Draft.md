@@ -36,6 +36,7 @@ New in 2018.07:
     + Fixed `Pair.perl` to show containerness [3cbf25e]
     + Fixed sanity check in `BagHash` wrt to assignment of big int values [fd77910]
     + Fixed `Range.roll(*)`/`roll(N)`/`pick(N)` with regards to big ints [b30800c]
+    + Also mention "export" as a valid `Variable` trait on failure [e9e8cd5]
   + Additions:
     + Type constraints on constants are now fully enforced [1dea303]
     + Improved auto-coercion of values to `@`- and `%`-sigilled constants
