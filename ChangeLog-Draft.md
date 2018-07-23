@@ -10,7 +10,6 @@ New in 2018.07:
   + Fixes:
     + Made `Map.list` return a `List` instead of a `Seq` [60447c62]
     + Improved auto-printing of low-level (non-`Mu`) objects in REPL [9ea427a3]
-    + Fixed premature `.perl` chopping of data in `X::TypeCheck` message [a79de429]
     + Made `Proc.command` return an immutable `List` instead of `Array` [925c1134]
     + Fixed failure to set up encoder/decoder in IO::Handle via `.encoding` call
       in certain cases/encodings [86846ac5]
