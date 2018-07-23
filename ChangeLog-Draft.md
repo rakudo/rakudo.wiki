@@ -37,7 +37,7 @@ New in 2018.07:
     + Added `X::ParametricConstant` exception [b6cd6122]
     + Warn on definition of anonymous sub in `sink` context [d6c05395][08a54212]
     + Make `Routine.perl` more verbose / precise [d6c161ba]
-    + Expose host and port of IO::Async::Socket.listen via the Tap [cb2ea9328a]
+    + Expose host and port of IO::Async::Socket.listen via the Tap [cb2ea932]
   + Removals:
     + Use of syntax for parameterized constants now throws (such
       constrains were never enforced) [1dea3034]
