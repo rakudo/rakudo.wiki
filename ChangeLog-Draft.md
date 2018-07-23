@@ -25,7 +25,6 @@ New in 2018.07:
     + Fixed `.comb` on allomorphs with leading 0's [f8d6a3f4][72ccd432]
     + Fixed spelling mistake in error [e2e42181]
     + Fixed roundtrippability of `QuantHash`es [ddf496c7][84f60ada]
-    + Fixed `Pair.perl` to show containerness [3cbf25e0]
     + Fixed sanity check in `BagHash` wrt to assignment of big int values [fd779109]
     + Fixed `Range.roll(*)`/`roll(N)`/`pick(N)` with regards to big ints [b30800c8]
     + Also mention "export" as a valid `Variable` `is` trait on failure [e9e8cd55]
@@ -66,4 +65,4 @@ New in 2018.07:
   + Deliberately not logged (IGNORE&DELETE):
     + … [fadc2563][0a32c621][ecbf44fb][f8f4ae31][c2db40b7][9dce6331][db5cc063][032c6c0b][321306a2][4b0f3985]
 [587cd4f9][2177ee23][23045bc8][4dcf5929][b36f54b4][4854c05c][dd0cea31][1ad34320][9abc1021][7848cdb4]
-[5a9168e7][f830bf34][5a4c95e7][ea161384][e4e753b0][2a414aee][105f4db3][e0e221d4]
+[5a9168e7][f830bf34][5a4c95e7][ea161384][e4e753b0][2a414aee][105f4db3][e0e221d4][b5a74398][3cbf25e0]
