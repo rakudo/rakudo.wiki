@@ -19,6 +19,7 @@ New in 2018.07:
     + Swapped `QuantHash`.hash/Hash return values [76298204]
     + `Map.WHICH` would not reflect subclasses correctly [199d276b]
     + Improved LTA error with `class A is B{` missing whitespace [1956df25][21eb168c]
+    + Improved LTA error with `Array[42]` and other parameterization errors [08b449e]
     + It shouldn't be possible to re-initialize a `Map`, this is now enforced [e2bbe3f0][35fec8e0]
     + Fixed problem in concatenation of 2 `Junction`s [4ef8433a]
     + `Test`'s `diag` no longer dies on `Junction`s [5ec2c96e]
