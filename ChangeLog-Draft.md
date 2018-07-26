@@ -28,7 +28,7 @@ New in 2018.07:
     + Fixed sanity check in `BagHash` wrt to assignment of big int values [fd779109]
     + Fixed `Range.roll(*)`/`roll(N)`/`pick(N)` with regards to big ints [b30800c8]
     + Also mention "export" as a valid `Variable` `is` trait on failure [e9e8cd55]
-    + Make sure that onlystar Routines cannot be optimized away when wrapped [434ede4] 
+    + Make sure that onlystar Routines cannot be optimized away when wrapped [434ede4][1188f80] 
     
   + Additions:
     + Type constraints on constants are now fully enforced [1dea3034]
@@ -62,9 +62,11 @@ New in 2018.07:
     + Various `Range` internal changes [6ad096c8][806752fb]
     + Made `infix:<!=>` for `Ints` consistent with the other infix operators [46e7640f]
     + Tighten up some `trait_mod:<is>` signatures [f6209d73]
+    + Need 3G to build on JVM [8feb13c]
 
 <br><br><br><br><br><br>
   + Deliberately not logged (IGNORE&DELETE):
     + … [fadc2563][0a32c621][ecbf44fb][f8f4ae31][c2db40b7][9dce6331][db5cc063][032c6c0b][321306a2][4b0f3985]
 [587cd4f9][2177ee23][23045bc8][4dcf5929][b36f54b4][4854c05c][dd0cea31][1ad34320][9abc1021][7848cdb4]
 [5a9168e7][f830bf34][5a4c95e7][ea161384][e4e753b0][2a414aee][105f4db3][e0e221d4][b5a74398][3cbf25e0]
+[ee44d4b4]
