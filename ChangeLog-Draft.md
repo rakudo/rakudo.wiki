@@ -28,7 +28,8 @@ New in 2018.07:
     + Fixed sanity check in `BagHash` wrt to assignment of big int values [fd779109]
     + Fixed `Range.roll(*)`/`roll(N)`/`pick(N)` with regards to big ints [b30800c8]
     + Also mention "export" as a valid `Variable` `is` trait on failure [e9e8cd55]
-    + Make sure that onlystar Routines cannot be optimized away when wrapped [434ede4][1188f80] 
+    + Make sure that onlystar Routines cannot be optimized away when wrapped [434ede4][1188f80]
+    + Improved error on `!%h<a>:exists`, now suggests using `%h<a>:!exists` [9a45b2b] 
     
   + Additions:
     + Type constraints on constants are now fully enforced [1dea3034]
