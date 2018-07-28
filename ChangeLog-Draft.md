@@ -41,7 +41,8 @@ New in 2018.07:
     + Warn on definition of anonymous sub in `sink` context [d6c05395][08a54212]
     + Make `Routine.perl` more verbose / precise [d6c161ba]
     + Expose host and port of IO::Async::Socket.listen via the Tap [cb2ea932]
-    + Can now also mixin roles on attributes, aka `has %.a does Foo` [3158ae7] 
+    + Can now also mixin roles on attributes, aka `has %.a does Foo` [3158ae7]
+    + Mention `-V` as a valid command line parameter [b5e92a5]
   + Removals:
     + Use of syntax for parameterized constants now throws (such
       constrains were never enforced) [1dea3034]
@@ -56,6 +57,8 @@ New in 2018.07:
     + Made `Int != Int` about 4x as fast [b236faec]
     + Mark `set()`, `bag()` and `mix()` as `is pure` [c37c3b59]
     + Made `.first()` and `:first(:end)` (without other parameters) about 2x as fast [e6e9daf1]
+    + Also optimize `for N..M {` where `N` or `M` are `my constant \foo = 42` [c603340]
+
   + Internal:
     + Implemented `Perl6::World.lang-ver-before` for easier language version check [4dcf5929]
     + `PseudoStash` "pseudoers" hash is now a native hash [8a8ce95e]
@@ -73,4 +76,4 @@ New in 2018.07:
     + … [fadc2563][0a32c621][ecbf44fb][f8f4ae31][c2db40b7][9dce6331][db5cc063][032c6c0b][321306a2][4b0f3985]
 [587cd4f9][2177ee23][23045bc8][4dcf5929][b36f54b4][4854c05c][dd0cea31][1ad34320][9abc1021][7848cdb4]
 [5a9168e7][f830bf34][5a4c95e7][ea161384][e4e753b0][2a414aee][105f4db3][e0e221d4][b5a74398][3cbf25e0]
-[ee44d4b4]
+[ee44d4b4][72c8cf68]
