@@ -14,7 +14,7 @@ Every first Saturday of a month is a Bug Squash Day 🐞🔨 (a.k.a. Community B
 | [~2018-05-05~](https://dev.to/jj/squashing-perl-6-documentation-bugs-one-at-a-time-4ojn) | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | 257 issues | [contributors: 18<br>commits: 97ᵃ<br>issues closed: 31<br>issues opened: 7](https://gist.github.com/11966854630519253293585849bb5d91) |
 | ~2018-06-02~ | [**whateverable**](https://github.com/perl6/whateverable/) | [CONTRIBUTING.md](https://github.com/perl6/whateverable/blob/master/CONTRIBUTING.md) | 239 issues | [contributors: 5<br>commits: 37ᵃ<br>issues closed: 22<br>issues opened: 4](https://gist.github.com/4c81dac1e4bace77b7220cc3e4e3344b) |
 | [~2018-07-07~](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Untitled%20Diagram.html#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1a4nUM5XoStagv7ycZpQG48_PHGodVJYm%26export%3Ddownload) | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | 169 issues | [contributors: 18<br>commits: 154<br>issues closed: 9<br>issues opened: 1](https://gist.github.com/Whateverable/c3c7ca754a1536422b4a4f0b606bff33)  |
-| 🍕🍕🍕🍕🍕<br>**[2018-08-04](https://twitter.com/zoffix/status/1022879125923672066)**<br>🍕🍕🍕🍕🍕 | Ecosystem<br>[unbitrot](https://en.wikipedia.org/wiki/Software_rot) | [GUIDE](https://perl6.github.io/ecosystem-unbitrot/) | 314 issues | |
+| 🍕🍕🍕🍕🍕<br>**[2018-08-04](https://twitter.com/zoffix/status/1022879125923672066)**<br>🍕🍕🍕🍕🍕 | Ecosystem<br>[unbitrot](https://en.wikipedia.org/wiki/Software_rot) | [GUIDE](https://perl6.github.io/ecosystem-unbitrot/) | 314 issues | 46 issues | [contributors: 29<br>issues closed: 276ᵈ<br>issues opened: 4<br>issues reopened: 19](https://gist.github.com/c55010babde46922f0587d0009b632c9) |
 | 2018-09-01 | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | | |
 | 2018-10-06 | Modules that<br>need help |  |  | |
 | 2018-11-03 | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md)| | |
@@ -23,6 +23,7 @@ Every first Saturday of a month is a Bug Squash Day 🐞🔨 (a.k.a. Community B
 *ᵃ – (optimistic) the number of commits can be over-estimated due to branch synchronizations*<br>
 *ᵇ – (pessimistic) only shows the number of people who interacted with one of the tracked repos on GitHub; interactions with [RT](https://rt.perl.org/) are not included*<br>
 *ᶜ – (optimistic) may include unrelated progress*
+*ᵈ – (pessimistic) does not include progress right before or right after the squashathon*<br>
 
 ## Recommendations
 During the day keep an eye on [#perl6](https://webchat.freenode.net/?channels=#perl6) channel and try to **help others**. Some people will likely be contributing to the chosen repo for the first time, so be ready to guide them. While doing that, see if CONTRIBUTING docs can be improved to make the process easier.
