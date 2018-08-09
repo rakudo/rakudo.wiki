@@ -22,7 +22,7 @@ Every first Saturday of a month is a Bug Squash Day 🐞🔨 (a.k.a. Community B
 
 *ᵃ – (optimistic) the number of commits can be over-estimated due to branch synchronizations*<br>
 *ᵇ – (pessimistic) only shows the number of people who interacted with one of the tracked repos on GitHub; interactions with [RT](https://rt.perl.org/) are not included*<br>
-*ᶜ – (optimistic) may include unrelated progress*
+*ᶜ – (optimistic) may include unrelated progress*<br>
 *ᵈ – (pessimistic) does not include progress right before or right after the squashathon*<br>
 *ᵉ – (optimistic) includes progress done by others (before the squashathon) that was merely documented*<br>
 
