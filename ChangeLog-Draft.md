@@ -32,7 +32,6 @@ New in 2018.08:
     + Make sure that onlystar Routines cannot be optimized away when wrapped [434ede4][1188f80]
     + Improved error on `!%h<a>:exists`, now suggests using `%h<a>:!exists` [9a45b2b]
     + Improved error on `sub infix:{"foo"}` [d60be5e]
-    
   + Additions:
     + Type constraints on constants are now fully enforced [1dea3034]
     + Improved auto-coercion of values to `@`- and `%`-sigilled constants
@@ -58,7 +57,7 @@ New in 2018.08:
     + Mark `set()`, `bag()` and `mix()` as `is pure` [c37c3b59]
     + Made `.first()` and `:first(:end)` (without other parameters) about 2x as fast [e6e9daf1]
     + Also optimize `for N..M {` where `N` or `M` are `my constant \foo = 42` [c603340]
-
+    + Speed up subbuf by using the new nqp::slice op [4e56ce9]
   + Internal:
     + Implemented `Perl6::World.lang-ver-before` for easier language version check [4dcf5929]
     + `PseudoStash` "pseudoers" hash is now a native hash [8a8ce95e]
@@ -70,7 +69,7 @@ New in 2018.08:
     + Made `infix:<!=>` for `Ints` consistent with the other infix operators [46e7640f]
     + Tighten up some `trait_mod:<is>` signatures [f6209d73]
     + Need 3G to build on JVM [8feb13c]
-
+    + Convert nqp::getstrfromname to nqp::strfromname [4522132]
 <br><br><br><br><br><br>
   + Deliberately not logged (IGNORE&DELETE):
     + … [fadc2563][0a32c621][ecbf44fb][f8f4ae31][c2db40b7][9dce6331][db5cc063][032c6c0b][321306a2][4b0f3985]
