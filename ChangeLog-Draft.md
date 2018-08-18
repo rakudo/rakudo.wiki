@@ -48,13 +48,14 @@ New in 2018.08:
     + Always coerce first argument to &round to Numeric [e547811a]
     + Many improvements to the contributors.p6 script [7a87b7f5][8fee8d48][c5cfbc64][f6c8159d][1197c3f6][ade83c86]
     + Add some missing `is rw` [6caf86be][832ccd81]
-    + Atomic load is a fetch, so no override [b213fbe1]
     + Check if $!decoder is setup in IO::Handle.encoding… [edf81bfe]
     + Change IO::Handle.*-internal methods to their final names [03d79975]
     + Make it impossible to assign to a Map [fffe89c5]
     + Give PseudoStash its own non-value based .WHICH [bb5db6a8]
     + Make all cases of statementlist `loop` eval to Nil [aff96bae]
-
+    + Make an uncomposed class type-check against roles that have been added
+    + Fix a ThreadPoolScheduler memory leak whereby certain usage patterns caused
+      it to build up an ever-deeper call stack, due to continuation mis-use
 
 
   + Additions:
@@ -91,62 +92,28 @@ New in 2018.08:
     + Speed up subbuf by using the new nqp::slice op [4e56ce95]
     + Rewrite @a[1,3] to @a[1],@a[3] for literal indices (5.6x as fast) [67a528f0][c1044bce]
     + Use a spesh plugin to optimize .? (1.5x as fast) [708c1326][a167e6cc]
-
-    + Eliminate p6scalarfromdesc ext-op for a desugar [bd0a1f8b]
-    + Replace p6recont_ro C ext op with a desugar [aedf41ae]
-    + Replace p6var C ext op with a desugar [4f0b585c]
-    + Implement p6decontrv as a desugar, not an ext op [6d271667]
-    + Move Scalar assignment logic from C to NQP [d3c5381b]
-    + Move store_unchecked to NQP code [8c0d9de8]
-    + Move Scalar CAS internals to NQP [5e5c7870]
-    + Move Scalar atomic store to NQP code [c4076b70]
-    + Eliminate a bunch of now-dead C code in the extops [bfe69474]
-    + Remove now-dead code [3f832108]
-    + Don't create readonly container descriptors [397263e3]
-    + Start switching to null descriptor to meaning ro [a7e3dce3]
-    + Stop checking the ContainerDesciptor rw flag [ea9cf08f]
-    + Remove now-unused `rw` from ContainerDescriptor [bdb9193a]
-    + Remove dead code in JVM ops file [593611ec]
-    + Update JVM backend with the descriptor rw removal [9ab3ad27]
-    + Switch Scalar container spec to run the NQP code [04b86ae0]
-    + Make Array use the the Scalar descriptor model [1e825793]
-    + Update Rakudo::Iterator to not use $!whence [bfd9ee4e]
-    + Switch Array vivification to not use $!whence [3b40b1c7]
-    + Switch Hash vivification to not use $!whence [40d19c75]
-    + Move ContainerDescriptor classes into BOOTSTRAP [a3c12486]
-    + Avoid passing Array/Hash to descriptor constructor [a2208b0d]
-    + Eliminate $!whence use from Stash, untyped Hash [92026f54]
-    + Eliminate $!whence use for object hashes [35528c6c]
-    + Eliminate $!whence use for shaped arrays [52f1b89d]
-    + Eliminate $!whence handling logic in assignment [e9e89f88]
-    + Eliminate the now-unused $!whence from Scalar [ca2360a4]
-    + First small step for the assignment spesh plugin [ebc6b124]
-    + Handle non-nominal assignment type check in plugin [27a7e9bb]
-    + Spesh plugin handling of bindpos assignment [4f4fb613]
-    + Bring a comment up to date with recent changes [5b985f93]
-    + Fix regression in `is copy` in subsignatures [a30ae153]
-    + Add back compiling return value with want-decont [163e7759]
-    + Introduce nqp::p6scalarwithvalue [beae9686]
-    + Make sure p6scalarfromvalue will decont [d1c755af]
-    + Further usage of p6scalarwithvalue in Array [bff1bb83]
-    + Fix p6scalarwithvalue [7885f357]
-    + Re-work how we guard Mu-typed assignments [523ffae8]
-    + Add a spesh plugin for return value decont [8d652761]
-    + Only look up Iterable once [59faed1d]
-    + Add concrete guard to ensure attribute lowering [5a6af277]
-    + Get Array.AT-POS below the MoarVM inline limit [0baeec02]
-    + Tune the array "slow path" some more [d0aab741]
-    + Use nqp::null as the "no Iterable" sentinel [05d7c39b]
-    + Generate less deconts in lowered signature binding [1b3dd35e]
-    + Provide p6box_* as a desugar using box_* [fa073679]
-    + Avoid a bunch of (caught) exceptions in Optimizer [ae25c4b0]
-    + Never repossess the quote lang cache [8a76c00c]
-    + Ensure compilations get a fresh %*SIG_INFO [abfa1b15]
-    + Before composition, typecheck against added roles [38d046fa]
-    + Disable the SC write barrier during load  [980f692c]
-    + Re-instate nqp::null -> Mu return mapping [4766536b]
-
-
+    + Refactor Scalar and numerous container operations, resulting in Scalar being
+      one attribute smaller and paving the way for a range of new optimizations
+    + As part of the Scalar changes, also extensively refactor auto-vivification
+      to be cheaper and more optimizable
+    + Implement specializer plugin for type-check elimination for assignments
+    + Refactor the way return value handling is done, to generate a shorter code
+      sequence
+    + Improve the code generated for signature binding so as not to repeatedly
+      decontainerize passed values, but rather to only do this once
+    + Avoid a number of exceptions that could be thrown and caught in the optimizer,
+      for a small performance win
+    + Avoid a number of situations where parts of the compiler were repossessed for
+      serialization purposes, resulting in smaller precompilation output
+    + Tune Map and Hash for better lookup and assignment performance, as well as
+      more compact code in numerous other operations; this made it possible for
+      single-element hash access to be fully inlined
+    + Tune Array.AT-POS to enable it to be fully inlined
+    + Tune Array.ASSIGN-POS to do less work
+    + Improve `p6bindattrinvres` code-gen quality, which is a slight improvement
+      for the many places in CORE.setting that use it
+    + Make sure references to the Scalar type-objects compile into a constant, not
+      a lexical lookup
 
     + Reduction spree in Map Stash Str control difference intersection subset [8b106374][498be29f][d9be6e1d][d168ceff][9b5dec93][a2933ac1][c6a1536d]
     + Reduction spree in Setty Shaped1Array ShapedArray Str allomorphs control subset difference [3cc00e05][141ec68d][62cb070d][7b1d16fe][f121de3a][3b2e9dd6][f8713290][79d7c4be]
