@@ -69,7 +69,7 @@ New in 2018.08:
     + Can now also mixin roles on attributes, aka `has %.a does Foo` [3158ae7e]
     + Mention `-V` as a valid command line parameter [b5e92a55]
     + [CaR Grant] Implement basic typecheck and coercers on constants [a1f544ad]
-    + Added proper handling of pod =defn block (and specced =defn) [6e8ca32]
+    + Added proper handling of pod =defn block (and specced =defn) [6e8ca327]
 
   + Removals:
     + Use of syntax for parameterized constants now throws (such
@@ -92,28 +92,39 @@ New in 2018.08:
     + Speed up subbuf by using the new nqp::slice op [4e56ce95]
     + Rewrite @a[1,3] to @a[1],@a[3] for literal indices (5.6x as fast) [67a528f0][c1044bce]
     + Use a spesh plugin to optimize .? (1.5x as fast) [708c1326][a167e6cc]
-    + Refactor Scalar and numerous container operations, resulting in Scalar being
-      one attribute smaller and paving the way for a range of new optimizations
-    + As part of the Scalar changes, also extensively refactor auto-vivification
-      to be cheaper and more optimizable
-    + Implement specializer plugin for type-check elimination for assignments
-    + Refactor the way return value handling is done, to generate a shorter code
-      sequence
-    + Improve the code generated for signature binding so as not to repeatedly
-      decontainerize passed values, but rather to only do this once
-    + Avoid a number of exceptions that could be thrown and caught in the optimizer,
-      for a small performance win
-    + Avoid a number of situations where parts of the compiler were repossessed for
-      serialization purposes, resulting in smaller precompilation output
-    + Tune Map and Hash for better lookup and assignment performance, as well as
-      more compact code in numerous other operations; this made it possible for
-      single-element hash access to be fully inlined
-    + Tune Array.AT-POS to enable it to be fully inlined
-    + Tune Array.ASSIGN-POS to do less work
-    + Improve `p6bindattrinvres` code-gen quality, which is a slight improvement
-      for the many places in CORE.setting that use it
-    + Make sure references to the Scalar type-objects compile into a constant, not
-      a lexical lookup
+
+    + Many low level improvements [bd0a1f8b][aedf41ae][4f0b585c]
+        [6d271667][d3c5381b][8c0d9de8][5e5c7870][c4076b70][bfe69474][3f832108]
+        [397263e3][a7e3dce3][ea9cf08f][bdb9193a][593611ec][9ab3ad27][04b86ae0]
+        [1e825793][bfd9ee4e][3b40b1c7][40d19c75][a3c12486][a2208b0d][92026f54]
+        [35528c6c][52f1b89d][e9e89f88][ca2360a4][ebc6b124][27a7e9bb][4f4fb613]
+        [5b985f93][a30ae153][163e7759][beae9686][d1c755af][bff1bb83][7885f357]
+        [523ffae8][8d652761][59faed1d][5a6af277][0baeec02][d0aab741][05d7c39b]
+        [1b3dd35e][fa073679][ae25c4b0][8a76c00c][abfa1b15][38d046fa][980f692c]
+        [4766536b]
+      More specifically:
+      + Refactor Scalar and numerous container operations, resulting in Scalar being
+        one attribute smaller and paving the way for a range of new optimizations
+      + As part of the Scalar changes, also extensively refactor auto-vivification
+        to be cheaper and more optimizable
+      + Implement specializer plugin for type-check elimination for assignments
+      + Refactor the way return value handling is done, to generate a shorter code
+        sequence
+      + Improve the code generated for signature binding so as not to repeatedly
+        decontainerize passed values, but rather to only do this once
+      + Avoid a number of exceptions that could be thrown and caught in the optimizer,
+        for a small performance win
+      + Avoid a number of situations where parts of the compiler were repossessed for
+        serialization purposes, resulting in smaller precompilation output
+      + Tune Map and Hash for better lookup and assignment performance, as well as
+        more compact code in numerous other operations; this made it possible for
+        single-element hash access to be fully inlined
+      + Tune Array.AT-POS to enable it to be fully inlined
+      + Tune Array.ASSIGN-POS to do less work
+      + Improve `p6bindattrinvres` code-gen quality, which is a slight improvement
+        for the many places in CORE.setting that use it
+      + Make sure references to the Scalar type-objects compile into a constant, not
+        a lexical lookup
 
     + Reduction spree in Map Stash Str control difference intersection subset [8b106374][498be29f][d9be6e1d][d168ceff][9b5dec93][a2933ac1][c6a1536d]
     + Reduction spree in Setty Shaped1Array ShapedArray Str allomorphs control subset difference [3cc00e05][141ec68d][62cb070d][7b1d16fe][f121de3a][3b2e9dd6][f8713290][79d7c4be]
@@ -172,3 +183,4 @@ New in 2018.08:
     + Add APPENDICES/A02-some-day-maybe/multi-no-match.t to list of test files [16b69fee]
     + 2018.07 release is cancelled [72831b91]
     + Add more info to the release guide [0ec4f5f2]
+    + . [29dc1952][ff8d8d82]
