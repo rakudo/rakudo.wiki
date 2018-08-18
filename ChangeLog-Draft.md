@@ -2,7 +2,7 @@
 
 New in 2018.08:
   + SPECIAL NOTES:
-    + …
+    + …m
   + Security:
     + …
   + Deprecations:
@@ -60,7 +60,7 @@ New in 2018.08:
     + Can now also mixin roles on attributes, aka `has %.a does Foo` [3158ae7e]
     + Mention `-V` as a valid command line parameter [b5e92a55]
     + [CaR Grant] Implement basic typecheck and coercers on constants [a1f544ad]
-    + Added proper handling of pod =defn block (and specced =defn) []
+    + Added proper handling of pod =defn block (and specced =defn) [6e8ca32]
   + Removals:
     + Use of syntax for parameterized constants now throws (such
       constrains were never enforced) [1dea3034]
