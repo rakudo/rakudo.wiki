@@ -2,7 +2,7 @@
 
 New in 2018.08:
   + SPECIAL NOTES:
-    + …m
+    + Changed filenames and permissions of many scripts in the repo [07b4100c][9d8b6600][c5c4ea38][59a6f7d2][248ee79c][906bec8c]
   + Security:
     + …
   + Deprecations:
@@ -47,6 +47,12 @@ New in 2018.08:
     + Many improvements to the contributors.p6 script [7a87b7f5][8fee8d48][c5cfbc64][f6c8159d][1197c3f6][ade83c86]
     + Add some missing `is rw` [6caf86be][832ccd81]
     + Atomic load is a fetch, so no override [b213fbe1]
+    + Check if $!decoder is setup in IO::Handle.encoding… [edf81bfe]
+    + Change IO::Handle.*-internal methods to their final names [03d79975]
+    + Make it impossible to assign to a Map [fffe89c5]
+    + Give PseudoStash its own non-value based .WHICH [bb5db6a8]
+    + Make all cases of statementlist `loop` eval to Nil [aff96bae]
+
 
 
   + Additions:
@@ -60,12 +66,16 @@ New in 2018.08:
     + Can now also mixin roles on attributes, aka `has %.a does Foo` [3158ae7e]
     + Mention `-V` as a valid command line parameter [b5e92a55]
     + [CaR Grant] Implement basic typecheck and coercers on constants [a1f544ad]
-    + Added proper handling of pod =defn block (and specced =defn) [6e8ca32]
+    + Added proper handling of pod =defn block (and specced =defn) [29dc1952][ff8d8d82]
+
   + Removals:
     + Use of syntax for parameterized constants now throws (such
       constrains were never enforced) [1dea3034]
+    + Remove unspecced/used pre-6.c jvm modules [e6c5e859]
+    + Remove unused Universal role [2670236f]
   + Build system:
     + Bump JVM memory limit to survive setting build [80dca6b7]
+    + Pass --execname to nqp thus nqp::execname() works [359ac12d]
   + Efficiency:
     + Made nested meta assign operators 3.9x as fast [b9b0838d]
     + Refactor `Map` initialization logic, 1.5x to 4x as fast [6850a64f][ae6058ce][9f524d0a][8f090821][ee800ada]
@@ -79,6 +89,7 @@ New in 2018.08:
     + Speed up subbuf by using the new nqp::slice op [4e56ce95]
     + Rewrite @a[1,3] to @a[1],@a[3] for literal indices (5.6x as fast) [67a528f0][c1044bce]
     + Use a spesh plugin to optimize .? (1.5x as fast) [708c1326][a167e6cc]
+
     + Eliminate p6scalarfromdesc ext-op for a desugar [bd0a1f8b]
     + Replace p6recont_ro C ext op with a desugar [aedf41ae]
     + Replace p6var C ext op with a desugar [4f0b585c]
@@ -87,7 +98,57 @@ New in 2018.08:
     + Move store_unchecked to NQP code [8c0d9de8]
     + Move Scalar CAS internals to NQP [5e5c7870]
     + Move Scalar atomic store to NQP code [c4076b70]
+    + Eliminate a bunch of now-dead C code in the extops [bfe69474]
+    + Remove now-dead code [3f832108]
+    + Don't create readonly container descriptors [397263e3]
+    + Start switching to null descriptor to meaning ro [a7e3dce3]
+    + Stop checking the ContainerDesciptor rw flag [ea9cf08f]
+    + Remove now-unused `rw` from ContainerDescriptor [bdb9193a]
+    + Remove dead code in JVM ops file [593611ec]
+    + Update JVM backend with the descriptor rw removal [9ab3ad27]
+    + Switch Scalar container spec to run the NQP code [04b86ae0]
+    + Make Array use the the Scalar descriptor model [1e825793]
+    + Update Rakudo::Iterator to not use $!whence [bfd9ee4e]
+    + Switch Array vivification to not use $!whence [3b40b1c7]
+    + Switch Hash vivification to not use $!whence [40d19c75]
+    + Move ContainerDescriptor classes into BOOTSTRAP [a3c12486]
+    + Avoid passing Array/Hash to descriptor constructor [a2208b0d]
+    + Eliminate $!whence use from Stash, untyped Hash [92026f54]
+    + Eliminate $!whence use for object hashes [35528c6c]
+    + Eliminate $!whence use for shaped arrays [52f1b89d]
+    + Eliminate $!whence handling logic in assignment [e9e89f88]
+    + Eliminate the now-unused $!whence from Scalar [ca2360a4]
+    + First small step for the assignment spesh plugin [ebc6b124]
+    + Handle non-nominal assignment type check in plugin [27a7e9bb]
+    + Spesh plugin handling of bindpos assignment [4f4fb613]
+    + Bring a comment up to date with recent changes [5b985f93]
+    + Fix regression in `is copy` in subsignatures [a30ae153]
+    + Add back compiling return value with want-decont [163e7759]
+    + Introduce nqp::p6scalarwithvalue [beae9686]
+    + Make sure p6scalarfromvalue will decont [d1c755af]
+    + Further usage of p6scalarwithvalue in Array [bff1bb83]
+    + Fix p6scalarwithvalue [7885f357]
+    + Re-work how we guard Mu-typed assignments [523ffae8]
+    + Add a spesh plugin for return value decont [8d652761]
+    + Only look up Iterable once [59faed1d]
+    + Add concrete guard to ensure attribute lowering [5a6af277]
+    + Get Array.AT-POS below the MoarVM inline limit [0baeec02]
+    + Tune the array "slow path" some more [d0aab741]
+    + Use nqp::null as the "no Iterable" sentinel [05d7c39b]
+    + Generate less deconts in lowered signature binding [1b3dd35e]
+    + Provide p6box_* as a desugar using box_* [fa073679]
+    + Avoid a bunch of (caught) exceptions in Optimizer [ae25c4b0]
+    + Never repossess the quote lang cache [8a76c00c]
+    + Ensure compilations get a fresh %*SIG_INFO [abfa1b15]
+    + Before composition, typecheck against added roles [38d046fa]
+    + Disable the SC write barrier during load  [980f692c]
+    + Re-instate nqp::null -> Mu return mapping [4766536b]
 
+
+
+    + Reduction spree in Map Stash Str control difference intersection subset [8b106374][498be29f][d9be6e1d][d168ceff][9b5dec93][a2933ac1][c6a1536d]
+    + Reduction spree in Setty Shaped1Array ShapedArray Str allomorphs control subset difference [3cc00e05][141ec68d][62cb070d][7b1d16fe][f121de3a][3b2e9dd6][f8713290][79d7c4be]
+    + Reduction spree in Baggy Mixy native_array Block Junction MixHash Parameter Shaped2Array Shaped3Array Version WhateverCode addition elem precedes union stubs slice [8e4a01ee][ce5a0113][3301ddb1][d8d23e30][9cc81283][1bf08612][5ab2906c][6247bc5d][a50597bd][b0ba1eae][1ebf7db2][1c2d9d88][2232dc35][140ee345][4cac2551][e8df0ece][0ab62894]
 
   + Internal:
     + Implemented `Perl6::World.lang-ver-before` for easier language version check [4dcf5929]
@@ -114,6 +175,7 @@ New in 2018.08:
     + merges [0ef7109e][2138197b][2a16dd42][c49a6ed1][2871cd9e][40bf22e9][6698b12e][ff2bc114][304239d7][3ed20db2][eb986467][82866b72][4bdb9787][b109541c][55b2e32b][2f8074be][058addf1][c441d8d8][8fa99414][68ed6f2d][44ae3789][eb6656b8][612d071b][3905ac0b][83b4c8dc][be786857][49363d69][2e5912c0][c65c8fa8][9d1e624a][b7379a80][d77a51de][3c8c6006][1ab07c77][c4bb1b19][6e8ca327][85050ac2][7c08ba74][a2c34504][dc68b932][eb8f608e]
     + moar bumps [1b4b73fa][e23e2f68][0721bfa7][64bdb3dd][54368f1f][513577c3][b659a9c2]
 [5cf0afce][bfa8d37e][20b1756a][a847abe5][f9743ad8][e6d6f248][c47e3681][ea84a465][28df1bb0][74ea72e7][36890f17][11e7b3cc][3c93f3fa][229fa2c1]
+    + nqp bumps [c2446b03][7dfc6023][ee9314d0]
     + Include source file name in module-not-found error message. [2d85f8a1]
     + Revert "Include source file name in module-not-found error message." [a6df35af]
     + Change to non-native type [651c4750]
@@ -132,4 +194,12 @@ New in 2018.08:
     + Revert "Completely defer foo (elem) Rage to Range.ACCEPTS" [927945da]
 
     + Catch JVM up with the changes [9800902a]
-    + Remove now-dead code [3f832108]
+
+    + Move IO::CatHandle's NYI method to A02 spec APPENDIX [ae9a3628]
+    + Block out .READ/.WRITE/.EOF in IO::CatHandle [9246b035]
+
+    + Don't mention ROADMAP in the release guide [b5892dd8]
+    + Link to ChangeLog-Draft page and explain it [b6cc7168]
+    + Add APPENDICES/A02-some-day-maybe/multi-no-match.t to list of test files [16b69fee]
+    + 2018.07 release is cancelled [72831b91]
+    + Add more info to the release guide [0ec4f5f2]
