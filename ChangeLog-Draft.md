@@ -1,5 +1,7 @@
 **⚠ Feel free to edit this page.**
 
+**Obviously unfinished, feel free to tweak.**
+
 New in 2018.08:
   + SPECIAL NOTES:
     + Changed filenames and permissions of many scripts in the repo [07b4100c][9d8b6600][c5c4ea38][59a6f7d2][248ee79c][906bec8c]
