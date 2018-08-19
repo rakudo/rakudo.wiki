@@ -2,13 +2,16 @@
 
 **Obviously unfinished, feel free to tweak.**
 
+**TODO: reword**
+
 New in 2018.08:
   + SPECIAL NOTES:
-    + Changed filenames and permissions of many scripts in the repo [07b4100c][9d8b6600][c5c4ea38][59a6f7d2][248ee79c][906bec8c]
+    + Changed filenames and permissions of many scripts in the repo [07b4100c][9d8b6600][c5c4ea38][59a6f7d2][248ee79c][906bec8c][683ae67b]
   + Security:
     + …
   + Deprecations:
-    + …
+    + Rename RAKUDO_EXCEPTIONS_HANDLER [5e1df41b][d2116efd]
+    + [6.d] Deprecate `undefine` [72bac670]
   + Fixes:
     + Made `Map.list` return a `List` instead of a `Seq` [60447c62]
     + Improved auto-printing of low-level (non-`Mu`) objects in REPL [9ea427a3]
@@ -55,7 +58,39 @@ New in 2018.08:
     + Make all cases of statementlist `loop` eval to Nil [aff96bae]
     + Make an uncomposed class type-check against roles that have been added
     + Fix a ThreadPoolScheduler memory leak whereby certain usage patterns caused
-      it to build up an ever-deeper call stack, due to continuation mis-use
+      it to build up an ever-deeper call stack, due to continuation mis-use [bf514c15]
+    + [6.d] Reserve `:sym` colonpair on names of routines [a68784a6]
+    + Pass correct exitstatus and signal values from Proc::Async to Proc [51e41da8]
+    + Github Issue #2110 - improve err for obs positionals w/ quantifiers [2e90c660][03574546][4494a249]
+    + Fix misscoping of blocks in whatever curries [85495890]
+    + Allow Array:: to be used as a top level namespace in modules [a71e370b]
+    + Make sure we show the op if it is too fiddly [2c7692fc]
+    + Fix RT #2143. Make Distribution::Resource.^mro not error. [bb46381a]
+    + [6.d] Set $*ARGFILES to $*IN inside sub MAIN [84d45f07]
+    + Only run THE_END if custom ex. handler gave us False [ef61ce32]
+    + [6.d] Default `num` to 0e0 [f045042d]
+    + Make Rationals fully-immutable [5c429e4e]
+    + Fix problem in QuantHash.ACCEPTS [712d0f0f]
+    + Slightly change semantics of (+), (-), (&), (.), (^) on QuantHashes
+        [3a6c1197][b826a07a][42595c27][f1693f26][64ab7179]
+    + Slightly change semantics of (|) on QuantHashes [8cedbbd1]
+    + Fix wrong math with largish Ints [fec1bd74][8e2c70fa][342c5a9c]
+    + Fix for R#2174 [d09756ae]
+    + Remove sig from Routine.perl if it is empty [546d08c1]
+    + Give Routine its own .gist [6ad50d79]
+    + Make sure "my ($a,$b)" does not have any runtime effect [90ef3061]
+    + Prevent REPL from writing to filehandle when opening a file. [07d00db1]
+    + Make sure we call .words on stringified var [e5568aa5]
+    + Fix a couple of thinkos in Map.STORE [6587bf75]
+    + Regional Indicator Unicode fixes [80a7cff6]
+    + Normalize the path portion of repo specs (#2212) [aae0827f]
+
+    + Give Blob.subbuf the same featureset as Str.substr [26b49169]
+    + Add support for Buf.subbuf(x,Any) [22f779a8]
+    + Give native arrays their own ACCEPTS [9726e644]
+    + Don't compare with itself always [6a481323]
+    + Give Buf/Blob their own ACCEPTS [9531455d]
+
 
 
   + Additions:
@@ -65,11 +100,13 @@ New in 2018.08:
     + Added `X::ParametricConstant` exception [b6cd6122]
     + Warn on definition of anonymous sub in `sink` context [d6c05395][08a54212]
     + Make `Routine.perl` more verbose / precise [d6c161ba]
-    + Expose host and port of IO::Async::Socket.listen via the Tap [cb2ea932]
+    + Expose host and port of IO::Async::Socket.listen via the Tap [cb2ea932][2d16e12c]
     + Can now also mixin roles on attributes, aka `has %.a does Foo` [3158ae7e]
     + Mention `-V` as a valid command line parameter [b5e92a55]
     + [CaR Grant] Implement basic typecheck and coercers on constants [a1f544ad]
     + Added proper handling of pod =defn block (and specced =defn) [6e8ca327]
+    + Add Callable indexing candidate for CArray [541922a0][68ebe71e][2a803a39]
+    + Add QuantHash.Setty|Baggy|Mixy coercer methods [3d9ea6eb][76e5f9c8]
 
   + Removals:
     + Use of syntax for parameterized constants now throws (such
@@ -79,6 +116,7 @@ New in 2018.08:
   + Build system:
     + Bump JVM memory limit to survive setting build [80dca6b7]
     + Pass --execname to nqp thus nqp::execname() works [359ac12d]
+    + Use + prefer full namespace for builder identifier [0249afc2]
   + Efficiency:
     + Made nested meta assign operators 3.9x as fast [b9b0838d]
     + Refactor `Map` initialization logic, 1.5x to 4x as fast [6850a64f][ae6058ce][9f524d0a][8f090821][ee800ada]
@@ -93,7 +131,7 @@ New in 2018.08:
     + Rewrite @a[1,3] to @a[1],@a[3] for literal indices (5.6x as fast) [67a528f0][c1044bce]
     + Use a spesh plugin to optimize .? (1.5x as fast) [708c1326][a167e6cc]
 
-    + Many low level improvements [bd0a1f8b][aedf41ae][4f0b585c]
+    + Many low level and other improvements [bd0a1f8b][aedf41ae][4f0b585c]
         [6d271667][d3c5381b][8c0d9de8][5e5c7870][c4076b70][bfe69474][3f832108]
         [397263e3][a7e3dce3][ea9cf08f][bdb9193a][593611ec][9ab3ad27][04b86ae0]
         [1e825793][bfd9ee4e][3b40b1c7][40d19c75][a3c12486][a2208b0d][92026f54]
@@ -101,7 +139,10 @@ New in 2018.08:
         [5b985f93][a30ae153][163e7759][beae9686][d1c755af][bff1bb83][7885f357]
         [523ffae8][8d652761][59faed1d][5a6af277][0baeec02][d0aab741][05d7c39b]
         [1b3dd35e][fa073679][ae25c4b0][8a76c00c][abfa1b15][38d046fa][980f692c]
-        [4766536b]
+        [4766536b][8607f682][656b763d][0b1e6d54][99f7f4cc][1f65bf24][37c7e6e5]
+        [90f678f3][fe5c8d49][fa73bb48][db96cab3][f8be2a2d][bf9ab42e][a41c37c8]
+        [fd6164a1][9a5c538f][c60a347f][5559f4c9][ec7de841][8d8c755b][0b3fc077]
+        [574212ab][2b2f568a][66aa6892][06073c5b][34468f11]
       More specifically:
       + Refactor Scalar and numerous container operations, resulting in Scalar being
         one attribute smaller and paving the way for a range of new optimizations
@@ -130,6 +171,45 @@ New in 2018.08:
     + Reduction spree in Setty Shaped1Array ShapedArray Str allomorphs control subset difference [3cc00e05][141ec68d][62cb070d][7b1d16fe][f121de3a][3b2e9dd6][f8713290][79d7c4be]
     + Reduction spree in Baggy Mixy native_array Block Junction MixHash Parameter Shaped2Array Shaped3Array Version WhateverCode addition elem precedes union stubs slice [8e4a01ee][ce5a0113][3301ddb1][d8d23e30][9cc81283][1bf08612][5ab2906c][6247bc5d][a50597bd][b0ba1eae][1ebf7db2][1c2d9d88][2232dc35][140ee345][4cac2551][e8df0ece][0ab62894]
 
+    + Do the range optimization a bit differently [f43f118a]
+    + Make the for ^$max { } optimization also work [7043559b]
+    + Better document the for ^100 loop optimization [d69fd2f3]
+    + Make the for ^100 loop optimization about 2% faster [9b07e7bf]
+
+    + [CaR Grant] Make Rational reduction 43% faster [3d10a7f1]
+    + [CaR Grant] Make argless Rational.round 4.7x faster [097826ef]
+    + [CaR Grant] Optimize/fix Rational.new [db66a138]
+    + Make infix:<**>(Rational, Int) more than 10x as fast [d1729da2][f9963bbf]
+    + Make my @a = $string.comb about 25% faster [df5d82e8]
+    + Streamline Buf.subbuf a bit more (up to 2.5x as fast) [cd43c4f1][a50c0492]
+    + Also optimize literal ranges [1978a2fc]
+    + Only optimize literal Int in slices [a3a87125]
+    + Micro-opt method LANG (~2.2x faster) [a6edf511]
+
+    + Simplify object hash access [6e661e9e]
+    + Greatly simplify Stash.package_at_key [0f1b36a7]
+    + Some more simplification [bc2ca535]
+    + Simplify my Int %h.ASSIGN-KEY [36d37cbc]
+    + Simplify my Int %h{Any}.AT-KEY|ASSIGN-KEY|BIND-KEY [81a5e4ba]
+    + Simplify my Int %h.ASSIGN-KEY a bit [9e71c22d]
+    + Simplify Hash.Map coercion [4da2f607]
+    + No reason to decont(self), it is already deconted [0601c43c]
+    + Simplify Hash.head [4eaff452]
+    + Slightly simplify Hash.roll [12bd328b]
+    + Simplify Hash.roll(N) [f0b705cd]
+    + Simplify Map (&) Map [9327f95b]
+    + Simplify Map (<=) Map [934c3f9d]
+    + Simplify Stash.AT-KEY [eee77141]
+    + Simplify Setty (-) Map [1070fa0c]
+    + Simplify Map (^) Map [36841543]
+    + Simplify Any (elem) Map [81bcc540]
+    + Simplified Setty (+) Map and Map (+) Map [fc865a9a]
+    + Simplifies several QuantHash helper methods [7f1e41dd]
+
+    + Optimize interpolation (up to 2x as fast) [3ae97e5f]
+    + Move the Any ~ Any candidate to Str.pm6 [45df171a]
+    + Reduce the number of nqp::getattr calls [327cae7c]
+
   + Internal:
     + Implemented `Perl6::World.lang-ver-before` for easier language version check [4dcf5929]
     + `PseudoStash` "pseudoers" hash is now a native hash [8a8ce95e]
@@ -144,6 +224,7 @@ New in 2018.08:
     + Convert nqp::getstrfromname to nqp::strfromname [4522132d]
     + Update makeUNIPROP.pl6 to Unicode 10 property names (??) [2ff46764]
     + Remove propname->propname mapping from Cool.pm6 [a9e844a8]
+    + Turn p6reprname into a desugar [07cfbeb2]
 
 
 <br><br><br><br><br><br>
@@ -184,3 +265,25 @@ New in 2018.08:
     + 2018.07 release is cancelled [72831b91]
     + Add more info to the release guide [0ec4f5f2]
     + . [29dc1952][ff8d8d82]
+    + Add missing pod block class Pod::Block::Defn [75192f2d]
+    + Atomic load is a fetch, so no override [b213fbe1]
+    + [v6.d REVIEW] Move X::Multi::NoMatch-related tests to SAP [7d9ca4fa]
+    + Add MISC/misc-6.d.t to list of test files to run [a5ab50d6]
+    + Add contributor information [4ee71ece]
+    + [NQP Bump] Brings 2 commits [9e752718]
+    + [v6.d REVIEW] Move heredoc warning test from roast [62f7c378]
+    + [NQP Bump] Brings 56 commits [729edb4a]
+    + Follow spectest file rename [1f27a19b]
+    + Skip heredoc warning message test on windows [c9780503]
+    + Bump NQP to get latest JIT optimizations [bb6a6f80]
+    + Test X::OutOfRange .gists given ranges [45080856]
+    + Make `doesn't-hang` wait longer [f9236702]
+    + Add MISC/bug-coverage-stress-6.d.t to list of test files [38de1e51]
+    + Document magic number in $?BITS [2999d4fc]
+    + [NQP Bump] Brings 3 commits [01dac1e2]
+    + [NQP Bump] Brings 2 commits [d4d82895]
+    + Bump nqp/moar for CStruct/CArray fix [3cfa77ac]
+    + Add tests for inlined fixex size arrays in structs [f8b79306]
+    + [NQP Bump] Brings 2 commits [b308db24]
+    + Add S32-encoding/decoder.t to list of files [677f23fb]
+    + One identity sub shall suffice [09f5d0b6]
