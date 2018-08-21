@@ -39,10 +39,9 @@ New in 2018.08:
     + Made safely_stringify routine safer [0e2a7d93]
     + Use HOME path for CURLI prefix [cf10780d]
     + Cope with failure to open a directory in DIR-RECURSE [e9351cba]
-    + Fix GH #1968: input/output block lines are squeezed [c6433838]
-    + Fix R#1990 [8f807fc4][ecd899c9]
+    + Fixed preservation of newlines in pod blocks [c6433838]
     + Port fix from 218f8c4600cc14f to EVAL :lang<Perl5> [66683080]
-    + Fix potential race condition in EVAL (#2015) [80bbfbb3]
+    + Fixed potential race condition in EVAL (#2015) [80bbfbb3]
     + Pass result of &prompt through &val [38d7f2a0][0275ea29][07b032d0]
     + Always coerce first argument to &round to Numeric [e547811a]
     + Many improvements to the contributors.p6 script [7a87b7f5][8fee8d48]
@@ -54,15 +53,15 @@ New in 2018.08:
     + Give PseudoStash its own non-value based .WHICH [bb5db6a8]
     + Make all cases of statementlist `loop` eval to Nil [aff96bae]
     + Make an uncomposed class type-check against roles that have been added
-    + Fix a ThreadPoolScheduler memory leak whereby certain usage patterns caused
-      it to build up an ever-deeper call stack, due to continuation mis-use [bf514c15]
+    + Fixed a ThreadPoolScheduler memory leak whereby certain usage
+        patterns caused it to build up an ever-deeper call stack, due
+        to continuation mis-use [bf514c15]
     + [6.d] Reserve `:sym` colonpair on names of routines [a68784a6]
     + Pass correct exitstatus and signal values from Proc::Async to Proc [51e41da8]
-    + Github Issue #2110 - improve err for obs positionals w/ quantifiers [2e90c660][03574546][4494a249]
+    + Improve err for obs positionals w/ quantifiers [2e90c660][03574546][4494a249]
     + Fix misscoping of blocks in whatever curries [85495890]
     + Allow Array:: to be used as a top level namespace in modules [a71e370b]
-    + Make sure we show the op if it is too fiddly [2c7692fc]
-    + Fix RT #2143. Make Distribution::Resource.^mro not error. [bb46381a]
+    + Fixed Distribution::Resource.^mro to not error [bb46381a]
     + [6.d] Set $*ARGFILES to $*IN inside sub MAIN [84d45f07]
     + Only run THE_END if custom ex. handler gave us False [ef61ce32]
     + [6.d] Default `num` to 0e0 [f045042d]
@@ -71,13 +70,12 @@ New in 2018.08:
     + Slightly change semantics of (+), (-), (&), (.), (^) on QuantHashes
         [3a6c1197][b826a07a][42595c27][f1693f26][64ab7179]
     + Slightly change semantics of (|) on QuantHashes [8cedbbd1]
-    + Fix wrong math with largish Ints [fec1bd74][8e2c70fa][342c5a9c]
-    + Fix for R#2174 [d09756ae]
+    + Fixed wrong math with largish Ints [fec1bd74][8e2c70fa][342c5a9c]
+    + Fixed crash with attr + submethod TWEAK [d09756ae]
     + Remove sig from Routine.perl if it is empty [546d08c1]
-    + Give Routine its own .gist [6ad50d79]
-    + Make sure "my ($a,$b)" does not have any runtime effect [90ef3061]
-    + Prevent REPL from writing to filehandle when opening a file. [07d00db1]
-    + Make sure we call .words on stringified var [e5568aa5]
+    + Gave Routine its own .gist [6ad50d79]
+    + Made sure "my ($a,$b)" does not have any runtime effect [90ef3061]
+    + Prevent REPL from writing to filehandle when opening a file [07d00db1]
     + Fix a couple of thinkos in Map.STORE [6587bf75]
     + Regional Indicator Unicode fixes [80a7cff6]
     + Normalize the path portion of repo specs (#2212) [aae0827f]
@@ -90,6 +88,7 @@ New in 2018.08:
 
     + Various improvements to produced messages [7a7e5e96][1956df25]
         [21eb168c][08b449e1][e2e42181][9a45b2b8][d60be5e4][b5e92a55]
+        [2c7692fc]
 
 
   + Additions:
@@ -97,10 +96,10 @@ New in 2018.08:
     + Improved auto-coercion of values to `@`- and `%`-sigilled constants
       (the `%`- one requires use of `v6.d.PREVIEW` pragma) [1dea3034]
     + Added `X::ParametricConstant` exception [b6cd6122]
-    + Warn on definition of anonymous sub in `sink` context [d6c05395][08a54212]
+    + Addad a warning on definition of anon sub in `sink` context [d6c05395][08a54212]
     + Made `Routine.perl` more verbose / precise [d6c161ba]
-    + Expose host and port of IO::Async::Socket.listen via the Tap [cb2ea932][2d16e12c]
-    + Can now also mixin roles on attributes, aka `has %.a does Foo` [3158ae7e]
+    + Exposed host and port of IO::Async::Socket.listen via the Tap [cb2ea932][2d16e12c]
+    + Added ability to mixin roles on attributes, aka `has %.a does Foo` [3158ae7e]
     + Added proper handling of pod =defn block (and specced =defn) [6e8ca327]
     + Added Callable indexing candidate for CArray [541922a0][68ebe71e][2a803a39]
     + Added QuantHash.Setty|Baggy|Mixy coercer methods [3d9ea6eb][76e5f9c8]
@@ -163,20 +162,8 @@ New in 2018.08:
       + Make sure references to the Scalar type-objects compile into a constant, not
         a lexical lookup
 
-    + Reduction spree in Map Stash Str control difference intersection subset
-        [8b106374][498be29f][d9be6e1d][d168ceff][9b5dec93][a2933ac1][c6a1536d]
-    + Reduction spree in Setty Shaped1Array ShapedArray Str allomorphs control
-        subset difference [3cc00e05][141ec68d][62cb070d][7b1d16fe]
-        [f121de3a][3b2e9dd6][f8713290][79d7c4be]
-    + Reduction spree in Baggy Mixy native_array Block Junction MixHash
-        Parameter Shaped2Array Shaped3Array Version WhateverCode addition
-        elem precedes union stubs slice [8e4a01ee][ce5a0113][3301ddb1]
-        [d8d23e30][9cc81283][1bf08612][5ab2906c][6247bc5d][a50597bd]
-        [b0ba1eae][1ebf7db2][1c2d9d88][2232dc35][140ee345][4cac2551]
-        [e8df0ece][0ab62894]
-
-    + Made the for ^100 loop optimization about 2% faster [f43f118a][7043559b][d69fd2f3][9b07e7bf]
-
+    + Made the for ^100 loop optimization about 2% faster [f43f118a]
+        [7043559b][d69fd2f3][9b07e7bf]
     + Made Rational reduction 43% faster [3d10a7f1]
     + Made argless Rational.round 4.7x faster [097826ef]
     + Optimized/fixed Rational.new [db66a138]
@@ -184,30 +171,15 @@ New in 2018.08:
     + Made my @a = $string.comb about 25% faster [df5d82e8]
     + Streamlined Buf.subbuf a bit more (up to 2.5x as fast) [cd43c4f1][a50c0492]
     + Micro-opt method LANG (~2.2x faster) [a6edf511]
-
-    + Simplify object hash access [6e661e9e]
-    + Greatly simplify Stash.package_at_key [0f1b36a7]
-    + Some more simplification [bc2ca535]
-    + Simplify my Int %h.ASSIGN-KEY [36d37cbc]
-    + Simplify my Int %h{Any}.AT-KEY|ASSIGN-KEY|BIND-KEY [81a5e4ba]
-    + Simplify my Int %h.ASSIGN-KEY a bit [9e71c22d]
-    + Simplify Hash.Map coercion [4da2f607]
-    + No reason to decont(self), it is already deconted [0601c43c]
-    + Simplify Hash.head [4eaff452]
-    + Slightly simplify Hash.roll [12bd328b]
-    + Simplify Hash.roll(N) [f0b705cd]
-    + Simplify Map (&) Map [9327f95b]
-    + Simplify Map (<=) Map [934c3f9d]
-    + Simplify Stash.AT-KEY [eee77141]
-    + Simplify Setty (-) Map [1070fa0c]
-    + Simplify Map (^) Map [36841543]
-    + Simplify Any (elem) Map [81bcc540]
-    + Simplified Setty (+) Map and Map (+) Map [fc865a9a]
-    + Simplifies several QuantHash helper methods [7f1e41dd]
-
+    + Simplified a lot of internal code [6e661e9e][0f1b36a7][bc2ca535]
+        [36d37cbc][81a5e4ba][9e71c22d][4da2f607][0601c43c][4eaff452]
+        [12bd328b][f0b705cd][9327f95b][934c3f9d][eee77141][1070fa0c]
+        [36841543][81bcc540][fc865a9a][7f1e41dd]
     + Optimized interpolation (up to 2x as fast) [3ae97e5f]
     + Move the Any ~ Any candidate to Str.pm6 [45df171a]
     + Reduce the number of nqp::getattr calls [327cae7c]
+
+    + Other minor perf improvements [8f807fc4][ecd899c9]
 
   + Internal:
     + Implemented `Perl6::World.lang-ver-before` for easier language version check [4dcf5929]
@@ -287,3 +259,15 @@ New in 2018.08:
     + One identity sub shall suffice [09f5d0b6]
     + Implement basic typecheck and coercers on constants [a1f544ad]
     + Merge two `CREDITS` entries for "cognominal" [e93032a9]
+    + Made sure we call .words on stringified var [e5568aa5]
+    + Reduction spree in Map Stash Str control difference intersection subset
+        [8b106374][498be29f][d9be6e1d][d168ceff][9b5dec93][a2933ac1][c6a1536d]
+    + Reduction spree in Setty Shaped1Array ShapedArray Str allomorphs control
+        subset difference [3cc00e05][141ec68d][62cb070d][7b1d16fe]
+        [f121de3a][3b2e9dd6][f8713290][79d7c4be]
+    + Reduction spree in Baggy Mixy native_array Block Junction MixHash
+        Parameter Shaped2Array Shaped3Array Version WhateverCode addition
+        elem precedes union stubs slice [8e4a01ee][ce5a0113][3301ddb1]
+        [d8d23e30][9cc81283][1bf08612][5ab2906c][6247bc5d][a50597bd]
+        [b0ba1eae][1ebf7db2][1c2d9d88][2232dc35][140ee345][4cac2551]
+        [e8df0ece][0ab62894]
