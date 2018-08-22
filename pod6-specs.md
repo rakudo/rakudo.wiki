@@ -54,4 +54,11 @@ handled according to the typename.
     d. item
 
     e. head
+
+    f. config
+
+    g. input
+
+    h. output
+
     
