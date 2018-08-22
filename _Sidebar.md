@@ -5,3 +5,5 @@
 ### [Rakudo's Bug Tracker](rt-introduction)
 
 ### [Rakudo Users](dev-introduction)
+
+### [Perl 6 POD](pod6-specs)
