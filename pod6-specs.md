@@ -42,7 +42,7 @@ handled according to the typename.
 
 + block typenames with all lower-case or upper-case letters (with
   or without digits) are reserved (**I assume that means any such
-  name not recognized by the pod pareser should result in
+  name not recognized by the pod parser should result in
   an exception**)
 
 + currently recognized typenames are:
