@@ -8,7 +8,7 @@ In order to do so correctly according to S26, I have concluded the following:
 
 + there are four general types of pod blocks:
 
-  1. delimited blocks
+  1 - delimited blocks
    
      Delimited blocks consist of a ‘=begin’ line followed by its typename. Following that,
 on the same line or on a continued line are optional configuration data.
@@ -16,7 +16,7 @@ Then content lines follow that are handled according to the typename.
 
      The block is ended with a new line consisting of  ‘=end typename’.
 
-  2. paragraph blocks
+  2 - paragraph blocks
 
      Paragraph blocks consist of a ‘=for’ line followed by its typename. Configuration
 data may follow in the same manner as the delimited block. Then content lines follow
@@ -24,7 +24,7 @@ that are handled according to the typename.
 
      The block is ended with a blank line or the beginning of a new pod plock.
 
-  3. abbreviated blocks
+  3 - abbreviated blocks
 
      Abbreviated blocks begin with ‘=‘ followed immediately by its typename.
 Unlike the other blocks described above, the remainder of the first line
@@ -33,7 +33,7 @@ handled according to the typename.
 
      The block is ended with a blank line or the beginning of a new pod block.
 
-  4. declarator blocks (**not discussed here**)
+  4 - declarator blocks (**not discussed here**)
 
 + blocks of pod text separated by blank lines from paragraph or
   abbreviated blocks are implicitly handled as paragraph blocks
@@ -46,8 +46,12 @@ handled according to the typename.
 + currently recognized typenames are:
 
     a. table
+
     b. para
+
     c. code
+
     d. item
+
     e. head
     
