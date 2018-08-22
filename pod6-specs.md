@@ -19,7 +19,8 @@ Then content lines follow that are handled according to the typename.
   2. paragraph blocks
 
      Paragraph blocks consist of a ‘=for’ line followed by its typename. Configuration
-data may follow in the same manner as the delimited block.
+data may follow in the same manner as the delimited block. Then content lines follow
+that are handled according to the typename.
 
      The block is ended with a blank line or the beginning of a new pod plock.
 
@@ -27,15 +28,26 @@ data may follow in the same manner as the delimited block.
 
      Abbreviated blocks begin with ‘=‘ followed immediately by its typename.
 Unlike the other blocks described above, the remainder of the first line
-and all following non-blank lines are the contents of the block.
+and all following non-blank lines are the contents of the block which are
+handled according to the typename.
 
      The block is ended with a blank line or the beginning of a new pod block.
-  4. declarator blocks
+
+  4. declarator blocks (**not discussed here**)
 
 + blocks of pod text separated by blank lines from paragraph or
   abbreviated blocks are implicitly handled as paragraph blocks
 
 + block typenames with all lower-case or upper-case letters (with
-  or without digits) are reserved (I assume that means any such
-  name **not** recognized by the pod pareser should result in
-  an exception)
+  or without digits) are reserved (**I assume that means any such
+  name not recognized by the pod pareser should result in
+  an exception**)
+
++ currently recognized typenames are:
+
+    a. table
+    b. para
+    c. code
+    d. item
+    e. head
+    
