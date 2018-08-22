@@ -21,10 +21,15 @@ Then content lines follow that are handled according to the typename.
      Paragraph blocks consist of a ‘=for’ line followed by its typename. Configuration
 data may follow in the same manner as the delimited block.
 
-     The block is ended with a blank line or the beggining of a new pod plock.
+     The block is ended with a blank line or the beginning of a new pod plock.
 
   3. abbreviated blocks
 
+     Abbreviated blocks begin with ‘=‘ followed immediately by its typename.
+Unlike the other blocks described above, the remainder of the first line
+and all following non-blank lines are the contents of the block.
+
+     The block is ended with a blank line or the beginning of a new pod block.
   4. declarator blocks
 
 + blocks of pod text separated by blank lines from paragraph or
