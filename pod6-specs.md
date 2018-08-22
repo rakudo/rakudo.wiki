@@ -10,6 +10,11 @@ In order to do so correctly according to S26, I have concluded the following:
 
   1. delimited blocks
    
+Delimited blocks consist of a ‘=begin’ line followed by its typename. Following that,
+on the same line or on a continued line are optional configuration data.
+Then content lines follow that are handled according to the typename.
+The block is ended with a new line consisting of  ‘=end typename’.
+
   2. paragraph blocks
 
   3. abbreviated blocks
@@ -19,4 +24,7 @@ In order to do so correctly according to S26, I have concluded the following:
 + blocks of pod text separated by blank lines from paragraph or
   abbreviated blocks are implicitly handled as paragraph blocks
 
-+ 
++ block typenames with all lower-case or upper-case letters (with
+  or without digits) are reserved (I assume that means any such
+  name **not** recognized by the pod pareser should result in
+  an exception)
