@@ -1,4 +1,6 @@
-# @tbrowder’s interpretation of portions of S26
+# DRAFT - WORK IN PROGRESS 
+
+## @tbrowder’s interpretation of portions of S26
 
 I am currently working on the specifications and implementations for
 handling Perl 6 POD abbreviated blocks and their use of the number sign
