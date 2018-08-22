@@ -10,12 +10,18 @@ In order to do so correctly according to S26, I have concluded the following:
 
   1. delimited blocks
    
-Delimited blocks consist of a ‘=begin’ line followed by its typename. Following that,
+     Delimited blocks consist of a ‘=begin’ line followed by its typename. Following that,
 on the same line or on a continued line are optional configuration data.
 Then content lines follow that are handled according to the typename.
-The block is ended with a new line consisting of  ‘=end typename’.
+
+     The block is ended with a new line consisting of  ‘=end typename’.
 
   2. paragraph blocks
+
+     Paragraph blocks consist of a ‘=for’ line followed by its typename. Configuration
+data may follow in the same manner as the delimited block.
+
+     The block is ended with a blank line or the beggining of a new pod plock.
 
   3. abbreviated blocks
 
