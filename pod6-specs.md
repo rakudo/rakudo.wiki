@@ -64,6 +64,19 @@ handled according to the typename.
 
     h. output
 
+## Problems
+
+Currently a pod block can have mixed content for paragraphs and other
+blocks when some text is formatted and some is not. Pod renderers have
+extra work to do when it is not clear what is in a @.contents array
+for a text object (usually a para, defn, item, or head).
+
+I believe we need to define an object designed to be used as either
+as a text element or as a container of other objects. Currently
+the paragraph object fulfills that role but its @contents array
+has to be unpacked to find out the role it is playing (somewhat
+like the mixed content problem in xml).
+
 ## Proposal
 
 + Modify the current Pod::Block::Para to have two new children:
@@ -73,3 +86,7 @@ handled according to the typename.
     - @.text - an array of intermixed strings and FormattingCode objects
       (if no text were formatted, the array would have a single string
        as its only element)
+
+The proposal should probably be implemented in version **d** or **e**
+since its impact on testing, renderers, and developers is likely to
+be significant.
