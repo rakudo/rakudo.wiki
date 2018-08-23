@@ -73,7 +73,3 @@ handled according to the typename.
     - an array of intermixed strings and FormattingCode objects
 
       The array would be empty if there were no formatted code in the original text.
-
-  The Pod::Text object would NOT be derived from Pod::Block.
-
-+ Create a new 
