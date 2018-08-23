@@ -4,7 +4,8 @@
 
 I am currently working on the specifications and implementations for
 handling Perl 6 POD abbreviated blocks and their use of the number sign
-(\#) as an alias for the %config key ‘:numbered’.
+(\#) as an alias for the %config key ‘:numbered’. (My proposals for
+changes follow my conclusions.)
 
 In order to do so correctly according to S26, I have concluded the following:
 
@@ -63,4 +64,16 @@ handled according to the typename.
 
     h. output
 
-    
+## Proposals
+
++ Modify the current Pod::Block::Para to have two new children:
+
+    - a string of plain text (stripped of any pod formatting)
+
+    - an array of intermixed strings and FormattingCode objects
+
+      The array would be empty if there were no formatted code in the original text.
+
+  The Pod::Text object would NOT be derived from Pod::Block.
+
++ Create a new 
