@@ -64,12 +64,12 @@ handled according to the typename.
 
     h. output
 
-## Proposals
+## Proposal
 
 + Modify the current Pod::Block::Para to have two new children:
 
-    - a string of plain text (stripped of any pod formatting)
+    - $.formatted - true if @text contains formating
 
-    - an array of intermixed strings and FormattingCode objects
-
-      The array would be empty if there were no formatted code in the original text.
+    - @.text - an array of intermixed strings and FormattingCode objects
+      (if no text were formatted, the array would have a single string
+       as its only element)
