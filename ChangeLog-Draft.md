@@ -1,8 +1,6 @@
 **⚠ Feel free to edit this page.**
 
-**Obviously unfinished, feel free to tweak.**
-
-**TODO: reword**
+**TODO: slight rewording of some commits**
 
 New in 2018.08:
   + SPECIAL NOTES:
