@@ -24,16 +24,13 @@ New in 2018.08:
     + Fixed `is required($reason)` [7c349b7e]
     + Swapped `QuantHash`.hash/Hash return values [76298204]
     + Fixed `Map.WHICH` to reflect subclasses correctly [199d276b]
-    + It shouldn't be possible to re-initialize a `Map`, this is now enforced [e2bbe3f0][35fec8e0]
     + Fixed problem in concatenation of 2 `Junction`s [4ef8433a]
     + Fixed `Test`'s `diag` to no longer die on `Junction`s [5ec2c96e]
     + Fixed `.comb` on allomorphs with leading 0's [f8d6a3f4][72ccd432]
     + Fixed roundtrippability of `QuantHash`es [ddf496c7][84f60ada]
     + Fixed sanity check in `BagHash` wrt to assignment of big int values [fd779109]
     + Fixed `Range.roll(*)`/`roll(N)`/`pick(N)` with regards to big ints [b30800c8]
-    + Also mention "export" as a valid `Variable` `is` trait on failure [e9e8cd55]
     + Made sure that onlystar Routines cannot be optimized away when wrapped [434ede49][1188f801]
-    + Added X::Multi::NoMatch exception if a proto routine is defined without multis [d0a8a7af]
     + Modified Parameter's positional to rm slurpies [93a8ec66]
     + Made .perl of '(|)' signature a bit more idiomatic [24467ed6]
     + Made safely_stringify routine safer [0e2a7d93]
@@ -46,7 +43,7 @@ New in 2018.08:
     + Always coerce first argument to &round to Numeric [e547811a]
     + Many improvements to the contributors.p6 script [7a87b7f5][8fee8d48]
         [c5cfbc64][f6c8159d][1197c3f6][ade83c86]
-    + Add some missing `is rw` [6caf86be][832ccd81]
+    + Added some missing `is rw` [6caf86be][832ccd81]
     + Check if $!decoder is setup in IO::Handle.encoding… [edf81bfe]
     + Change IO::Handle.*-internal methods to their final names [03d79975]
     + Make it impossible to assign to a Map [fffe89c5]
@@ -76,21 +73,18 @@ New in 2018.08:
     + Gave Routine its own .gist [6ad50d79]
     + Made sure "my ($a,$b)" does not have any runtime effect [90ef3061]
     + Prevent REPL from writing to filehandle when opening a file [07d00db1]
-    + Fix a couple of thinkos in Map.STORE [6587bf75]
-    + Regional Indicator Unicode fixes [80a7cff6]
-    + Normalize the path portion of repo specs (#2212) [aae0827f]
-
+    + Fixed a couple of thinkos in Map.STORE [6587bf75]
+    + Fixed Unicode Regional Indicators [80a7cff6]
+    + Normalize the path portion of repo specs [aae0827f]
     + Give Blob.subbuf the same featureset as Str.substr [26b49169]
-    + Add support for Buf.subbuf(x,Any) [22f779a8]
+    + Added support for Buf.subbuf(x,Any) [22f779a8]
     + Give native arrays their own ACCEPTS [9726e644]
     + Don't compare with itself always [6a481323]
     + Give Buf/Blob their own ACCEPTS [9531455d]
-
+    + Fixed occasional crashes in deprecation location handling code [0979b775]
     + Various improvements to produced messages [7a7e5e96][1956df25]
         [21eb168c][08b449e1][e2e42181][9a45b2b8][d60be5e4][b5e92a55]
-        [2c7692fc]
-
-
+        [2c7692fc][e2bbe3f0][35fec8e0][e9e8cd55]
   + Additions:
     + Type constraints on constants are now fully enforced [1dea3034]
     + Improved auto-coercion of values to `@`- and `%`-sigilled constants
@@ -103,14 +97,13 @@ New in 2018.08:
     + Added proper handling of pod =defn block (and specced =defn) [6e8ca327]
     + Added Callable indexing candidate for CArray [541922a0][68ebe71e][2a803a39]
     + Added QuantHash.Setty|Baggy|Mixy coercer methods [3d9ea6eb][76e5f9c8]
-
   + Removals:
     + Use of syntax for parameterized constants now throws (such
       constrains were never enforced) [1dea3034]
     + Removed unspecced/used pre-6.c jvm modules [e6c5e859]
     + Removed unused Universal role [2670236f]
   + Build system:
-    + Bumped JVM memory limit to survive setting build [180dca6b][8feb13cd]
+    + Bumped JVM memory limit to survive setting build [80dca6b7][8feb13cd]
     + Pass --execname to nqp thus nqp::execname() works [359ac12d]
   + Efficiency:
     + Made nested meta assign operators 3.9x as fast [b9b0838d]
@@ -121,10 +114,10 @@ New in 2018.08:
     + Made `Int != Int` about 4x as fast [b236faec]
     + Marked `set()`, `bag()` and `mix()` as `is pure` [c37c3b59]
     + Made `.first()` and `:first(:end)` (without other parameters) about 2x as fast [e6e9daf1]
-    + Optimize `for N..M {` where `N` or `M` are `my constant \foo = 42` [c6033401]
-    + Speeded up subbuf by using the new nqp::slice op [4e56ce95]
+    + Optimized `for N..M {` where `N` or `M` are `my constant \foo = 42` [c6033401]
+    + Made subbuf up to 8.5x as fast [4e56ce95]
     + Made @a[1,3] with literal indices 5.6x as fast [67a528f0][c1044bce][1978a2fc][a3a87125]
-    + Use a spesh plugin to optimize .? (1.5x as fast) [708c1326][a167e6cc]
+    + Made .? 1.5x as fast by using a spesh plugin [708c1326][a167e6cc]
 
     + Many low level and other improvements [bd0a1f8b][aedf41ae][4f0b585c]
         [6d271667][d3c5381b][8c0d9de8][5e5c7870][c4076b70][bfe69474][3f832108]
@@ -162,7 +155,7 @@ New in 2018.08:
       + Make sure references to the Scalar type-objects compile into a constant, not
         a lexical lookup
 
-    + Made the for ^100 loop optimization about 2% faster [f43f118a]
+    + Made the `for ^100` loop optimization about 2% faster [f43f118a]
         [7043559b][d69fd2f3][9b07e7bf]
     + Made Rational reduction 43% faster [3d10a7f1]
     + Made argless Rational.round 4.7x faster [097826ef]
@@ -176,20 +169,18 @@ New in 2018.08:
         [12bd328b][f0b705cd][9327f95b][934c3f9d][eee77141][1070fa0c]
         [36841543][81bcc540][fc865a9a][7f1e41dd]
     + Optimized interpolation (up to 2x as fast) [3ae97e5f]
-    + Move the Any ~ Any candidate to Str.pm6 [45df171a]
-    + Reduce the number of nqp::getattr calls [327cae7c]
-
+    + Moved the Any ~ Any candidate to Str.pm6 [45df171a]
+    + Reduced the number of nqp::getattr calls [327cae7c]
     + Other minor perf improvements [8f807fc4][ecd899c9]
-
   + Internal:
     + Implemented `Perl6::World.lang-ver-before` for easier language version check [4dcf5929]
     + `PseudoStash` "pseudoers" hash is now a native hash [8a8ce95e]
-    + Simplified `Hash` -> `Map` coercion [c567af73]
+    + Simplified `Hash` → `Map` coercion [c567af73]
     + Added "in sink context" only once [6c62be62]
     + Removed `Set`, `Bag`, `Mix` `.clone` special casing [7865bfa6]
     + Various `Range` internal changes [6ad096c8][806752fb]
     + Made `infix:<!=>` for `Ints` consistent with the other infix operators [46e7640f]
-    + Tighten up some `trait_mod:<is>` signatures [f6209d73]
+    + Tightened up some `trait_mod:<is>` signatures [f6209d73]
     + Renamed nqp::getstrfromname to nqp::strfromname [4522132d]
     + Updated makeUNIPROP.pl6 with Unicode 10 property names [2ff46764]
     + Removed propname->propname mapping from Cool.pm6 [a9e844a8]
@@ -206,7 +197,7 @@ New in 2018.08:
     + merges [0ef7109e][2138197b][2a16dd42][c49a6ed1][2871cd9e][40bf22e9][6698b12e][ff2bc114][304239d7][3ed20db2][eb986467][82866b72][4bdb9787][b109541c][55b2e32b][2f8074be][058addf1][c441d8d8][8fa99414][68ed6f2d][44ae3789][eb6656b8][612d071b][3905ac0b][83b4c8dc][be786857][49363d69][2e5912c0][c65c8fa8][9d1e624a][b7379a80][d77a51de][3c8c6006][1ab07c77][c4bb1b19][6e8ca327][85050ac2][7c08ba74][a2c34504][dc68b932][eb8f608e]
     + moar bumps [1b4b73fa][e23e2f68][0721bfa7][64bdb3dd][54368f1f][513577c3][b659a9c2]
 [5cf0afce][bfa8d37e][20b1756a][a847abe5][f9743ad8][e6d6f248][c47e3681][ea84a465][28df1bb0][74ea72e7][36890f17][11e7b3cc][3c93f3fa][229fa2c1]
-    + nqp bumps [c2446b03][7dfc6023][ee9314d0]
+    + nqp bumps [c2446b03][7dfc6023][ee9314d0][0990945d][4f027ff6][ea387a12]
     + Include source file name in module-not-found error message. [2d85f8a1]
     + Revert "Include source file name in module-not-found error message." [a6df35af]
     + Change to non-native type [651c4750]
@@ -271,3 +262,17 @@ New in 2018.08:
         [d8d23e30][9cc81283][1bf08612][5ab2906c][6247bc5d][a50597bd]
         [b0ba1eae][1ebf7db2][1c2d9d88][2232dc35][140ee345][4cac2551]
         [e8df0ece][0ab62894]
+    + Added X::Multi::NoMatch exception if a proto routine is defined without multis [d0a8a7af]
+    + Revert "Throws X::Multi::NoMatch if a proto routine is defined without multis." [4a44dcd5]
+    + Use nqp::getcurhllsym correctly [f965e26a]
+    + Skip test that fails with clang [558fa31e]
+    + Bump for MoarVM with setdebugtypename fix [562f60c2]
+    + Add test case for setdebugtypename race crash [0ec0de6a]
+    + Don't close over anonymous classes in Hash SetHash Shaped1Array
+        ShapedArray Uni Array Baggy IO::Cathandle IO::Handle List Map
+        Setty Str native_array Set MixHash Channel Iterable
+        Any-iterable-methods Seq Range Buf Rakudo::Internals Rakudo::Iterator
+        [cc2291e2][3bc19b16][4195ea57][7710d761][fd6f512b][5b1bf7aa][8f061f47]
+        [b621e0ce][f7b891da][47a5ae4c][5437326f][268ce3cb][5ee9afae][543b54c2]
+        [6f897b6b][f7c53f6b][8b53e55c][f4f8cbb4][3117cfd9][9cd0e9f2][7d598988]
+        [5262301f][c0f713b2][37a30ab9]
