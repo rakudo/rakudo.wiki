@@ -1,5 +1,3 @@
-# DRAFT - WORK IN PROGRESS 
-
 ## @tbrowder’s ruminations on Perl 6 POD
 
 I am currently working on the specifications and implementations for
