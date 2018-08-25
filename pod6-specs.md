@@ -33,6 +33,9 @@ like the mixed content problem in xml).
       (if no text were formatted, the array would have a single string
        as its only element)
 
+    (The current @.contents array would continue to be used for any child
+    blocks.)
+
 + In the Rakudo core add a method to the Pod::Block::Para that would
   return the @text as a single string stripped of any formatting.
 
