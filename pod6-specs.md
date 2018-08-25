@@ -40,6 +40,5 @@ A good side effect of the newly upgraded object would be to ease
 use of formatted code in tables, headings, items, defns, and other
 elements.
 
-The proposal could be implemented in the current version, but it should
-probably be implemented in version **d** or **e** since its impact on
-testing, renderers, and developers is likely to be significant.
+The proposal could be implemented in the current version while keeping
+the existing @contents methodology.
