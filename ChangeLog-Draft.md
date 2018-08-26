@@ -48,7 +48,7 @@ New in 2018.08:
         patterns caused it to build up an ever-deeper call stack, due
         to continuation mis-use [bf514c15]
     + [6.d] Reserved `:sym` colonpair on names of routines [a68784a6]
-TODO WRONG COMMIT    + Fixed Proc to get correct exitstatus and signal values from Proc::Async [51e41da8]
+    + Removed `<?before>` token in `term:sym<multi_declarator>` [51e41da8]
     + Fixed misscoping of blocks in whatever curries [85495890]
     + Made it possible to use Array:: as a top level namespace in modules [a71e370b]
     + Fixed Distribution::Resource.^mro to not error [bb46381a]
