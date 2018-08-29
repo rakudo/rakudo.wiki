@@ -125,27 +125,27 @@ New in 2018.08:
         [574212ab][2b2f568a][66aa6892][06073c5b][34468f11]
 
       More specifically:
-      + Refactor Scalar and numerous container operations, resulting in Scalar being
+      + Refactored Scalar and numerous container operations, resulting in Scalar being
         one attribute smaller and paving the way for a range of new optimizations
-      + As part of the Scalar changes, also extensively refactor auto-vivification
+      + As part of the Scalar changes, also extensively refactored auto-vivification
         to be cheaper and more optimizable
-      + Implement specializer plugin for type-check elimination for assignments
-      + Refactor the way return value handling is done, to generate a shorter code
+      + Implemented specializer plugin for type-check elimination for assignments
+      + Refactored the way return value handling is done, to generate a shorter code
         sequence
-      + Improve the code generated for signature binding so as not to repeatedly
+      + Improved the code generated for signature binding so as not to repeatedly
         decontainerize passed values, but rather to only do this once
       + Avoid a number of exceptions that could be thrown and caught in the optimizer,
         for a small performance win
       + Avoid a number of situations where parts of the compiler were repossessed for
         serialization purposes, resulting in smaller precompilation output
-      + Tune Map and Hash for better lookup and assignment performance, as well as
+      + Tuned Map and Hash for better lookup and assignment performance, as well as
         more compact code in numerous other operations; this made it possible for
         single-element hash access to be fully inlined
-      + Tune Array.AT-POS to enable it to be fully inlined
-      + Tune Array.ASSIGN-POS to do less work
-      + Improve `p6bindattrinvres` code-gen quality, which is a slight improvement
+      + Tuned Array.AT-POS to enable it to be fully inlined
+      + Tuned Array.ASSIGN-POS to do less work
+      + Improved `p6bindattrinvres` code-gen quality, which is a slight improvement
         for the many places in CORE.setting that use it
-      + Make sure references to the Scalar type-objects compile into a constant, not
+      + Made sure references to the Scalar type-objects compile into a constant, not
         a lexical lookup
 
     + Made the `for ^100` loop optimization about 2% faster [f43f118a]
