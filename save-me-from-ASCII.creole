@@ -78,7 +78,7 @@ sub do_raw_magic (
 ) {...}
 }}}
 
-While it makes sense in some cases, {{{#↓}}} and {{{#←}}} can be misleading in others. See [[http://design.perl6.org/S26.html#Declarator_blocks|speculations]] for more examples. Basically, {{{#|}}} is used for the “next thing” which can be {{{#↓}}} or {{{#→}}}, and same for {{{#=}}} where it can mean {{{#↑}}} or {{{#←}}}.
+While it makes sense in some cases, {{{#↓}}} and {{{#←}}} can be misleading in others. See [[speculations|http://design.perl6.org/S26.html#Declarator_blocks]] for more examples. Basically, {{{#|}}} is used for the “next thing” which can be {{{#↓}}} or {{{#→}}}, and same for {{{#=}}} where it can mean {{{#↑}}} or {{{#←}}}.
 
 === ¬ ∧ ∨ ⊻
 {{{
