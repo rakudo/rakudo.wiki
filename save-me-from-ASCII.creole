@@ -34,24 +34,6 @@ These are more or less obvious and a lot of people have wondered why Perl 6 does
 
 See also: https://irclog.perlgeek.de/perl6/2016-01-09#i_11859391
 
-=== #↓ and #←
-So that this:
-{{{
-#| This subroutine does the real work
-sub do_raw_magic (
-    Spell $s,         #= Which spell to invoke
-    *%options         #= How to invoke it
-) {...}
-}}}
-Could be written as:
-{{{
-#↓ This subroutine does the real work
-sub do_raw_magic (
-    Spell $s,         #← Which spell to invoke
-    *%options         #← How to invoke it
-) {...}
-}}}
-
 === → { }
 Why not allow {{{→}}} in pointy blocks?
 {{{
@@ -77,6 +59,26 @@ my %h = 42 ⇒ 62 # yeaah!
 == Questionable things
 
 This section is for things that we probably don't want to add, or at least not in the near future. Still, we will keep all our ideas written down.
+
+=== #↓ and #←
+So that this:
+{{{
+#| This subroutine does the real work
+sub do_raw_magic (
+    Spell $s,         #= Which spell to invoke
+    *%options         #= How to invoke it
+) {...}
+}}}
+Could be written as:
+{{{
+#↓ This subroutine does the real work
+sub do_raw_magic (
+    Spell $s,         #← Which spell to invoke
+    *%options         #← How to invoke it
+) {...}
+}}}
+
+While it makes sense in some cases, {{{#↓}}} and {{{#←}}} can be misleading in others. See [[http://design.perl6.org/S26.html#Declarator_blocks speculations]] for more examples. Basically, {{{#|}}} is used for the “next thing” which can be {{{#↓}}} or {{{#→}}}, and same for {{{#=}}} where it can mean {{{#↑}}} or {{{#←}}}.
 
 === ¬ ∧ ∨ ⊻
 {{{
