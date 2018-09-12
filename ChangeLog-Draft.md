@@ -9,7 +9,10 @@ New in 2018.09:
   + Deprecations:
     + …
   + Fixes:
-    + …
+    + Make error on reading from closed handle just return `Nil` (if exhausted) [d419a31]
+    + Make error on `chr(N)` where N is too large (almost) same regardless of size of N [c8db35e]
+    + `.Array` on shaped arrays now returns a proper `Array` instead of dying [efbd58c]
+    + Fixed `.keys` on one-dimensional native shaped arrays [5a9105a]
   + Additions:
     + A `PredictiveIterator` role for `Iterator`s that can determine how many values can still be
       generated, without actually generating them [3ffacb9] [5cbbcc6] [842d4b3] [78ae902] [000ac81]
