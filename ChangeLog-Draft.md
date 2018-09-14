@@ -13,6 +13,7 @@ New in 2018.09:
     + Make error on `chr(N)` where N is too large (almost) same regardless of size of N [c8db35e]
     + `.Array` on shaped arrays now returns a proper `Array` instead of dying [efbd58c]
     + Fixed `.keys` on one-dimensional native shaped arrays [5a9105a]
+    + Make `Parameter.twigil` also work on dynamic Parameters `:($*a)` [39f2d68]
   + Additions:
     + A `PredictiveIterator` role for `Iterator`s that can determine how many values can still be
       generated, without actually generating them [3ffacb9] [5cbbcc6] [842d4b3] [78ae902] [000ac81]
