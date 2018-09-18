@@ -1,3 +1,5 @@
+# Working in Rakudo NQP Land
+
 The code in Rakudo "src/Perl6/*.nqp" is in a strange state. It is written in NQP, but some of its
 objects are still malleable (that is, subject to change) and some are immutable when
 one would like to modify them.
