@@ -35,7 +35,7 @@ New in 2018.09:
     + Made `Str.words` about 3x as fast [b8f37bfc]
     + Made `Str.lines` about 2x as fast [3dd09be3]
     + Made `Str.(r)index(needle,pos)` about 20% faster [5d1d792a]
-    + Made `IO::Handle.lines` about 20% faster [874ec002] [d198c1b7]
+    + Made `IO::Handle.lines` about 20% faster [874ec002][d198c1b7]
     + Made `IO::Path.lines` about 10% faster [1905838c]
     + Improved `.elems` and `.Bool` on `Seq` by adding
         `count-only`/`bool-only` methods [89055755][86468e1e][070780e0]
