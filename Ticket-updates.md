@@ -18,6 +18,7 @@
 
 | Week | Time span |
 |------|-----------|
+| [Week 38](https://gist.github.com/16d41d838a90999b130dba67a8de3089) | ≈2018-09-17T00:00:00Z ⌁ ≈2018-09-24T00:00:00Z|
 | [Week 37](https://gist.github.com/2c1d0dbb2955715584d83483c1090dce) | ≈2018-09-10T00:00:00Z ⌁ ≈2018-09-17T00:00:00Z|
 | [Week 36](https://gist.github.com/c810a149f13d33f7f0f21f998525e6b8) | ≈2018-09-03T00:00:00Z ⌁ ≈2018-09-10T00:00:00Z|
 | [Week 35](https://gist.github.com/7880f5f2282e21ef224cf25f121558f4) | ≈2018-08-27T00:00:00Z ⌁ ≈2018-09-03T00:00:00Z|
