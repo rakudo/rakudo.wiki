@@ -1,6 +1,6 @@
 **⚠ Feel free to edit this page.**
 
-New in 2018.09:
+New in 2018.10:
 
   + SPECIAL NOTES:
     + …
