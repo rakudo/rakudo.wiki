@@ -41,10 +41,10 @@ New in 2018.10:
     + Make `Array.List` coercion 1.5x as fast [3d405e89]
     + Make `[@a]` and `[1,2,3]` about 1.4x as fast [e430813f]
     + Make `[42]` not allocate anything anymore [8c4546bb]
-    + Passing of initialization flag to `.STORE` is now leading [00cb3315]
     + Micro-optimized basic object building assigning default values [8cc3d5d7]
     + Micro-optimized initialization of native attributes in objects [ab83b9d8]
   + Internal:
+    + Passing of initialization flag to `.STORE` is now leading [00cb3315]
     + $*INSIDE-EVAL to mark that we're inside an `EVAL` [73b7c6039]
     + Make sure `.STORE` only works on instances [9daac683]
     + Fix potential for JITting error [c7245c4c]
