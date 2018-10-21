@@ -43,6 +43,8 @@ New in 2018.10:
     + Make `[42]` not allocate anything anymore [8c4546bb]
     + Micro-optimized basic object building assigning default values [8cc3d5d7]
     + Micro-optimized initialization of native attributes in objects [ab83b9d8]
+    + Added a native candidate for infix:<%%> [3d161a5]
+    + Optimize more ops on native attributes [b107cda]
   + Internal:
     + Passing of initialization flag to `.STORE` is now leading [00cb3315]
     + $*INSIDE-EVAL to mark that we're inside an `EVAL` [73b7c6039]
