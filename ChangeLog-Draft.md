@@ -42,7 +42,7 @@ New in 2018.10:
     + Added a BOM on open for utf16 filehandles [959b89cf][479348f3]
     + Added additional dashed variants for utf16le and utf16be [4307996a]
     + Added `Parameter.coerce_type` method [0243275d]
-    + Added `Code.cando` method to allow for `.cando` on all `Callable`s [45eeab78]
+    + Added `Code.cando` method to allow for `.cando` on all `Callable`s [45eeab78][69533b50]
     + Update the Unicode tests to use 11.0 datafiles [5c272ee4]
     + Implemented .native-descriptor for async sockets  [a1a95e0b][865b1f3d][163f6e5d][9ed57a4c]
   + Removals:
