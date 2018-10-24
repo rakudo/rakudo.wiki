@@ -28,6 +28,7 @@ New in 2018.10:
     + Make .[] cache the Seq. Closes #2383 [1954121d]
     + Don't double-close handle in .lines with :close and limit [6edb142f]
     + Close in IO::Handle.lines as soon as we reach limit [c1c75740]
+    + Properly show coercion type in `Parameter.perl` [0243275d]
     + Make eqv on signatures test the returns. So, multi method stubs will enforce return values. #2385 [abba67b2]
   + Additions:
     + Pluggable MAIN interface refactored, documented and tested [2c43d2bf][24413b5f][341190e2][fbfccfa2][8c3a4131][33c24153][7c9b2955][35f3d83d][f234b9af]
@@ -40,6 +41,8 @@ New in 2018.10:
     + [6.d] Constructs `$()`/`@()`/`%()` no longer have any `$/`-related magic [bb88a032]
     + Added a BOM on open for utf16 filehandles [959b89cf][479348f3]
     + Added additional dashed variants for utf16le and utf16be [4307996a]
+    + Added `Parameter.coerce_type` method [0243275d]
+    + Added `Code.cando` method to allow for `.cando` on all `Callable`s [45eeab78]
     + Update the Unicode tests to use 11.0 datafiles [5c272ee4]
     + Implemented .native-descriptor for async sockets  [a1a95e0b][865b1f3d][163f6e5d][9ed57a4c]
   + Removals:
