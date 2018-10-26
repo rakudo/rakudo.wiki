@@ -1,16 +1,16 @@
 **⚠ Feel free to edit this page.**
 
-**TODO: rephrase and beautify**
+**TODO: beautify and do final touches**
 
 New in 2018.10:
   + SPECIAL NOTES:
-    + …
+    + This release comes with a new JS backend
   + Deprecations:
     + Deprecated gethostname() in favor of $*KERNEL.hostname [f7fa5185]
   + Fixes:
     + Fixed/improved divide-by-zero errors in Rational.floor/.ceiling/.Str [6d70346c][a639fa9c]
     + Fixed LTA error on some auto-vivification error [bf10f4c5]
-    + Allow `Nil` in initialization and assignment of hashes [7e86d4e3][605bcb39][f61ba41a]
+    + `Nil` is now allowed in initialization and assignment of hashes [7e86d4e3][605bcb39][f61ba41a]
     + Create Hash with correct descriptor when doing `Hash[Int].new` [9acbf000]
     + Actually perform a typecheck when binding to a type-constrained Hash [ea710414]
     + Fixed issue with custom `bless` method [64137bd2]
@@ -18,15 +18,14 @@ New in 2018.10:
     + Made nativecall's `postcircumfix:<[ ]>` return containers [be2d4cb4]
     + Fixed ContainerDescriptor for Shaped3Array [a2e78ec8]
     + Use the actual object instance instead of a type object [0307c366]
-    + Coerce in-timezone's value to Int [c8438e6a]
-    + Made it verify (again) the stubed methods from roles, not implemented before, after the attributes composition (to check if it was implemented by a 'handles' from an attribute) [fd5d5bdf]
+    + in-timezone's value is now to Int [c8438e6a]
+    + Made it verify the stubed methods from roles [fd5d5bdf]
     + Consistified Rat.base to fail instead of throw [a804ab57]
     + Made .[] cache the Seq [1954121d]
     + Fixed double-closing of handles in .lines with :close and limit [6edb142f]
-    + Close in IO::Handle.lines as soon as we reach limit [c1c75740]
-    + Properly show coercion type in `Parameter.perl` [0243275d]
+    + Fixed closing of handles in IO::Handle.lines when `$limit` is used [c1c75740]
     + Made eqv on signatures test the returns [abba67b2]
-    + Various improvements to produced messages [cc2fcc9a][9894eda5][7d02b949][243a2f01][560e94ef]
+    + Various improvements to produced messages [cc2fcc9a][9894eda5][7d02b949][243a2f01][560e94ef][0243275d]
   + Additions:
     + Pluggable MAIN interface refactored, documented and tested [2c43d2bf][24413b5f][341190e2][fbfccfa2][8c3a4131][33c24153][7c9b2955][35f3d83d][f234b9af]
     + Usage message limits itself to partially matching candidates [0d1be77e]
@@ -40,12 +39,10 @@ New in 2018.10:
     + Added additional dashed variants for utf16le and utf16be [4307996a]
     + Added `Parameter.coerce_type` method [0243275d]
     + Added `Code.cando` method to allow for `.cando` on all `Callable`s [45eeab78][69533b50]
-    + Update the Unicode tests to use 11.0 datafiles [5c272ee4]
+    + Unicode 11.0 support [5c272ee4]
     + Implemented .native-descriptor for async sockets  [a1a95e0b][865b1f3d][163f6e5d][9ed57a4c]
   + Removals:
     + Removed --encoding support [bea08ec6][31b19d09]
-  + Build system:
-    + …
   + Efficiency:
     + Made Hash.push/append between 1.2x and 1.4x as fast [12cfde2a]
     + Optimized many cases of `for (range-like things)` upto 150x [89787028]
