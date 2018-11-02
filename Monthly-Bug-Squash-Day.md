@@ -8,7 +8,6 @@ Every first Saturday of a month is a Bug Squash Day 🐞🔨 (a.k.a. Community B
 <br>([album](https://www.flickr.com/photos/wendyga/sets/72157673975955358))
 
 ## Dates
-
 |   Date     | Repository  |  How to contribute | Before | Result |
 |:----------:|:-----------:|:------------------:|:------:|--------|
 | [~2017-09-02~](http://blogs.perl.org/users/zoffix_znet/2017/08/youre-invited-community-bug-squashathon.html) | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | 280 issues | [contributors: 21 <br> commits: 264ᵃ <br> issues closed: 51 <br> issues opened: 28](https://gist.github.com/Whateverable/fea65db631511cb1913352df5cd397d8) |
