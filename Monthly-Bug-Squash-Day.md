@@ -2,7 +2,7 @@ Every first Saturday of a month is a Bug Squash Day 🐞🔨 (a.k.a. Community B
 
 ## Prizes
 * Every squashathon contributor gets free virtual pizza!
-* One person (that makes most/best PRs) for the Squashathon will receive a plush camelia. A real, physical one!
+* One person that makes most/best PRs for the Squashathon will receive a plush camelia. A real, physical one!
 
 ![plush camelia](https://user-images.githubusercontent.com/5507503/46286803-2f539b80-c589-11e8-8d21-c04336a62cb4.png)
 <br>([album](https://www.flickr.com/photos/wendyga/sets/72157673975955358))
