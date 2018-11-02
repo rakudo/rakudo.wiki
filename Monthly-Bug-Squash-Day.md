@@ -27,6 +27,7 @@ Every first Saturday of a month is a Bug Squash Day 🐞🔨 (a.k.a. Community B
 | ~2018-10-06~ | Modules that<br>need help | [GUIDE](https://github.com/perl6/ecosystem/wiki/SQUASHathon) |  | [contributors: 18<br>pull requests: 21](https://gist.github.com/e791b677a4f9a144590cefa6d20bc49d) |
 | 🍕🍕🍕🍕🍕<br>**2018-11-03**<br>🍕🍕🍕🍕🍕 | **[perl6/doc](https://github.com/perl6/doc/issues)** | [How to<br>participate](https://github.com/perl6/doc/blob/master/writing-docs/SQUASHATHONS.md)| 200 issues | |
 | 2018-12-03 | TBA |  |  | |
+
 *ᵃ – (optimistic) the number of commits can be over-estimated due to branch synchronizations*<br>
 *ᵇ – (pessimistic) only shows the number of people who interacted with one of the tracked repos on GitHub; interactions with [RT](https://rt.perl.org/) are not included*<br>
 *ᶜ – (optimistic) may include unrelated progress*<br>
