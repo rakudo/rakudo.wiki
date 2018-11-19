@@ -15,7 +15,7 @@ New in 2018.11:
     + Improved immutable assign error [e6758492]
     + Properly test for compile time error [2eb43ab9]
     + Object hashes and `QuantHash`es can now be used with metaops [Hyper refactor]
-    + Several cases of re-initialization of arrays were not properly initializing [f1fa5adf][7262b4e8]
+    + Re-initialization on some types of arrays was incomplete [f1fa5adf][7262b4e8][49f07abe]
     + …
   + Additions:
     + Dynamic variable `$*FOLDING` is set to when running code at compile time for constant folding [cec1f511]
