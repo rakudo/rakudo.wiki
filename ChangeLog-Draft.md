@@ -15,6 +15,8 @@ New in 2018.11:
     + Properly test for compile time error [2eb43ab9]
     + Object hashes and `QuantHash`es can now be used with metaops [Hyper refactor]
     + Re-initialization on some types of arrays was incomplete [f1fa5adf][7262b4e8][49f07abe]
+    + The `.values` method can now be used to change values in object hashes [a728bb2d]
+    + Metaops indicated by `&[+=]` syntax did not fast path in hyper ops [e7ce194a]
     + …
   + Additions:
     + Dynamic variable `$*FOLDING` is set to when running code at compile time for constant folding [cec1f511]
