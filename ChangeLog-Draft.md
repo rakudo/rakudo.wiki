@@ -30,7 +30,7 @@ New in 2018.11:
     + …
   + Efficiency:
     + Hyper operator refactor makes many things like `%h >>+>> 1` 1.3x to 8x as fast [bfe2ad63][130cc817][0bc72e05][75c9456a][ec2848c4][f06e8582][73eb297f][194daab7][a575effe][c50cf82a][1a2b39dc][307a98bd][843118ea][6208c266][9221c08d][c03e71d5][78f64203][fa5215b6][d5a751d9][674a0837][8fa72681][80edefcf][cf5c8a09][534d8f65][7fad12b0][800d8fbb][c3f03e67][1ed2b098][21434dda][234e298b][e8285c01][32ab0d30][90ac0940][f7007ac0][dc67ee75][cae9847e][481dbf92][c4445649]
-[19f0c842][86ce4f4e][50f2207b][2e5be5b8][1b7253df][64a47d87][005261a4]
+[19f0c842][86ce4f4e][50f2207b][2e5be5b8][1b7253df][64a47d87][005261a4][10693d16]
     + Make `Hash`/`Map` slices about 5x as fast [6fe2789][b83179f0][c4da4c7e][9a2c4b44]
     + Optimize various operations on `Date` and `DateTime` making them up to 3x as fast [11cb4fac][b6292fe9][08fac045][98d07cf6][b463746d][bf3eb8ec][a11d599f]
     + Make `Int` `eqv` `Int` 3x and `int` `eqv` `int` 5x as fast [fb9a0454][94dd0a41]
