@@ -1,47 +1,146 @@
 **⚠ Feel free to edit this page.**
 
+**⚠ TODO reword & reorder**
+
 New in 2018.11:
 
   + SPECIAL NOTES:
-    + …
-  + Security:
-    + …
+    + 🎆❇️🔥 Happy Diwali! 🔥❇️🎆 [46ef0ea0]
   + Deprecations:
-    + …
+    + Consistify Proc::Async.command with Proc.command [45bbc946]
   + Fixes:
+    + De-BEGIN-ify $*PERL [c9ecfb7a]
     + Provide a stable `.WHICH` for `Map` [4e0a1c24][052067fd]
-    + Make sure `DEPRECATED` reports location correctly when using `:up` [8561d0ae]
+    + Made sure `DEPRECATED` reports location correctly when using `:up` [8561d0ae]
     + Improved immutable assign error [e6758492]
     + Properly test for compile time error [2eb43ab9]
     + Object hashes and `QuantHash`es can now be used with metaops [Hyper refactor]
     + Re-initialization on some types of arrays was incomplete [f1fa5adf][7262b4e8][49f07abe]
     + The `.values` method can now be used to change values in object hashes [a728bb2d]
     + Metaops indicated by `&[+=]` syntax did not fast path in hyper ops [e7ce194a]
-    + …
+    + fix for missing defn features [b9ff63ca]
+    + Consistify :U.pairup with :D one by returning a Seq [d73272e4]
+    + Add type constraints to port numbers in IO::Socket::Async Also remove todo to improve error message for invalid port numbers. [547f28ba]
+    + Unbust literal \ in tr/// [85107ec0]
+    + Report unhandled exceptions of sunk `start` blocks [15c16e35]
+    + Fix an add/remove race in Supplier::Preserving [68d79e70]
+    + Fix tap add/remove race in Supplier [7ee1f3c5]
+    + Use .resolve on all OSes [b2a976c0]
+    + Check if a class can .STORE before .newing it [63ae9dcc]
+    + Bump NQP to get fix for R#2401 [becbdeb9]
+    + Fix missing path volume after .. is resolved [8854bbd3]
+    + Improve error message when using placeholders with methods [deae5bcd][0896c301][48093d0d][0bda7dc1][90103f6d][68b44e33][8549c4c1]
+    + Fix shaped dynamic var (my %*a{Int}) [bcdf87a6]
+    + Make "my @a is Blob / Buf = ..." work [762c708f]
   + Additions:
+    + Implement X::Language::TooLate [3365094f]
+    + No longer require `experimental` for $*COLLATION.set [20c41ca5]
     + Dynamic variable `$*FOLDING` is set to when running code at compile time for constant folding [cec1f511]
     + `QuantHash`es now properly report `.of` and `.keyof`, so they can be recognized as object hashes [8b93ec9f]
-    + …
   + Removals:
+    + remove unneeded, unspecced attribute from Pod::Block::Code [5aba3e96]
     + Set operators `(<+)`, `≼`, `(>+)`, `≽` now die when used [951303f9][7a1a1868][81474bf9][5598f37d]
     + `Associative` >>op<< `Iterable` now dies, as the results are indeterminate due to random hash key order [Hyper refactor]
-    + …
+    + Give 6.d correct `is rw` Proxy semantics [7d37f9aa]
   + Build system:
-    + …
+    + Fix make install target for JVM [f81146ae]
+    + Unbust t/*/*.t rule in generated Makefile [d2c7e327]
+    + Make running timing based tests optional - for slow build servers [72b896c8]
   + Efficiency:
     + Hyper operator refactor makes many things like `%h >>+>> 1` 1.3x to 8x as fast [bfe2ad63][130cc817][0bc72e05][75c9456a][ec2848c4][f06e8582][73eb297f][194daab7][a575effe][c50cf82a][1a2b39dc][307a98bd][843118ea][6208c266][9221c08d][c03e71d5][78f64203][fa5215b6][d5a751d9][674a0837][8fa72681][80edefcf][cf5c8a09][534d8f65][7fad12b0][800d8fbb][c3f03e67][1ed2b098][21434dda][234e298b][e8285c01][32ab0d30][90ac0940][f7007ac0][dc67ee75][cae9847e][481dbf92][c4445649]
 [19f0c842][86ce4f4e][50f2207b][2e5be5b8][1b7253df][64a47d87][005261a4][10693d16]
-    + Make `Hash`/`Map` slices about 5x as fast [6fe2789][b83179f0][c4da4c7e][9a2c4b44]
-    + Optimize various operations on `Date` and `DateTime` making them up to 3x as fast [11cb4fac][b6292fe9][08fac045][98d07cf6][b463746d][bf3eb8ec][a11d599f]
-    + Make `Int` `eqv` `Int` 3x and `int` `eqv` `int` 5x as fast [fb9a0454][94dd0a41]
-    + Make `ObjAt` `eqv` `ObjAt` also faster [5120d3d2]
+    + Made `Hash`/`Map` slices about 5x as fast [6fe27894][b83179f0][c4da4c7e][9a2c4b44]
+    + Optimized various operations on `Date` and `DateTime` making them up to 3x as fast [11cb4fac][b6292fe9][08fac045][98d07cf6][b463746d][bf3eb8ec][a11d599f]
+    + Made `Int` `eqv` `Int` 3x and `int` `eqv` `int` 5x as fast [fb9a0454][94dd0a41]
+    + Made `ObjAt` `eqv` `ObjAt` also faster [5120d3d2]
     + …
   + Internal:
+    + Mod CORE.d setting compilation to propagate indicator flags [4a6d9108]
     + Make sure we don't add object to serialization context more than once [3995e423]
     + Use signature to return constant value [5f1a81e0]
     + Various internal optimizations [1766435a][8e858c8d][00eb7b85][0fa6988c][bf3575cc][18ded174]
-    + …
+
+    + Get rid of MAST [edc4c054]
+    + Take the list ouf of MAST::InstructionList [6aafe18d]
+    + Get rid of push_ilist [f8be2fa0]
+    + Get rid of all unused @ops lists [656a8045]
+    + Bump NQP version to get new mbc backend [bb43acdb]
+
+    + Add Hash.STORE(\keys,\values) [faa19ab9]
+    + Introducing R:I.AssociativeIterableKeys [6fe27894]
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
-    + …
+    + Make Travis happy for now [4af55fb6]
+    + Revert "Make Travis happy for now" [4c05a0b1]
+    + Make EVAL options when we didn't even read options from the command line [8a6c38bf]
+    + Revert "Make EVAL options when we didn't even read options from the command line" [f04c6c34]
+    + Don't return standard .perl for classes with custom .new [adc96837]
+    + Adjust default .perl for custom .new [20d50e07]
+    + Return to the status quo wrt to Mu.perl [c04d5b77]
+
+    + Merge branch 'master' into the-d [7dc152ec]
+    + Merge branch 'master' into the-d [20412b06]
+    + Merge pull request #2438 from rakudo/the-d [d28545d6]
+    + Merge pull request #2439 from tbrowder/pod2text-fix [3416f23b]
+    + Merge branch 'master' into release-2018.10 [dd3db782]
+    + Merge pull request #2457 from donaldh/backslash-in-tr [549f53e4]
+    + Merge pull request #2454 from donaldh/makefile [0bdf5180]
+    + Merge pull request #2460 from tbrowder/nqp-pod-split [d5c3c495]
+    + Merge branch 'nqp-mbc' [09cceb98]
+    + Merge pull request #2469 from tbrowder/note-update [bf2e2792]
+    + Merge pull request #2443 from jmaslak/Async-Port-Constraint [b0a2ce76]
+    + Merge pull request #2481 from jmaslak/Async-Port-Constraint-Optimize [76d2fde4]
+    + Merge pull request #2415 from rakudo/gh-2320-placeholder-method-error [044517e9]
+    + Merge pull request #2508 from FCO/master [43ac3277]
+
+    + Copy over `group-of` helper from roast [84039f96]
+    + Remove trailing whitespace [1c1df2be]
+    + a few minor tweaks to the release announcement [b46e335d]
+    + port changes of announcement to changelog [a4e7e8ed]
+    + delete unused code [f1c03c65]
+    + add a new trap, reword another [b685036b]
+    + correct example [1c1527f4]
+    + update table heading and content [125789ae]
+    + Update rakudo-nqp-and-pod-notes.md [8a260257]
+    + escape left angle brackets for visibility [316ad525]
+    + Add second name for pmurias (as it shows up in git log) [d3f0286c]
+    + Fix shebang [7a85985d]
+    + Fix typo in comment [5a932f36]
+    + Remove fully skipped test file [3a412be2]
+    + Remove S06-signature/caller-param.t [92aa4a52]
+    + Add missing plans to `subtest`s [8ea13823]
+    + move pod-only code to end of their enclosing blocks [71ba9668]
+    + Remove leftover comment [b0992669]
+    + add some more info [7b9e1beb]
+    + tweak format and spelling [23596540]
+    + Changes variable name (#2472) [7d4b57de]
+    + Remove redundant smartmatch usage in IO::Socket::Async [5522ee90]
+    + Add exhaustive metaop infix tests [5720ef22]
+    + We should decont for nqp::addr on aliases [d964e8ea]
+
+    + [NQP Bump] Brings 18 commits [b8176dc5]
+    + Bump NQP version to get the fix for uninitialized values on MoarVM [9ac581bc]
+    + [NQP Bump] Brings 5 commits [4d8d897b]
+    + [NQP Bump] c21005716 [MoarVM Bump] Brings 2 co […] [21f11a3f]
+    + [NQP Bump] 06b0001d8 [MoarVM Bump] 4454cfd99 f […] [0d5a8132]
+    + [NQP Bump] 8ff3ee22a [MoarVM Bump] 7ba02259b C […] [50f0fce9]
+    + Bump NQP to get the latest MoarVM fix [21b0a3a6]
+    + [NQP Bump] 601bccf0a [MoarVM Bump] Brings 8 co […] [0dc6efd6]
+    + [NQP Bump] 25e518596 [MoarVM Bump] 8c67e1697 R […] [8e27d5f5]
+    + [NQP Bump] 1200e2ad9 [MoarVM Bump] Brings 4 co […] [3b460ae9]
+    + [NQP Bump] Brings 2 commits [7a82deb6]
+    + Bump NQP/MoarVM [0d317f27]
+
+
+TODO separate section for JS stuff?
+    + [js] Teach the optimizer to use int64/uint64 assign ops for op= [32b7c089]
+    + [js] For now treat int64/uint64 arrays as int ones [f35dd301]
+    + [js] Handle building int64/uint64 attributes [9457f7e5]
+    + [js] Include source maps in rakudo releases [ea69c0a0]
+    + Assume empty compile time options when we are not running during a compile. [0e4969fe]
+    + [js] Set better execname in npm'able rakudo.js [9df074ba]
+    + [js] Support for out load time dependency detecting CompUnit::Repo scheme [78389aa2]
+    + [js] Add missing file [1ef62aca]
+    + [js] Fix indentation [f460ad1a]
+    + [js] Implement recording of modules loaded at compile time [cbbe16ed]
