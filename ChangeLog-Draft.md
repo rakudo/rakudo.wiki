@@ -133,7 +133,7 @@ New in 2018.11:
     + Bump NQP/MoarVM [0d317f27]
 
 
-TODO separate section for JS stuff?
+  + TODO separate section for JS stuff?
     + [js] Teach the optimizer to use int64/uint64 assign ops for op= [32b7c089]
     + [js] For now treat int64/uint64 arrays as int ones [f35dd301]
     + [js] Handle building int64/uint64 attributes [9457f7e5]
