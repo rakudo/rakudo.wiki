@@ -25,7 +25,7 @@ Every first Saturday of a month is a Bug Squash Day 🐞🔨 (a.k.a. Community B
 | ~2018-09-01~ | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | 178 issues | [contributors: 7<br>commits: 22ᵃ<br>issues closed: 5<br>issues opened: 2](https://gist.github.com/e1d92cfb622bd947b73149148d47ec1e) |
 | ~2018-10-06~ | Modules that<br>need help | [GUIDE](https://github.com/perl6/ecosystem/wiki/SQUASHathon) |  | WINNER: [JJ](https://github.com/JJ/)<br>[contributors: 18<br>pull requests: 21](https://gist.github.com/e791b677a4f9a144590cefa6d20bc49d) |
 | ~2018-11-03~ | **[perl6/doc](https://github.com/perl6/doc/issues)** | [How to<br>participate](https://github.com/perl6/doc/blob/master/writing-docs/SQUASHATHONS.md)| 200 issues | WINNER: [chsanch](https://github.com/chsanch)<br>[contributors: 13<br>commits: 50ᵃ<br>issues closed: 16<br>issues opened: 9](https://gist.github.com/bec4d44f28a9c1950fd34cb34294836c) |
-| 🍕🍕🍕🍕🍕<br>**2018-12-03**<br>🍕🍕🍕🍕🍕 | TBA |  |  | |
+| 🍕🍕🍕🍕🍕<br>**2018-12-03**<br>🍕🍕🍕🍕🍕 | [Docs&Tools Squashathon](https://github.com/perl6/doc/wiki/Docs&Tools-Squashathon) | [How to<br>participate](https://github.com/perl6/doc/blob/master/writing-docs/SQUASHATHONS.md) | 198 + 4 + 10 | |
 
 *ᵃ – (optimistic) the number of commits can be over-estimated due to branch synchronizations*<br>
 *ᵇ – (pessimistic) only shows the number of people who interacted with one of the tracked repos on GitHub; interactions with [RT](https://rt.perl.org/) are not included*<br>
