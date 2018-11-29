@@ -2,7 +2,7 @@
 
 New in 2018.11:
   + SPECIAL NOTES:
-    + Default language version is now `v6.d` [46ef0ea0]
+    + 🎆❇️🔥 Default language version is now `v6.d` 🔥❇️🎆 [46ef0ea0]
   + Deprecations:
     + Deprecated `.path`/`.args` in Proc::Async, use `.command` instead [45bbc946]
   + Fixes:
