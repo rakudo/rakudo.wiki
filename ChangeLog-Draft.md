@@ -1,7 +1,5 @@
 **⚠ Feel free to edit this page.**
 
-**⚠ TODO reword & reorder**
-
 New in 2018.11:
   + SPECIAL NOTES:
     + Default language version is now `v6.d` [46ef0ea0]
@@ -9,26 +7,26 @@ New in 2018.11:
     + Deprecated `.path`/`.args` in Proc::Async, use `.command` instead [45bbc946]
   + Fixes:
     + Fixed `$*PERL.version` to always report the right version [c9ecfb7a]
+    + Consistify `:U.pairup` with `:D` one by returning a Seq [d73272e4]
     + Provided a stable `.WHICH` for `Map` [4e0a1c24][052067fd]
     + Made sure `DEPRECATED` reports location correctly when using `:up` [8561d0ae]
-    + Object hashes and `QuantHash`es can now be used with metaops [Hyper refactor]
-    + Fixed re-initialization on some types of arrays [f1fa5adf][7262b4e8][49f07abe]
-    + The `.values` method can now be used to change values in object hashes [a728bb2d]
-    + Consistify `:U.pairup` with `:D` one by returning a Seq [d73272e4]
-    + Added type constraints to port numbers in `IO::Socket::Async` [547f28ba]
     + Fixed literal `\` in `tr///` [85107ec0]
     + Fixed an add/remove race in `Supplier::Preserving` [68d79e70]
     + Fixed tap add/remove race in `Supplier` [7ee1f3c5]
+    + Added type constraints to port numbers in `IO::Socket::Async` [547f28ba]
+    + Fixed re-initialization on some types of arrays [f1fa5adf][7262b4e8][49f07abe]
+    + Gave 6.d correct `is rw` Proxy semantics [7d37f9aa]
     + Fixed `Match.^roles` [becbdeb9]
     + Fixed missing path volume after `..` is resolved [8854bbd3]
+    + The `.values` method can now be used to change values in object hashes [a728bb2d]
     + Fixed shaped dynamic variables like `my %*a{Int}` [bcdf87a6]
     + Made `my @a is Blob / Buf = ...` work [762c708f]
-    + Gave 6.d correct `is rw` Proxy semantics [7d37f9aa]
+    + Object hashes and `QuantHash`es can now be used with metaops [Hyper refactor]
     + Many improvements to the JS backend [32b7c089][f35dd301][9457f7e5]
         [ea69c0a0][0e4969fe][9df074ba][78389aa2][1ef62aca][f460ad1a][cbbe16ed]
     + Improved error message when using placeholders with methods [deae5bcd]
         [0896c301][48093d0d][0bda7dc1][90103f6d][68b44e33][8549c4c1]
-    + Various improvements to produced messages [e6758492][15c16e35]
+    + Various improvements to produced messages [15c16e35][e6758492]
   + Additions:
     + Implemented `X::Language::TooLate` [3365094f]
     + `$*COLLATION.set` is no longer experimental [20c41ca5]
@@ -45,6 +43,14 @@ New in 2018.11:
     + Fixed `t/*/*.t` rule in generated Makefile [d2c7e327]
     + Made running timing based tests optional [72b896c8]
   + Efficiency:
+    + Made `ObjAt` `eqv` `ObjAt` also faster [5120d3d2]
+    + Made `Int eqv Int` 3x and `int eqv int` 5x as fast [fb9a0454][94dd0a41]
+    + Made `Hash`/`Map` slices about 5x as fast [6fe27894][b83179f0]
+        [c4da4c7e][9a2c4b44]
+    + Optimized various operations on `Date` and `DateTime` making
+        them up to 3x as fast [11cb4fac][b6292fe9][08fac045][98d07cf6]
+        [b463746d][bf3eb8ec][a11d599f]
+    + Metaops indicated by `&[+=]` syntax did not fast path in hyper ops [e7ce194a]
     + Hyper operator refactor makes many things like
         `%h >>+>> 1` 1.3x to 8x as fast [bfe2ad63][130cc817][0bc72e05]
           [75c9456a][ec2848c4][f06e8582][73eb297f][194daab7][a575effe]
@@ -55,19 +61,10 @@ New in 2018.11:
           [90ac0940][f7007ac0][dc67ee75][cae9847e][481dbf92][c4445649]
           [19f0c842][86ce4f4e][50f2207b][2e5be5b8][1b7253df][64a47d87]
           [005261a4][10693d16]
-    + Made `Hash`/`Map` slices about 5x as fast [6fe27894][b83179f0]
-        [c4da4c7e][9a2c4b44]
-    + Optimized various operations on `Date` and `DateTime` making
-        them up to 3x as fast [11cb4fac][b6292fe9][08fac045][98d07cf6]
-        [b463746d][bf3eb8ec][a11d599f]
-    + Metaops indicated by `&[+=]` syntax did not fast path in hyper ops [e7ce194a]
-    + Made `Int eqv Int` 3x and `int eqv int` 5x as fast [fb9a0454][94dd0a41]
-    + Made `ObjAt` `eqv` `ObjAt` also faster [5120d3d2]
   + Internal:
     + Mod CORE.d setting compilation to propagate indicator flags [4a6d9108]
     + Made sure we don't add object to serialization context more than once [3995e423]
     + Use signature to return constant value [5f1a81e0]
-    + Various internal optimizations [1766435a][8e858c8d][00eb7b85][0fa6988c][bf3575cc][18ded174]
 
     + Get rid of MAST [edc4c054]
     + Take the list ouf of MAST::InstructionList [6aafe18d]
@@ -77,6 +74,7 @@ New in 2018.11:
 
     + Added `Hash.STORE(\keys,\values)` [faa19ab9]
     + Introduced `R:I.AssociativeIterableKeys` [6fe27894]
+    + Various internal optimizations [1766435a][8e858c8d][00eb7b85][0fa6988c][bf3575cc][18ded174]
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
