@@ -7,12 +7,13 @@ New in 2018.11:
     + Deprecated `.path`/`.args` in Proc::Async, use `.command` instead [45bbc946]
   + Fixes:
     + Fixed `$*PERL.version` to always report the right version [c9ecfb7a]
-    + Consistify `:U.pairup` with `:D` one by returning a Seq [d73272e4]
+    + Consistified `:U.pairup` with `:D.pairup` to return a Seq [d73272e4]
     + Provided a stable `.WHICH` for `Map` [4e0a1c24][052067fd]
     + Made sure `DEPRECATED` reports location correctly when using `:up` [8561d0ae]
     + Fixed literal `\` in `tr///` [85107ec0]
     + Fixed an add/remove race in `Supplier::Preserving` [68d79e70]
     + Fixed tap add/remove race in `Supplier` [7ee1f3c5]
+    + `QuantHash`es now properly report `.of` and `.keyof` [8b93ec9f]
     + Added type constraints to port numbers in `IO::Socket::Async` [547f28ba]
     + Fixed re-initialization on some types of arrays [f1fa5adf][7262b4e8][49f07abe]
     + Gave 6.d correct `is rw` Proxy semantics [7d37f9aa]
@@ -30,8 +31,7 @@ New in 2018.11:
   + Additions:
     + Implemented `X::Language::TooLate` [3365094f]
     + `$*COLLATION.set` is no longer experimental [20c41ca5]
-    + Dynamic variable `$*FOLDING` [cec1f511]
-    + `QuantHash`es now properly report `.of` and `.keyof` [8b93ec9f]
+    + Added dynamic variable `$*FOLDING` [cec1f511]
   + Removals:
     + Removed unspecced `.allowed` attribute in `Pod::Block::Code` [5aba3e96]
     + Set operators `(<+)`, `≼`, `(>+)`, `≽` now die when used [951303f9]
@@ -39,7 +39,6 @@ New in 2018.11:
     + `Associative >>op<< Iterable` now dies, as the results are indeterminate
         due to random hash key order [Hyper refactor]
   + Build system:
-    + Fixed make install target for JVM [f81146ae]
     + Fixed `t/*/*.t` rule in generated Makefile [d2c7e327]
     + Made running timing based tests optional [72b896c8]
   + Efficiency:
@@ -65,13 +64,7 @@ New in 2018.11:
     + Mod CORE.d setting compilation to propagate indicator flags [4a6d9108]
     + Made sure we don't add object to serialization context more than once [3995e423]
     + Use signature to return constant value [5f1a81e0]
-
-    + Get rid of MAST [edc4c054]
-    + Take the list ouf of MAST::InstructionList [6aafe18d]
-    + Get rid of push_ilist [f8be2fa0]
-    + Get rid of all unused @ops lists [656a8045]
-    + Bump NQP version to get new mbc backend [bb43acdb]
-
+    + New mbc backend [edc4c054][6aafe18d][f8be2fa0][656a8045][bb43acdb]
     + Added `Hash.STORE(\keys,\values)` [faa19ab9]
     + Introduced `R:I.AssociativeIterableKeys` [6fe27894]
     + Various internal optimizations [1766435a][8e858c8d][00eb7b85][0fa6988c][bf3575cc][18ded174]
@@ -82,3 +75,4 @@ New in 2018.11:
       [7dc152ec][20412b06][d28545d6][3416f23b][dd3db782][549f53e4][0bdf5180][d5c3c495][09cceb98][bf2e2792][b0a2ce76][76d2fde4][044517e9][43ac3277]
       [84039f96][1c1df2be][b46e335d][a4e7e8ed][f1c03c65][b685036b][1c1527f4][125789ae][8a260257][316ad525][d3f0286c][7a85985d][5a932f36][3a412be2][92aa4a52][8ea13823][71ba9668][b0992669][7b9e1beb][23596540][7d4b57de][5522ee90][5720ef22][d964e8ea][2eb43ab9][b9ff63ca][b2a976c0]
       [b8176dc5][9ac581bc][4d8d897b][21f11a3f][0d5a8132][50f0fce9][21b0a3a6][0dc6efd6][8e27d5f5][3b460ae9][7a82deb6][0d317f27]
+      [f81146ae]
