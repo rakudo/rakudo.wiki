@@ -2,6 +2,7 @@
 
 | Month | Time span |
 |-------|-----------|
+| [2018-11 (Nov)](https://gist.github.com/82131fc31fb03aa7c3514c8e91ab264a) | ≈2018-11-01T00:00:00Z ⌁ ≈2018-12-01T00:00:00Z |
 | [2018-10 (Oct)](https://gist.github.com/c7695b48ea836b80ecc355a11ccb6ab7) | ≈2018-10-01T00:00:00Z ⌁ ≈2018-11-01T00:00:00Z |
 | [2018-09 (Sep)](https://gist.github.com/d2e8948e82d6af63efd7fe50f8b12938) | ≈2018-09-01T00:00:00Z ⌁ ≈2018-10-01T00:00:00Z |
 | [2018-08 (Aug)](https://gist.github.com/498c11ad684dbe59aff1270fe03f674b) | ≈2018-08-01T00:00:00Z ⌁ ≈2018-09-01T00:00:00Z |
@@ -20,6 +21,7 @@
 
 | Week | Time span |
 |------|-----------|
+| [Week 48](https://gist.github.com/9a27e31f0a8a96f1d2e5ebc5ed4b6ce1) | ≈2018-11-26T00:00:00Z ⌁ ≈2018-12-03T00:00:00Z|
 | [Week 47](https://gist.github.com/58fb10b66a992ca12368389f0d7cc9ba) | ≈2018-11-18T06:00:00Z ⌁ ≈2018-11-26T00:00:00Z|
 | [Week 46](https://gist.github.com/1b760e400e6e87ed00c6ddf0a9f39d63) | ≈2018-11-12T18:00:00Z ⌁ ≈2018-11-18T06:00:00Z|
 | [Week 45](https://gist.github.com/94ccf72889472e208dbb824c8f7944fc) | ≈2018-11-05T00:00:00Z ⌁ ≈2018-11-12T18:00:00Z|
