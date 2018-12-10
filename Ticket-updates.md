@@ -21,6 +21,7 @@
 
 | Week | Time span |
 |------|-----------|
+| [Week 49](https://gist.github.com/86ea3e1c0b6a885e1d942c59cc844bb1) | ≈2018-12-03T00:00:00Z ⌁ ≈2018-12-10T00:00:00Z|
 | [Week 48](https://gist.github.com/9a27e31f0a8a96f1d2e5ebc5ed4b6ce1) | ≈2018-11-26T00:00:00Z ⌁ ≈2018-12-03T00:00:00Z|
 | [Week 47](https://gist.github.com/58fb10b66a992ca12368389f0d7cc9ba) | ≈2018-11-18T06:00:00Z ⌁ ≈2018-11-26T00:00:00Z|
 | [Week 46](https://gist.github.com/1b760e400e6e87ed00c6ddf0a9f39d63) | ≈2018-11-12T18:00:00Z ⌁ ≈2018-11-18T06:00:00Z|
