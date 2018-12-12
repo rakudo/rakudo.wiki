@@ -13,7 +13,7 @@ New in 2018.12:
     + Fix regression in handling of `"1"..9` [d92b155c]
     + Fix use of `Proxy` in a class attribute using the `Attribute`.`get_value`/`set_value` interface [a5411e45]
     + Use `min`/`max` semantics on `minpairs`/`maxpairs` (ignore undefined values) [7bf7a2c6]
-    + Fix error on `@a > 2` is `@a` is a native array
+    + Fix error on `@a > 2` if `@a` is a native array
     + Fix error reporting on initializing shaped array with improperly shaped data [fd216fec]
     + …
   + Additions:
