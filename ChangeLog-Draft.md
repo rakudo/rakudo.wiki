@@ -15,6 +15,7 @@ New in 2018.12:
     + Use `min`/`max` semantics on `minpairs`/`maxpairs` (ignore undefined values) [7bf7a2c6]
     + Fix error on `@a > 2` if `@a` is a native array
     + Fix error reporting on initializing shaped array with improperly shaped data [fd216fec]
+    + Properly check for negative indexes on native arrays [dd2af90c]
     + …
   + Additions:
     + Added `Endian` enum with values `NativeEndian`, `LittleEndian` and `BigEndian` for new `blob8`/`buf8` methods.
