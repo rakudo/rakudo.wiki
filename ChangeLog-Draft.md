@@ -22,7 +22,7 @@ New in 2018.12:
       and implemented `blob8.read-int8/16/32/64/128` `blob8.read-uint8/16/32/64/128` `blob8.read-num32/64`
       `buf8.write-int8/16/32/64/128` `buf8.write-uint8/16/32/64/128` `buf8.write-num32/64`
       [46d4c9fe][011c6f11][f66861dc][f0279313][b781f8cc][543219c927]
-    + Added `Kernel.Endian`: this returns the `Endian` enum for the current kernel architecture [2a761ca7]
+    + Added `Kernel.endian`: this returns the `Endian` enum for the current kernel architecture [2a761ca7][af43b159]
     + …
   + Removals:
     + …
