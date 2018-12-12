@@ -18,9 +18,10 @@ New in 2018.12:
     + Properly check for negative indexes on native arrays [dd2af90c]
     + …
   + Additions:
-    + Added `Endian` enum with values `NativeEndian`, `LittleEndian` and `BigEndian` for new `blob8`/`buf8` methods.
-    + Implement `blob8.read-int8/16/32/64/128` `blob8.read-uint8/16/32/64/128` `blob8.read-num32/64`
-      `buf8.write-int8/16/32/64/128` `buf8.write-uint8/16/32/64/128` `buf8.write-num32/64` [46d4c9fe][011c6f11][f66861dc][f0279313][b781f8cc]
+    + Added `Endian` enum with values `NativeEndian`, `LittleEndian` and `BigEndian` for new `blob8`/`buf8` methods
+      and implemented `blob8.read-int8/16/32/64/128` `blob8.read-uint8/16/32/64/128` `blob8.read-num32/64`
+      `buf8.write-int8/16/32/64/128` `buf8.write-uint8/16/32/64/128` `buf8.write-num32/64`
+      [46d4c9fe][011c6f11][f66861dc][f0279313][b781f8cc]
     + …
   + Removals:
     + …
