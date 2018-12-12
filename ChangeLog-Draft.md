@@ -17,8 +17,8 @@ New in 2018.12:
     + Fix error reporting on initializing shaped array with improperly shaped data [fd216fec]
     + …
   + Additions:
-    + Implement `blob8.read-int8/16/32/64` `blob8.read-uint8/16/32/64` `blob8.read-num32/64`
-      `buf8.write-int8/16/32/64` `buf8.write-uint8/16/32/64` `buf8.write-num32/64` [46d4c9fe][011c6f11]
+    + Implement `blob8.read-int8/16/32/64/128` `blob8.read-uint8/16/32/64/128` `blob8.read-num32/64`
+      `buf8.write-int8/16/32/64/128` `buf8.write-uint8/16/32/64/128` `buf8.write-num32/64` [46d4c9fe][011c6f11][f66861dc]
     + …
   + Removals:
     + …
