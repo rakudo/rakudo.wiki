@@ -21,7 +21,7 @@ New in 2018.12:
     + Added `Endian` enum with values `NativeEndian`, `LittleEndian` and `BigEndian` for new `blob8`/`buf8` methods
       and implemented `blob8.read-int8/16/32/64/128` `blob8.read-uint8/16/32/64/128` `blob8.read-num32/64`
       `buf8.write-int8/16/32/64/128` `buf8.write-uint8/16/32/64/128` `buf8.write-num32/64`
-      [46d4c9fe][011c6f11][f66861dc][f0279313][b781f8cc][543219c927]
+      [46d4c9fe][011c6f11][f66861dc][f0279313][b781f8cc][543219c927][77182713][06156a7c]
     + Added `Kernel.endian`: this returns the `Endian` enum for the current kernel architecture [2a761ca7][af43b159]
     + …
   + Removals:
@@ -37,5 +37,5 @@ New in 2018.12:
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
-    + Deliberately not logged [9fe7d643][1d597fa5][46d4c9fe]
+    + Deliberately not logged [9fe7d643][1d597fa5][46d4c9fe][7e9594a9]
     + …
