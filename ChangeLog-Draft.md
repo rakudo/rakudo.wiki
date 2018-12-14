@@ -1,5 +1,7 @@
 **⚠ Feel free to edit this page.**
 
+**⚠ TODO: reword**
+
 New in 2018.12:
   + Fixes:
     + Some set operators would infiniloop when given QuantHash type objects [99d94db4][9f5cc8d1]
