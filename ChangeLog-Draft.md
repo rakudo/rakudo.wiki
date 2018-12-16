@@ -47,7 +47,6 @@ New in 2018.12:
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
-    + Deliberately not logged [9fe7d643][1d597fa5][46d4c9fe][7e9594a9]
     + Merge branch 'master' into release-2018.11 [2dbef993]
     + update my name [adda0683]
     + Merge pull request #2522 from momozor/patch-1 [07d95bf9]
