@@ -1,4 +1,4 @@
-The intention of this SQUASHathon is to write tests for the Rakudo compiler (in the Rakudo repo) or for Perl 6 itself (in roast). Continuing development has create a small big pile of tickets, and any help reducing it will be much appreciated.
+The intention of this class of  [SQUASHathons](https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-Day) is to write tests for the Rakudo compiler (in the Rakudo repo) or for Perl 6 itself (in roast). Continuing development has create a small big pile of tickets, and any help reducing it will be much appreciated.
 
 There are many different ways you can help. This page discusses some of them in detail.
 
