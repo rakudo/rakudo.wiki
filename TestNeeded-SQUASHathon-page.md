@@ -1,10 +1,12 @@
+The intention of this SQUASHathon is to write tests for the Rakudo compiler (in the Rakudo repo) or for Perl 6 itself (in roast). Continuing development has create a small big pile of tickets, and any help reducing it will be much appreciated.
+
 There are many different ways you can help. This page discusses some of them in detail.
 
 Consider joining [#perl6-dev](https://webchat.freenode.net/?channels=#perl6-dev) and talking to humans. Chances are it will be much easier for you to join the channel and ask for guidance rather than read all the details that this page provides.
 
 ## Resolving ``testneeded`` tickets
-* Go to http://fail.rakudo.party/t/TESTNEEDED
-* Any ticket in that list is practically a ticket for [roast](https://github.com/perl6/roast/), so in most cases that's what you would be submitting a [PR](https://help.github.com/articles/about-pull-requests/) for. See [roast/CONTRIBUTING.md](https://github.com/perl6/roast/blob/master/CONTRIBUTING.md).
+* Go to http://fail.rakudo.party/t/TESTNEEDED, https://github.com/rakudo/rakudo/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Atestneeded or https://github.com/perl6/roast/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Atestneeded.
+* Any ticket in those lists is practically a ticket for [roast](https://github.com/perl6/roast/), so in most cases that's what you would be submitting a [PR](https://help.github.com/articles/about-pull-requests/) for. See [roast/CONTRIBUTING.md](https://github.com/perl6/roast/blob/master/CONTRIBUTING.md).
 * In some (relatively rare) cases the behavior should not be spec-ed in roast, but instead tests have to be added to rakudo. See [`rakudo/tree/master/t`](https://github.com/rakudo/rakudo/tree/master/t) and [rakudo/CONTRIBUTING.md](https://github.com/rakudo/rakudo/blob/nom/CONTRIBUTING.md).
 
 ### Using *ables
