@@ -7,12 +7,6 @@ Consider joining [#perl6-dev](https://webchat.freenode.net/?channels=#perl6-dev)
 * Any ticket in that list is practically a ticket for [roast](https://github.com/perl6/roast/), so in most cases that's what you would be submitting a [PR](https://help.github.com/articles/about-pull-requests/) for. See [roast/CONTRIBUTING.md](https://github.com/perl6/roast/blob/master/CONTRIBUTING.md).
 * In some (relatively rare) cases the behavior should not be spec-ed in roast, but instead tests have to be added to rakudo. See [rakudo/tree/nom/t](https://github.com/rakudo/rakudo/tree/nom/t) and [rakudo/CONTRIBUTING.md](https://github.com/rakudo/rakudo/blob/nom/CONTRIBUTING.md).
 
-## Reviewing older tickets
-Go to https://fail.rakudo.party/ and scroll to the second part of the page. Start going through the tickets one by one.
-* If the ticket has steps to reproduce the problem, try to reproduce it with the latest rakudo. Chances are it is resolved already. If it is, write a comment describing the current behavior. Otherwise consider leaving a comment saying that the issue is still reproducible. If it seems that the issue is resolved then go to the next step.
-* If you have permissions, mark the ticket with ``testneeded`` tag. If not, ask people on #perl6 or #perl6-dev to do that for you. Please note that almost any ticket needs tests before we can close it.
-* There is a chance that not only the issue is already resolved, but there are tests for it too. To find out you will have to bisect rakudo to find the commit that resolved the issue. You don't *have* to do it, but sometimes it helps a lot. Please don't bother doing it manually, [there's a bot](https://github.com/perl6/whateverable/wiki/Bisectable) that can do it for you. Next section will describe how to do that.
-
 ### Using *ables
 We will take an [existing ticket as an example](https://rt.perl.org/Ticket/Display.html?id=125215).
 * If the ticket says that ``say (10 ** -1).WHAT`` used to produce ``(Num)`` instead of ``(Rat)``, then we can first use [``committable6``](https://github.com/perl6/whateverable/wiki/Committable) to get a bigger picture:
