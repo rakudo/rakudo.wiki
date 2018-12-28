@@ -5,7 +5,7 @@ Consider joining [#perl6-dev](https://webchat.freenode.net/?channels=#perl6-dev)
 ## Resolving ``testneeded`` tickets
 * Go to http://fail.rakudo.party/t/TESTNEEDED
 * Any ticket in that list is practically a ticket for [roast](https://github.com/perl6/roast/), so in most cases that's what you would be submitting a [PR](https://help.github.com/articles/about-pull-requests/) for. See [roast/CONTRIBUTING.md](https://github.com/perl6/roast/blob/master/CONTRIBUTING.md).
-* In some (relatively rare) cases the behavior should not be spec-ed in roast, but instead tests have to be added to rakudo. See [rakudo/tree/nom/t](https://github.com/rakudo/rakudo/tree/nom/t) and [rakudo/CONTRIBUTING.md](https://github.com/rakudo/rakudo/blob/nom/CONTRIBUTING.md).
+* In some (relatively rare) cases the behavior should not be spec-ed in roast, but instead tests have to be added to rakudo. See [`rakudo/tree/master/t`](https://github.com/rakudo/rakudo/tree/master/t) and [rakudo/CONTRIBUTING.md](https://github.com/rakudo/rakudo/blob/nom/CONTRIBUTING.md).
 
 ### Using *ables
 We will take an [existing ticket as an example](https://rt.perl.org/Ticket/Display.html?id=125215).
