@@ -10,6 +10,9 @@ Consider joining [#perl6-dev](https://webchat.freenode.net/?channels=#perl6-dev)
 * In some (relatively rare) cases the behavior should not be spec-ed in roast, but instead tests have to be added to rakudo. See [`rakudo/tree/master/t`](https://github.com/rakudo/rakudo/tree/master/t) and [rakudo/CONTRIBUTING.md](https://github.com/rakudo/rakudo/blob/nom/CONTRIBUTING.md).
 
 
+<br><br><br><br><br>
+---------
+
 ### Using Whateverables
 
 This section is about testing behavior on different rakudo revisions. This is not strictly required, but it may help you figure out what is going on and make sure your contributed tests are actually doing what you intend them to do.
