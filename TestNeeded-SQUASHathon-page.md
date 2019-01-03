@@ -1,21 +1,25 @@
-The intention of this class of  [SQUASHathons](https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-Day) is to write tests for the Rakudo compiler (in the Rakudo repo) or for Perl 6 itself (in roast). Continuing development has create a small big pile of tickets, and any help reducing it will be much appreciated.
+The intention of this class of [SQUASHathons](https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-Day) is to write tests for Perl 6 ([roast](https://github.com/perl6/roast/)) and for the Rakudo compiler ([in the Rakudo repo](https://github.com/rakudo/rakudo/tree/master/t)). Continuing development has created a small pile of tickets, and any help reducing it will be much appreciated.
 
 There are many different ways you can help. This page discusses some of them in detail.
 
 Consider joining [#perl6-dev](https://webchat.freenode.net/?channels=#perl6-dev) and talking to humans. Chances are it will be much easier for you to join the channel and ask for guidance rather than read all the details that this page provides.
 
 ## Resolving ``testneeded`` tickets
-* Go to [RT tickets for Rakudo](http://fail.rakudo.party/t/TESTNEEDED), [GitHub tickets for Rakudo](https://github.com/rakudo/rakudo/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Atestneeded) or [GitHub tickets for `roast`](https://github.com/perl6/roast/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Atestneeded).
+* Go to [GitHub tickets for Rakudo](https://github.com/rakudo/rakudo/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Atestneeded) or [GitHub tickets for `roast`](https://github.com/perl6/roast/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Atestneeded). There are also some [older tickets on RT](http://fail.rakudo.party/t/TESTNEEDED)
 * Any ticket in those lists is practically a ticket for [roast](https://github.com/perl6/roast/), so in most cases that's what you would be submitting a [PR](https://help.github.com/articles/about-pull-requests/) for. See [roast/CONTRIBUTING.md](https://github.com/perl6/roast/blob/master/CONTRIBUTING.md).
 * In some (relatively rare) cases the behavior should not be spec-ed in roast, but instead tests have to be added to rakudo. See [`rakudo/tree/master/t`](https://github.com/rakudo/rakudo/tree/master/t) and [rakudo/CONTRIBUTING.md](https://github.com/rakudo/rakudo/blob/nom/CONTRIBUTING.md).
 
-### Using *ables
+
+### Using Whateverables
+
+This section is about testing behavior on different rakudo revisions. This is not strictly required, but it may help you figure out what is going on and make sure your contributed tests are actually doing what you intend them to do.
+
 We will take an [existing ticket as an example](https://rt.perl.org/Ticket/Display.html?id=125215).
 * If the ticket says that ``say (10 ** -1).WHAT`` used to produce ``(Num)`` instead of ``(Rat)``, then we can first use [``committable6``](https://github.com/perl6/whateverable/wiki/Committable) to get a bigger picture:
 > \<AlexDaniel\> committable6: releases say (10 ** -1).WHAT<br>
 > \<committable6\> AlexDaniel, ¦releases (23 commits): «(Rat)»
 
-What happened? Most *ables use 2015.12 as a starting point, so anything older than that will require you to be a bit more specific (it will also take a few more seconds, so be patient):
+What happened? Most whateverables use 2015.12 as a starting point, so anything older than that will require you to be a bit more specific (it will also take a few more seconds, so be patient):
 > \<AlexDaniel\> committable6: all say (10 ** -1).WHAT<br>
 > \<committable6\> AlexDaniel, https://gist.github.com/48f7b9488960ff04088d20d710626c5d
 
