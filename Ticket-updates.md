@@ -1,5 +1,5 @@
 ## Yearly
-| Month | Time span |
+| Year | Time span |
 |-------|-----------|
 | [2018](https://gist.github.com/00ee88af2c114763fec630c792f6b287) | ≈2018-01-01T00:00:00Z ⌁ ≈2019-01-01T00:00:00Z |
 
@@ -27,7 +27,7 @@
 
 | Week | Time span |
 |------|-----------|
-| [Week 1]() | ≈2018-12-31T00:00:00Z ⌁ ≈2019-01-07T00:00:00Z|
+| Week 1 | ≈2018-12-31T00:00:00Z ⌁ ≈2019-01-07T00:00:00Z|
 | [Week 52](https://gist.github.com/bc03dca5a89967f38a7d0a032825be68) | ≈2018-12-24T00:00:00Z ⌁ ≈2018-12-31T00:00:00Z|
 | [Week 51](https://gist.github.com/14f280c0ccb3e7bc4deb0346664209cc) | ≈2018-12-17T00:00:00Z ⌁ ≈2018-12-24T00:00:00Z|
 | [Week 50](https://gist.github.com/b2e6e94e44296220e8825cd456b4d767) | ≈2018-12-10T00:00:00Z ⌁ ≈2018-12-17T00:00:00Z|
