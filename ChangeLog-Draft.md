@@ -16,7 +16,7 @@ New in 2019.01:
     + Made `X::TypeCheck::Assignment` more resilient against strange values [a6d8858e]
     + …
   + Additions:
-    + Add `buf8`/`blob8` read-(u)bits / write-(u)bits [45a945b5]
+    + Add `buf8`/`blob8` read-(u)bits / write-(u)bits methods for reading/writing any number of **bits** [45a945b5]
     + Provide HLL interface for creating `Signature` and `Parameter` objects [f329d6c6][3d3578b6][c4723cba][e116f3ad]
       [3b9fd81d][e4635189][9cd42b1f][86557cfd]
     + Added nqp::const(BINARY_) constants and use them [32c10e3c][420abcb9]
