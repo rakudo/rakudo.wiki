@@ -11,8 +11,8 @@ New in 2019.01:
   + Fixes:
     + Many `.WHICH` methods did not return `ObjAt` types [e50f4f2e][6b401dad][67cbd993][9df09621][0d29768a][ca8d8afc]
       [4b91610e][537621e4]
-    + Fix uncaught processor floating point exception on `Rat.round` [11da0fb4]
-    + Fix `$a=~$a` if `use isms <Perl5>` active [df748ea7][af868f84]
+    + Fixed uncaught processor floating point exception on `Rat.round` [11da0fb4]
+    + Fixed `$a=~$a` if `use isms <Perl5>` active [df748ea7][af868f84]
     + Made `X::TypeCheck::Assignment` more resilient against strange values [a6d8858e]
     + Fixed `.^compose` calls on newly created types stored in a scalar [ab8052dd]
     + …
