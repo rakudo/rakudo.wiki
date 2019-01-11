@@ -15,6 +15,7 @@ New in 2019.01:
     + Fixed `$a=~$a` if `use isms <Perl5>` active [df748ea7][af868f84]
     + Made `X::TypeCheck::Assignment` more resilient against strange values [a6d8858e]
     + Fixed `.^compose` calls on newly created types stored in a scalar [ab8052dd]
+    + Fixed `Parameter.perl` for slurpy parameters [d8b7fabe]
     + …
   + Additions:
     + Add `buf8`/`blob8` read-(u)bits / write-(u)bits methods for reading/writing any number of **bits** [45a945b5]
