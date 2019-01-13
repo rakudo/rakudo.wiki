@@ -20,7 +20,7 @@ New in 2019.01:
   + Additions:
     + Add `buf8`/`blob8` read-(u)bits / write-(u)bits methods for reading/writing any number of **bits** [45a945b5]
     + Provide HLL interface for creating `Signature` and `Parameter` objects [f329d6c6][3d3578b6][c4723cba][e116f3ad]
-      [3b9fd81d][e4635189][9cd42b1f][86557cfd][d6b1bd2a][9485dd2b]
+      [3b9fd81d][e4635189][9cd42b1f][86557cfd][d6b1bd2a][9485dd2b][7be075eb]
     + Added nqp::const(BINARY_) constants and use them [32c10e3c][420abcb9]
     + Can now specify an `addendum` with `X::Method::NotFound` [04dd52f9][b6c8f5ed]
     + Added `$*FULL-PRECISION` dynamic var to indicate `Rat` downgrade to `Num` / upgrade to `FatRat` behaviour [9f956aff]
