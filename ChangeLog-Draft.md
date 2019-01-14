@@ -16,8 +16,13 @@ New in 2019.01:
     + Made `X::TypeCheck::Assignment` more resilient against strange values [a6d8858e]
     + Fixed `.^compose` calls on newly created types stored in a scalar [ab8052dd]
     + Fixed `Parameter.perl` for slurpy parameters [d8b7fabe]
+    + Fixed thread safety of some state variables [a5b9fc2]
+    + Fixed `$*EXECUTABLE` path construction after a chdir [5c14916]
+    + Fixed `$*PROGRAM` path construction after a chdir [cebf0cb]
     + …
   + Additions:
+    + Add a candidates method to `CompUnit::Repository::FileSystem` and `CompUnit::Repository::Installation`, which acts as the api for module lookup. Internals were refactored to use this api for module lookup, which fixes some issues as a side effect (i.e. old bin scripts being invoked instead of a newer version) [2d007bf][07f62c6][bed3bbd][a25d5fa][29d7470][b378a15][d0a3fec][d533d45][877e7dc][270b355][085fa19][683df8b][78de05e][e1ef571][077f88a][22021fd][603010b][27e141c][ddb6abd][c868ca9][339ea85][3999d75][bfff01a][d998c1e][83f0fd6][d39e2fc]
+    + Add `$?DISTRIBUTION` to give introspection and IO capabilities to the current `Distribution` [32d480a]
     + Add `buf8`/`blob8` read-(u)bits / write-(u)bits methods for reading/writing any number of **bits** [45a945b5]
     + Provide HLL interface for creating `Signature` and `Parameter` objects [f329d6c6][3d3578b6][c4723cba][e116f3ad]
       [3b9fd81d][e4635189][9cd42b1f][86557cfd][d6b1bd2a][9485dd2b][7be075eb]
@@ -27,7 +32,7 @@ New in 2019.01:
     + Improve error message for adding two `Instant`s [e48712a3][59bafb83]
     + …
   + Removals:
-    + …
+    + Remove `ComptUnit::Repository::Installation` and `Distribution` compatibility shims for old versions of panda and zef [f430518]
   + Build system:
     + …
   + Efficiency:
@@ -54,6 +59,5 @@ New in 2019.01:
     + …
 
 <br><br><br><br><br><br>
-  + IGNORE&DELETE: [495ac7c0][afccc2c0][daeb7f26][5625ebc1][c47d95f2][4a152da5][3f8fea9b][f976c85e][b20ff803][2b948fc3]
-    [05cc8cd5]
+  + IGNORE&DELETE: [495ac7c0][afccc2c0][daeb7f26][5625ebc1][c47d95f2][4a152da5][3f8fea9b][f976c85e][b20ff803][2b948fc3][05cc8cd5][8591fd2][626a99b][7674b66][c9e2c63][335f32f][08851be][3a68cc9][d41bc6d][09c8843][a7620ce]
     + …
