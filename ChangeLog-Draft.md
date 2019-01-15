@@ -26,7 +26,7 @@ New in 2019.01:
     + Add a candidates method to `CompUnit::Repository::FileSystem` and `CompUnit::Repository::Installation`, which acts as the api for module lookup. Internals were refactored to use this api for module lookup, which fixes some issues as a side effect (i.e. old bin scripts being invoked instead of a newer version) [2d007bf][07f62c6][bed3bbd][a25d5fa][29d7470][b378a15][d0a3fec][d533d45][877e7dc][270b355][085fa19][683df8b][78de05e][e1ef571][077f88a][22021fd][603010b][27e141c][ddb6abd][c868ca9][339ea85][3999d75][bfff01a][d998c1e][83f0fd6][d39e2fc]
     + Add `$?DISTRIBUTION` to give introspection and IO capabilities to the current `Distribution` [32d480a]
     + Allow `is Type` trait to handle parameterization like `is Set[Int]` [2ed2f398]
-    + Make `QuantHashes` parameterizable to limit the type of value that can be put in them [0d9e9f34][4bb5c33c][e87b7afb][fe38bdba][bcc8054a]
+    + Make `QuantHashes` parameterizable to limit the type of value that can be put in them [0d9e9f34][4bb5c33c][e87b7afb][fe38bdba][bcc8054a][87b71c27]
     + Add `buf8`/`blob8` read-(u)bits / write-(u)bits methods for reading/writing any number of **bits** [45a945b5]
     + Provide HLL interface for creating `Signature` and `Parameter` objects [f329d6c6][3d3578b6][c4723cba][e116f3ad][3b9fd81d][e4635189][9cd42b1f][86557cfd][d6b1bd2a][9485dd2b][7be075eb][081b15ee][eb50d8ce]
     + Added nqp::const(BINARY_) constants and use them [32c10e3c][420abcb9]
