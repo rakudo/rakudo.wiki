@@ -31,7 +31,6 @@ New in 2019.01:
     + Provide HLL interface for creating `Signature` and `Parameter` objects [f329d6c6][3d3578b6][c4723cba][e116f3ad][3b9fd81d][e4635189][9cd42b1f][86557cfd][d6b1bd2a][9485dd2b][7be075eb][081b15ee][eb50d8ce]
     + Added nqp::const(BINARY_) constants and use them [32c10e3c][420abcb9]
     + Can now specify an `addendum` with `X::Method::NotFound` [04dd52f9][b6c8f5ed]
-    + Added `$*FULL-PRECISION` dynamic var to indicate `Rat` downgrade to `Num` / upgrade to `FatRat` behaviour [9f956aff]
     + Improve error message for adding two `Instant`s [e48712a3][59bafb83]
     + …
   + Removals:
@@ -59,5 +58,5 @@ New in 2019.01:
     + …
 
 <br><br><br><br><br><br>
-  + IGNORE&DELETE: [495ac7c0][afccc2c0][daeb7f26][5625ebc1][c47d95f2][4a152da5][3f8fea9b][f976c85e][b20ff803][2b948fc3][05cc8cd5][8591fd2][626a99b][7674b66][c9e2c63][335f32f][08851be][3a68cc9][d41bc6d][09c8843][a7620ce]
+  + IGNORE&DELETE: [495ac7c0][afccc2c0][daeb7f26][5625ebc1][c47d95f2][4a152da5][3f8fea9b][f976c85e][b20ff803][2b948fc3][05cc8cd5][8591fd2][626a99b][7674b66][c9e2c63][335f32f][08851be][3a68cc9][d41bc6d][09c8843][a7620ce][9f956aff][bdc63f0a]
     + …
