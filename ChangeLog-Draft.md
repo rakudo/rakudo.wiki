@@ -9,8 +9,6 @@ New in 2019.01:
   + Deprecations:
     + …
   + Fixes:
-    + Many `.WHICH` methods did not return `ObjAt` types [e50f4f2e][6b401dad][67cbd993][9df09621][0d29768a][ca8d8afc]
-      [4b91610e][537621e4]
     + Fixed uncaught processor floating point exception on `Rat.round` [11da0fb4]
     + Fixed `$a=~$a` if `use isms <Perl5>` active [df748ea7][af868f84]
     + Made `X::TypeCheck::Assignment` more resilient against strange values [a6d8858e]
@@ -21,6 +19,8 @@ New in 2019.01:
     + Fixed thread safety of some state variables [a5b9fc2]
     + Fixed `$*EXECUTABLE` path construction after a chdir [5c14916]
     + Fixed `$*PROGRAM` path construction after a chdir [cebf0cb]
+    + Many `.WHICH` methods did not return `ObjAt` types [e50f4f2e][6b401dad][67cbd993][9df09621][0d29768a][ca8d8afc]
+      [4b91610e][537621e4]
     + …
   + Additions:
     + Add a candidates method to `CompUnit::Repository::FileSystem` and `CompUnit::Repository::Installation`, which acts as the api for module lookup. Internals were refactored to use this api for module lookup, which fixes some issues as a side effect (i.e. old bin scripts being invoked instead of a newer version) [2d007bf][07f62c6][bed3bbd][a25d5fa][29d7470][b378a15][d0a3fec][d533d45][877e7dc][270b355][085fa19][683df8b][78de05e][e1ef571][077f88a][22021fd][603010b][27e141c][ddb6abd][c868ca9][339ea85][3999d75][bfff01a][d998c1e][83f0fd6][d39e2fc]
