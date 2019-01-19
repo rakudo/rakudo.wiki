@@ -47,6 +47,7 @@ New in 2019.01:
     + Stringification of `Rat`/`FatRat` 1.2x to 2.2x as fast [5c0ac4db]
     + Make `unival()` about 2x as fast [08ae9bfc][27332f04]
     + Make constraint check on `UInt` 15% faster [922d41b3]
+    + Make `Str.trim-trailing` about 10% faster [304feae9]
     + Several other `Rat`/`FatRat` optimizations [29d7f709][6dad5caf][395d633d][e29554f5][91f67494]
     + Several improvements with `Date`/`DateTime`/`Instant`/`Duration` handling [467394b8][de933656][9f28a423][92956164]
     + Add return type signatures for more optimizing opportunities [ef565b2b][66f8ee0f][fb517b29][6af22bc3][30a534d1][2ce79561][7a68df2b][5cf65b57][01d2e11c][26c0e620][0368fe95][e0cd1d99][0797f93e][cbc3e72e][c45d2b82][bb84b66d][50f0bb2b][e58e3764]
