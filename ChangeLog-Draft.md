@@ -58,8 +58,9 @@ New in 2019.01:
     + Added `Rakudo::Internals::ImplementationDetail` role, use to mark internal functionality [d248d47e][588037f0]
     + Run basic `use isms` tests [c9fe9463]
     + Use `nqp::decodelocaltime` instead of `nqp::p6decodelocaltime` [f010ef57]
+    + Fix build on JVM / JS backend [debe6b6e]
     + …
 
 <br><br><br><br><br><br>
-  + IGNORE&DELETE: [495ac7c0][afccc2c0][daeb7f26][5625ebc1][c47d95f2][4a152da5][3f8fea9b][f976c85e][b20ff803][2b948fc3][05cc8cd5][8591fd2][626a99b][7674b66][c9e2c63][335f32f][08851be][3a68cc9][d41bc6d][09c8843][a7620ce][9f956aff][bdc63f0a]
+  + IGNORE&DELETE: [495ac7c0][afccc2c0][daeb7f26][5625ebc1][c47d95f2][4a152da5][3f8fea9b][f976c85e][b20ff803][2b948fc3][05cc8cd5][8591fd2][626a99b][7674b66][c9e2c63][335f32f][08851be][3a68cc9][d41bc6d][09c8843][a7620ce][9f956aff][bdc63f0a][35a81d54]
     + …
