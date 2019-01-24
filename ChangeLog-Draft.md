@@ -49,7 +49,7 @@ New in 2019.01:
     + Make constraint check on `UInt` 15% faster [922d41b3]
     + Make `Str.trim-trailing` about 10% faster [304feae9]
     + Several other `Rat`/`FatRat` optimizations [29d7f709][6dad5caf][395d633d][e29554f5][91f67494]
-    + Several improvements with `Date`/`DateTime`/`Instant`/`Duration` handling [467394b8][de933656][9f28a423][92956164]
+    + Several improvements with `Date`/`DateTime`/`Instant`/`Duration` handling [467394b8][de933656][9f28a423][92956164][3488a65e]
     + Add return type signatures for more optimizing opportunities [ef565b2b][66f8ee0f][fb517b29][6af22bc3][30a534d1][2ce79561][7a68df2b][5cf65b57][01d2e11c][26c0e620][0368fe95][e0cd1d99][0797f93e][cbc3e72e][c45d2b82][bb84b66d][50f0bb2b][e58e3764]
     + Many small internal optimizations [6392634f][5540212c][2d704af4][1611795d][cf0a6eaa][236351ad][a904d25a][87698317[93b5e2ef][f2ed3db7][485dec4d][64c88f91][839f28e7][b4d114a3][225d2f96][7dea20ab][df8c5780][50e1ec33][3eeb7276]
     + Fix a memory leak when a Callable has a definite return signature but the actual returned value was Nil [7aa796a9]
