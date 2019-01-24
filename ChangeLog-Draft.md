@@ -59,6 +59,7 @@ New in 2019.01:
     + Run basic `use isms` tests [c9fe9463]
     + Use `nqp::decodelocaltime` instead of `nqp::p6decodelocaltime` [f010ef57]
     + Fix build on JVM / JS backend [debe6b6e]
+    + Workaround for strange `when Failure` error [4fd8e873]
     + …
 
 <br><br><br><br><br><br>
