@@ -25,7 +25,7 @@ New in 2019.01:
     + …
   + Additions:
     + Add a candidates method to `CompUnit::Repository::FileSystem` and `CompUnit::Repository::Installation`, which acts as the api for module lookup. Internals were refactored to use this api for module lookup, which fixes some issues as a side effect (i.e. old bin scripts being invoked instead of a newer version) [2d007bf4][07f62c60][bed3bbd0][a25d5fa4][29d74709][b378a157][d0a3fec9][d533d450][877e7dc0][270b355e][085fa19c][683df8bf][78de05eb][e1ef571e][077f88a5][22021fdd][603010be][27e141cc][ddb6abd0][c868ca9c][339ea850][3999d753][bfff01a5][d998c1ea][83f0fd6c][d39e2fc4]
-    + Add `$?DISTRIBUTION` to give introspection and IO capabilities to the current `Distribution` [32d480a]
+    + Add `$?DISTRIBUTION` to give introspection and IO capabilities to the current `Distribution` [32d480ab]
     + Allow `is Type` trait to handle parameterization like `is Set[Int]` [2ed2f398]
     + Make `QuantHashes` parameterizable to limit the type of value that can be put in them [0d9e9f34][4bb5c33c][e87b7afb][fe38bdba][bcc8054a][87b71c27][836c18ae]
     + Add `buf8`/`blob8` read-(u)bits / write-(u)bits methods for reading/writing any number of **bits** [45a945b5]
@@ -35,7 +35,7 @@ New in 2019.01:
     + Improve error message for adding two `Instant`s [e48712a3][59bafb83]
     + …
   + Removals:
-    + Remove `ComptUnit::Repository::Installation` and `Distribution` compatibility shims for old versions of panda and zef [f430518]
+    + Remove `ComptUnit::Repository::Installation` and `Distribution` compatibility shims for old versions of panda and zef [f430518f]
   + Build system:
     + …
   + Efficiency:
@@ -62,5 +62,5 @@ New in 2019.01:
     + …
 
 <br><br><br><br><br><br>
-  + IGNORE&DELETE: [495ac7c0][afccc2c0][daeb7f26][5625ebc1][c47d95f2][4a152da5][3f8fea9b][f976c85e][b20ff803][2b948fc3][05cc8cd5][8591fd2][626a99b][7674b66][c9e2c63][335f32f][08851be][3a68cc9][d41bc6d][09c8843][a7620ce][9f956aff][bdc63f0a][35a81d54]
+  + IGNORE&DELETE: [495ac7c0][afccc2c0][daeb7f26][5625ebc1][c47d95f2][4a152da5][3f8fea9b][f976c85e][b20ff803][2b948fc3][05cc8cd5][8591fd28][626a99b1][7674b666][c9e2c63b][335f32ff][08851be1][3a68cc96][d41bc6dd][09c88430][a7620cef][9f956aff][bdc63f0a][35a81d54]
     + …
