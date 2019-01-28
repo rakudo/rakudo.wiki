@@ -27,6 +27,7 @@
 
 | Week | Time span |
 |------|-----------|
+| [Week 4](https://gist.github.com/7a46ee6e0a04abf1d187843777da1694) | ≈2019-01-21T00:00:00Z ⌁ ≈2019-01-28T00:00:00Z|
 | [Week 3](https://gist.github.com/a820f7fd50ab9c76f6ee84683f6bc86a) | ≈2019-01-14T00:00:00Z ⌁ ≈2019-01-21T00:00:00Z|
 | [Week 2](https://gist.github.com/ae4bf0282645d9d6de9c8846142296b3) | ≈2019-01-07T00:00:00Z ⌁ ≈2019-01-14T00:00:00Z|
 | [Week 1](https://gist.github.com/3ebcd0897618469dae79bf14dc7b4caa) | ≈2018-12-31T00:00:00Z ⌁ ≈2019-01-07T00:00:00Z|
