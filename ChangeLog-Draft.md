@@ -19,6 +19,7 @@ New in 2019.01:
     + Fixed thread safety of some state variables [a5b9fc2d]
     + Fixed `$*EXECUTABLE` path construction after a chdir [5c14916b]
     + Fixed `$*PROGRAM` path construction after a chdir [cebf0cb7]
+    + Make error for incorrectly parameterizing `Blob`/`Buf` less LTA [7133b81e]
     + Allow parameterization of parent class in `class` specification [35ecfc8e]
     + `IO::Path.dir` throws rather than returns `Failure` to prevent silent stuffing [38f4b7b4]
     + Many `.WHICH` methods did not return `ObjAt` types [e50f4f2e][6b401dad][67cbd993][9df09621][0d29768a][ca8d8afc]
