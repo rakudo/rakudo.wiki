@@ -26,7 +26,7 @@ New in 2019.01:
       [4b91610e][537621e4]
     + …
   + Additions:
-    + Add a candidates method to `CompUnit::Repository::FileSystem` and `CompUnit::Repository::Installation`, which acts as the api for module lookup. Internals were refactored to use this api for module lookup, which fixes some issues as a side effect (i.e. old bin scripts being invoked instead of a newer version) [2d007bf4][07f62c60][bed3bbd0][a25d5fa4][29d74709][b378a157][d0a3fec9][d533d450][877e7dc0][270b355e][085fa19c][683df8bf][78de05eb][e1ef571e][077f88a5][22021fdd][603010be][27e141cc][ddb6abd0][c868ca9c][339ea850][3999d753][bfff01a5][d998c1ea][83f0fd6c][d39e2fc4]
+    + Add a candidates method to `CompUnit::Repository::FileSystem` and `CompUnit::Repository::Installation`, which acts as the api for module lookup. Internals were refactored to use this api for module lookup, which fixes some issues as a side effect (i.e. old bin scripts being invoked instead of a newer version) [2d007bf4][07f62c60][bed3bbd0][a25d5fa4][29d74709][b378a157][d0a3fec9][d533d450][877e7dc0][270b355e][085fa19c][683df8bf][78de05eb][e1ef571e][077f88a5][22021fdd][603010be][27e141cc][ddb6abd0][c868ca9c][339ea850][3999d753][bfff01a5][d998c1ea][83f0fd6c][d39e2fc4][74ccb4c8][67cf829f]
     + Add `$?DISTRIBUTION` to give introspection and IO capabilities to the current `Distribution` [32d480ab]
     + Allow `is Type` trait to handle parameterization like `is Set[Int]` [2ed2f398]
     + Make `QuantHashes` parameterizable to limit the type of value that can be put in them [0d9e9f34][4bb5c33c][e87b7afb][fe38bdba][bcc8054a][87b71c27][836c18ae]
