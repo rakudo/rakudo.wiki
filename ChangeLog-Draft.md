@@ -26,7 +26,7 @@ New in 2019.02:
 [ca8d8afc]
       [4b91610e][537621e4]
     + Fixed a cluster of 'No concretiztion found' errors.
-    + Fixed use of a role by its short name in some cases.
+    + Fixed use of a role by its short name in some cases [b3eb3826][9d6e508d]
     + Made sure that `CArray` can be `STORE`d into `Buf`/`Blob` [ada116ef][5e5c909d][30fc5146][84ed8548][bfadefaa][05b9aa0d][b394b63c]
     + Made `Baggy`.ACCEPTS signature the same as `Setty`.ACCEPTS [37ce147c]
     + …
