@@ -13,6 +13,7 @@ Old squashathons are [moved to this other page](https://github.com/rakudo/rakudo
 
 |   Date     | Repository  |  How to contribute | Before | Result |
 |:----------:|:-----------:|:------------------:|:------:|--------|
+| ~2019-02-09~ | Ecosystem<br>[unbitrot](https://en.wikipedia.org/wiki/Software_rot) | [GUIDE](https://perl6.github.io/ecosystem-unbitrot/) | 245 issues | WINNER: TBD<br>[contributors: 37<br>issues reviewed:<br>over 138](https://gist.github.com/97e48cd53ee6983a046a2769b9f5f5c2) |
 | 🍕🍕🍕🍕🍕<br>**2019-03-02**<br>🍕🍕🍕🍕🍕 | **[Perl 6 Community and Most Wanted modules](https://github.com/perl6/perl6-most-wanted/blob/master/most-wanted/modules.md)** | TBA | | |
 | 2019-04-06 | **[perl6/doc](https://github.com/perl6/doc/issues)** | [CONTRIBUTING.md](https://github.com/perl6/doc/blob/master/CONTRIBUTING.md) | | |
 | 2019-05-04 | **[rakudo](https://github.com/rakudo/rakudo/)<br>([tickets](https://fail.rakudo.party/))**<br>Also tracked:<br>[NQP](https://github.com/perl6/nqp)<br>[MoarVM](https://github.com/MoarVM/MoarVM)<br>[roast](https://github.com/perl6/roast) | [**Rakudo<br>SQUASHathon<br>Guide**](https://github.com/rakudo/rakudo/wiki/Rakudo-SQUASHathon-Guide)<br>[CONTRIBUTING.md](https://github.com/rakudo/rakudo/blob/nom/CONTRIBUTING.md) | TBD  | |
