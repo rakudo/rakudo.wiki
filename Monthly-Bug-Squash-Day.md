@@ -9,8 +9,6 @@ Every first Saturday of a month is a Bug Squash Day 🐞🔨 (a.k.a. Community B
 
 ## Dates
 
-Old squashathons are [moved to this other page](https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-day-(archived-events))
-
 |   Date     | Repository  |  How to contribute | Before | Result |
 |:----------:|:-----------:|:------------------:|:------:|--------|
 | ~2019-02-09~ | Ecosystem<br>[unbitrot](https://en.wikipedia.org/wiki/Software_rot) | [GUIDE](https://perl6.github.io/ecosystem-unbitrot/) | 245 issues | WINNER: TBD<br>[contributors: 37<br>issues reviewed:<br>over 138](https://gist.github.com/97e48cd53ee6983a046a2769b9f5f5c2) |
@@ -25,6 +23,8 @@ Old squashathons are [moved to this other page](https://github.com/rakudo/rakudo
 *ᶜ – (optimistic) may include unrelated progress*<br>
 *ᵈ – (pessimistic) does not include progress right before or right after the squashathon*<br>
 *ᵉ – (optimistic) includes progress done by others (before the squashathon) that was merely documented*<br>
+
+Old squashathons are [moved to this other page](https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-day-(archived-events))
 
 ## Recommendations
 During the day keep an eye on [#perl6](https://webchat.freenode.net/?channels=#perl6) channel and try to **help others**. Some people will likely be contributing to the chosen repo for the first time, so be ready to guide them. While doing that, see if CONTRIBUTING docs can be improved to make the process easier.
