@@ -8,8 +8,6 @@ Every first Saturday of a month is a Bug Squash Day 🐞🔨 (a.k.a. Community B
 <br>([album](https://www.flickr.com/photos/wendyga/sets/72157673975955358))
 
 ## Dates
-
-
 |   Date     | Repository  |  How to contribute | Before | Result |
 |:----------:|:-----------:|:------------------:|:------:|--------|
 | ~2019-02-09~ | Ecosystem<br>[unbitrot](https://en.wikipedia.org/wiki/Software_rot) | [GUIDE](https://perl6.github.io/ecosystem-unbitrot/) | 245 issues | WINNER: TBD<br>[contributors: 37<br>issues reviewed:<br>over 138](https://gist.github.com/97e48cd53ee6983a046a2769b9f5f5c2) |
