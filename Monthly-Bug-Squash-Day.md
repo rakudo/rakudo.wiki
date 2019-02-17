@@ -8,6 +8,9 @@ Every first Saturday of a month is a Bug Squash Day 🐞🔨 (a.k.a. Community B
 <br>([album](https://www.flickr.com/photos/wendyga/sets/72157673975955358))
 
 ## Dates
+
+Old squashathons are [moved to this other page](https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-day-(archived-events))
+
 |   Date     | Repository  |  How to contribute | Before | Result |
 |:----------:|:-----------:|:------------------:|:------:|--------|
 | 🍕🍕🍕🍕🍕<br>**2019-03-02**<br>🍕🍕🍕🍕🍕 | **[Perl 6 Community and Most Wanted modules](https://github.com/perl6/perl6-most-wanted/blob/master/most-wanted/modules.md)** | TBA | | |
