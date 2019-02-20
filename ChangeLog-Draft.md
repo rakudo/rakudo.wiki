@@ -69,6 +69,7 @@ New in 2019.02:
     + Use `nqp::decodelocaltime` instead of `nqp::p6decodelocaltime` [f010ef57]
     + Fix build on JVM / JS backend [debe6b6e]
     + Workaround for strange `when Failure` error [4fd8e873]
+    + Move some constant return values in Num methods to their signature [f02bceb]
     + …
 
 <br><br><br><br><br><br>
