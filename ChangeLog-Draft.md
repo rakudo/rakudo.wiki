@@ -46,6 +46,8 @@ New in 2019.02:
   + Removals:
     + Remove `ComptUnit::Repository::Installation` and `Distribution` compatibility shims for old versions of panda and zef [f430518f]
   + Build system:
+    + Cleanup Configure.pl (remove Parrot mention, add JavaScript) [efa9f7a]
+    + Create and remove JavaScript wrappers in CompUnit/Repository/Installation.pm6 [83286e2]
     + …
   + Efficiency:
     + Make comparisons with `Rat`s 1.4x to 15x as fast [c11e7e6b][4fecb72a]
