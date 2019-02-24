@@ -23,6 +23,7 @@ New in 2019.02:
     + Allow parameterization of parent class in `class` specification [35ecfc8e]
     + `IO::Path.dir` throws rather than returns `Failure` to prevent silent stuffing [38f4b7b4]
     + Many `.WHICH` methods did not return `ObjAt` types [e50f4f2e][6b401dad][67cbd993][9df09621][0d29768a]
+    + Fixed missing redeclaration of bound outer error [23663609]
 [ca8d8afc]
       [4b91610e][537621e4]
     + Fixed a cluster of 'No concretiztion found' errors.
@@ -31,7 +32,9 @@ New in 2019.02:
 [05b9aa0d][b394b63c]
     + Made `Baggy`.ACCEPTS signature the same as `Setty`.ACCEPTS [37ce147c]
     + Fixed problem with adding to / subtracting negative values from `Date` [91ca8275]
-    + …
+    + Fix hang in Channel subscribe/close/drain [9b77459b]
+    + Fix Inline::Perl5 failing to load when installed through the Staging repository [1c101a04]
+    + Various improvements to produced messages [6a8f08b9]
   + Additions:
     + Add a candidates method to `CompUnit::Repository::FileSystem` and `CompUnit::Repository::Installation`, which acts as the api for module lookup. Internals were refactored to use this api for module lookup, which fixes some issues as a side effect (i.e. old bin scripts being invoked instead of a newer version) [2d007bf4][07f62c60][bed3bbd0][a25d5fa4][29d74709][b378a157][d0a3fec9][d533d450][877e7dc0][270b355e][085fa19c][683df8bf][78de05eb][e1ef571e][077f88a5][22021fdd][603010be][27e141cc][ddb6abd0][c868ca9c][339ea850][3999d753][bfff01a5][d998c1ea][83f0fd6c][d39e2fc4][74ccb4c8][67cf829f][92ebc333]
     + Add `$?DISTRIBUTION` to give introspection and IO capabilities to the current `Distribution` [32d480ab]
@@ -42,13 +45,14 @@ New in 2019.02:
     + Added nqp::const(BINARY_) constants and use them [32c10e3c][420abcb9]
     + Can now specify an `addendum` with `X::Method::NotFound` [04dd52f9][b6c8f5ed]
     + Improve error message for adding two `Instant`s [e48712a3][59bafb83]
-    + …
+    + Made `does X::Control` imply throwing to CONTROL [ca177e58]
+    + Add a `dyanmic-scope` lexical pragma [871cbefc][88c46676]
   + Removals:
     + Remove `ComptUnit::Repository::Installation` and `Distribution` compatibility shims for old versions of panda and zef [f430518f]
   + Build system:
-    + Cleanup Configure.pl (remove Parrot mention, add JavaScript) [efa9f7a]
-    + Create and remove JavaScript wrappers in `ComptUnit::Repository::Installation` [83286e2]
-    + …
+    + Cleanup Configure.pl (remove Parrot mention, add JavaScript) [efa9f7a9]
+    + Create and remove JavaScript wrappers in `ComptUnit::Repository::Installation` [83286e29]
+    + Add a m-spectest5_precompile to run tests in precompilation mode [89fee86a][ec289a6c][bb36f04a]
   + Efficiency:
     + Make comparisons with `Rat`s 1.4x to 15x as fast [c11e7e6b][4fecb72a]
     + Make `Map`/`Hash.sort` about 11x faster [8ae4310e][edb53081]
@@ -62,18 +66,44 @@ New in 2019.02:
     + Several other `Rat`/`FatRat` optimizations [29d7f709][6dad5caf][395d633d][e29554f5][91f67494]
     + Several improvements with `Date`/`DateTime`/`Instant`/`Duration` handling [467394b8][de933656][9f28a423][92956164][3488a65e]
     + Add return type signatures for more optimizing opportunities [ef565b2b][66f8ee0f][fb517b29][6af22bc3][30a534d1][2ce79561][7a68df2b][5cf65b57][01d2e11c][26c0e620][0368fe95][e0cd1d99][0797f93e][cbc3e72e][c45d2b82][bb84b66d][50f0bb2b][e58e3764]
-    + Many small internal optimizations [6392634f][5540212c][2d704af4][1611795d][cf0a6eaa][236351ad][a904d25a][87698317[93b5e2ef][f2ed3db7][485dec4d][64c88f91][839f28e7][b4d114a3][225d2f96][7dea20ab][df8c5780][50e1ec33][3eeb7276]
     + Fix a memory leak when a Callable has a definite return signature but the actual returned value was Nil [7aa796a9]
-    + …
+    + Made `postcircumfix:<[]>` for `CArray` more than 3x as fast [f009cb4a]
+    + Made `Rational.floor/ceiling/Int` about 1.1x as fast [cf0a6eaa]
+    + Made `Rational.Num` about 1.05x as fast [236351ad]
+    + More aggressive lexical lowering and block flattening [e73853a1][c28a0924][685f6cc3][b41e9f57][b0e7e375][5bbaabb9][42024539][2468dea7][cf9e1f59][053f929f][852a593d][871b6f54][401a3547][f741374c][64d08ad6][2a33bb1a][83c2070e][ab7f07db][91a4b3b1][6b44c581][eb3917c2][a4c994f5][31c8fda2][17bf7415][8aa73306][11884e03][87fcda81][19e4ace6][d2df5b80][fcfd51be][541a4f16][6b078a05][7fb098d7][c0f83788][623450d8][08d87f70][f71ca0de]
+    + Many small internal optimizations [6392634f][5540212c][2d704af4][1611795d][cf0a6eaa][236351ad][a904d25a][87698317[93b5e2ef][f2ed3db7][485dec4d][64c88f91][839f28e7][b4d114a3][225d2f96][7dea20ab][df8c5780][50e1ec33][3eeb7276][6392634f][5540212c][7d3b7e11][2d704af4][1611795d][501231ee][a904d25a][87698317][5d707977]
   + Internal:
     + Added `Rakudo::Internals::ImplementationDetail` role, use to mark internal functionality [d248d47e][588037f0]
     + Run basic `use isms` tests [c9fe9463]
     + Use `nqp::decodelocaltime` instead of `nqp::p6decodelocaltime` [f010ef57]
     + Fix build on JVM / JS backend [debe6b6e]
     + Workaround for strange `when Failure` error [4fd8e873]
-    + Move some constant return values in Num methods to their signature [f02bceb]
+    + Move some constant return values in Num methods to their signature [f02bceb7]
     + …
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE: [495ac7c0][afccc2c0][daeb7f26][5625ebc1][c47d95f2][4a152da5][3f8fea9b][f976c85e][b20ff803][2b948fc3][05cc8cd5][8591fd28][626a99b1][7674b666][c9e2c63b][335f32ff][08851be1][3a68cc96][d41bc6dd][09c88430][a7620cef][9f956aff][bdc63f0a][35a81d54][0d2658b8]
-    + …
+    + Merge branch 'master' into release-2018.12 [fb4e4f0d]
+    + Claim next release [c07cfe7a]
+    + Also run blob8.read-(u)bits / buf8.write-(u)bits tests [4fc7bef2]
+    + Remove dead code [c869a6ed]
+    + Merge branch 'more-local-lowering' [d836ca4d]
+    + Merge branch 'lower-topic' [483bb59e]
+    + Add tests for R#2143 [f39be10c]
+    + Adds README.md to avoid deletion [b0d5d818][1cd7a51b]
+    + Merge pull request #2590 from JJ/master [307ae381]
+    + Remove Unused p6reprname Ext-Op For MoarVM [7229c674]
+    + Merge branch 'more-block-flattening' [4d7cdc0f]
+    + Tweak ISSUE_TEMPLATE [095d216a]
+    + Change to actual variable name [66f74692]
+    + Fix typo in comment [5fcba5b3]
+    + Limit is Type[OtherType] parameterization to QuantHashes [8ad750ab]
+    + Run S02-names/dynamic-scope.t [8e002618]
+    + Remove unneeded line in bare_complex_number [b6030d37]
+    + Merge pull request #2630 from MasterDuke17/remove_unneeded_line_in_bare_complex_number [5555bbf0]
+    + Fix typo in test description [94995d60]
+    + Change to .gitignore [2cd96705]
+    + Merge pull request #2654 from JJ/patch-4 [88b35173]
+    + Skip 2019.01 [edc39a46]
+    + Update copyright years [6e6c288c]
+    + Remove commented out code, it's in version control so we can restore it when we need it [a7d7587b]
