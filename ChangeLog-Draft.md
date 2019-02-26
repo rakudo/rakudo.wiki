@@ -37,7 +37,7 @@ New in 2019.02:
     + Tweak Range.ACCEPTS [46409c07][f3f7c5cb][d904b704]
     + Make CUR uninstall .bat wrapper scripts (#2696) [121ca5fd]
     + Make sure hash slice auto-vivifies using infix metaop [616b757a][e68e38e0]
-    + Many improvements to the JS backend [634633be][8f2d9ed0][fc39f5ff][9b20c476][822962da][e233f287][52de9657][6dd723a9][7b053d54][17a2bcca][f7ba400e]
+    + Many improvements to the JS backend [634633be][8f2d9ed0][fc39f5ff][9b20c476][822962da][e233f287][52de9657][6dd723a9][7b053d54][17a2bcca][f7ba400e][ada01420]
     + Various improvements to produced messages [6a8f08b9][89ca56af][8095cead][d499bd4b][f7704267]
   + Additions:
     + Add a candidates method to `CompUnit::Repository::FileSystem` and `CompUnit::Repository::Installation`, which acts as the api for module lookup. Internals were refactored to use this api for module lookup, which fixes some issues as a side effect (i.e. old bin scripts being invoked instead of a newer version) [2d007bf4][07f62c60][bed3bbd0][a25d5fa4][29d74709][b378a157][d0a3fec9][d533d450][877e7dc0][270b355e][085fa19c][683df8bf][78de05eb][e1ef571e][077f88a5][22021fdd][603010be][27e141cc][ddb6abd0][c868ca9c][339ea850][3999d753][bfff01a5][d998c1ea][83f0fd6c][d39e2fc4][74ccb4c8][67cf829f][92ebc333]
