@@ -75,7 +75,7 @@ New in 2019.02:
     + Made `Rational.floor/ceiling/Int` about 1.1x as fast [cf0a6eaa]
     + Made `Rational.Num` about 1.05x as fast [236351ad]
     + More aggressive lexical lowering and block flattening [e73853a1][c28a0924][685f6cc3][b41e9f57][b0e7e375][5bbaabb9][42024539][2468dea7][cf9e1f59][053f929f][852a593d][871b6f54][401a3547][f741374c][64d08ad6][2a33bb1a][83c2070e][ab7f07db][91a4b3b1][6b44c581][eb3917c2][a4c994f5][31c8fda2][17bf7415][8aa73306][11884e03][87fcda81][19e4ace6][d2df5b80][fcfd51be][541a4f16][6b078a05][7fb098d7][c0f83788][623450d8][08d87f70][f71ca0de][c6053e6a]
-    + Many small internal optimizations [6392634f][5540212c][2d704af4][1611795d][cf0a6eaa][236351ad][a904d25a][87698317[93b5e2ef][f2ed3db7][485dec4d][64c88f91][839f28e7][b4d114a3][225d2f96][7dea20ab][df8c5780][50e1ec33][3eeb7276][6392634f][5540212c][7d3b7e11][2d704af4][1611795d][501231ee][a904d25a][87698317][5d707977][eb8561ba]f56e0756
+    + Many small internal optimizations [6392634f][5540212c][2d704af4][1611795d][cf0a6eaa][236351ad][a904d25a][87698317[93b5e2ef][f2ed3db7][485dec4d][64c88f91][839f28e7][b4d114a3][225d2f96][7dea20ab][df8c5780][50e1ec33][3eeb7276][6392634f][5540212c][7d3b7e11][2d704af4][1611795d][501231ee][a904d25a][87698317][5d707977][eb8561ba][f56e0756]
   + Internal:
     + Added `Rakudo::Internals::ImplementationDetail` role, use to mark internal functionality [d248d47e][588037f0]
     + Run basic `use isms` tests [c9fe9463]
