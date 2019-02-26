@@ -36,6 +36,7 @@ New in 2019.02:
     + Fixed #2657 [a6c8180f]
     + Tweak Range.ACCEPTS [46409c07][f3f7c5cb][d904b704]
     + Make CUR uninstall .bat wrapper scripts (#2696) [121ca5fd]
+    + Make sure hash slice auto-vivifies using infix metaop [616b757a][e68e38e0]
     + Many improvements to the JS backend [634633be][8f2d9ed0][fc39f5ff][9b20c476][822962da][e233f287][52de9657][6dd723a9][7b053d54][17a2bcca][f7ba400e]
     + Various improvements to produced messages [6a8f08b9][89ca56af][8095cead][d499bd4b][f7704267]
   + Additions:
@@ -133,3 +134,7 @@ New in 2019.02:
     + [NQP Bump] 19abefc15 [MoarVM Bump] 04982f6e9 F […] [5b62bb1b]
     + Merge pull request #2701 from MasterDuke17/cleanup_Configure.pl_etc [d6563816]
     + Bump NQP revision for NativeCall fixes [f98a70ca]
+    + Revert "Add return signatures to Cool where appropriate" [2ce79561][010587db]
+    + Add CircleCI config [b27a7381]
+    + Add CircleCI badge [176127fe]
+    + Remove wasteful build combinations [e223ee05]
