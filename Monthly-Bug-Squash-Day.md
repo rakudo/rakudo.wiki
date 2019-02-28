@@ -23,7 +23,7 @@ Every first Saturday of a month is a Bug Squash Day 🐞🔨 (a.k.a. Community B
 *ᵈ – (pessimistic) does not include progress right before or right after the squashathon*<br>
 *ᵉ – (optimistic) includes progress done by others (before the squashathon) that was merely documented*<br>
 
-Old squashathons are [moved to this other page](https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-day-(archived-events))
+**Old squashathons are [moved to this other page](https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-day-(archived-events)).**
 
 ## Recommendations
 During the day keep an eye on [#perl6](https://webchat.freenode.net/?channels=#perl6) channel and try to **help others**. Some people will likely be contributing to the chosen repo for the first time, so be ready to guide them. While doing that, see if CONTRIBUTING docs can be improved to make the process easier.
