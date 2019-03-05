@@ -2,7 +2,7 @@
 
 **⚠ TODO rephrase**
 
-New in 2019.02:
+New in 2019.03:
   + Fixes:
     + Fixed uncaught processor floating point exception on
         `Rat.round` [11da0fb4]
