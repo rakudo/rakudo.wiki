@@ -7,6 +7,8 @@
 
 | Month | Time span |
 |-------|-----------|
+| [2019-03 (Mar)](https://gist.github.com/1c803337792d55f434ad0aa9379521c5) | ≈2019-03-01T00:00:00Z ⌁ ≈2019-04-01T00:00:00Z |
+| [2019-02 (Feb)](https://gist.github.com/da4379e69d3ccc481af7b7cc35947609) | ≈2019-02-01T00:00:00Z ⌁ ≈2019-03-01T00:00:00Z |
 | [2019-01 (Jan)](https://gist.github.com/5a7a2f78412c36bb1ff20a938c8dd889) | ≈2019-01-01T00:00:00Z ⌁ ≈2019-02-01T00:00:00Z |
 | [2018-12 (Dec)](https://gist.github.com/b7c0989a5651e11238ab489ab2ef51cb) | ≈2018-12-01T00:00:00Z ⌁ ≈2019-01-01T00:00:00Z |
 | [2018-11 (Nov)](https://gist.github.com/82131fc31fb03aa7c3514c8e91ab264a) | ≈2018-11-01T00:00:00Z ⌁ ≈2018-12-01T00:00:00Z |
@@ -28,6 +30,11 @@
 
 | Week | Time span |
 |------|-----------|
+| [Week 13](https://gist.github.com/d533ed32424826ef58693ba52cc4d62a) | ≈2019-03-24T12:00:00Z ⌁ ≈2019-04-01T00:00:00Z|
+| [Week 12](https://gist.github.com/77ceabf4627009669df8aab356f9dd0b) | ≈2019-03-18T00:00:00Z ⌁ ≈2019-03-24T12:00:00Z|
+| [Week 11](https://gist.github.com/7eac17582d601a76a22c0d5580a22aaf) | ≈2019-03-11T00:00:00Z ⌁ ≈2019-03-18T00:00:00Z|
+| [Week 10](https://gist.github.com/07f44e792a48425cccebc823b74bcd51) | ≈2019-03-04T00:00:00Z ⌁ ≈2019-03-11T00:00:00Z|
+| [Week 9](https://gist.github.com/aeacb73977149951304c9eb38d09432c) | ≈2019-02-25T00:00:00Z ⌁ ≈2019-03-04T00:00:00Z|
 | [Week 8](https://gist.github.com/a10bd6d638478184f3a3a514864b2352) | ≈2019-02-18T12:00:00Z ⌁ ≈2019-02-25T00:00:00Z|
 | [Week 7](https://gist.github.com/dc5f3ae58f683bc420fcb5316c91b079) | ≈2019-02-11T12:06:00Z ⌁ ≈2019-02-18T12:00:00Z|
 | [Week 6](https://gist.github.com/f251c45f36a8c1a56e188ce1cd3f4b84) | ≈2019-02-04T00:00:00Z ⌁ ≈2019-02-11T12:06:00Z|
