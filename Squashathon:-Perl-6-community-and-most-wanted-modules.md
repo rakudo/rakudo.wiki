@@ -5,3 +5,11 @@ Since there are many modules in this set and we can't hook them all at the same 
 * *Claim* a module by creating an issue. This should tell `jjmerelo` that it's been claimed, and if possible, he will add the hook to work in that module himself. If he's not available, please whoever has the privs, add the hook to make it communicate with `Squashable`
 * Start to work on that module by solving issues and telling everyone else.
 * Pizza!
+
+## Hooked modules
+
+For the time being, these modules have been hooked:
+
+* [Perl 6 most wanted](https://github.com/perl6/perl6-most-wanted) You can add to the discussion, indicate work in progress
+* [Perl 6 ecosystem](https://github.com/perl6/ecosystem) You can contribute by adding new modules or updating existing ones
+* [HTTP::Roles](https://github.com/perl6-community-modules/perl6-http-server) which is part of the community modules.
