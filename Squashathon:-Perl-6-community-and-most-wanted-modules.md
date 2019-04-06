@@ -6,10 +6,11 @@ Since there are many modules in this set and we can't hook them all at the same 
 * Start to work on that module by solving issues and telling everyone else.
 * Pizza!
 
-## Hooked modules
+## Hooked modules and repos
 
 For the time being, these modules have been hooked:
 
 * [Perl 6 most wanted](https://github.com/perl6/perl6-most-wanted) You can add to the discussion, indicate work in progress
 * [Perl 6 ecosystem](https://github.com/perl6/ecosystem) You can contribute by adding new modules or updating existing ones
 * [HTTP::Roles](https://github.com/perl6-community-modules/perl6-http-server) which is part of the community modules.
+* [Net::Telnet](https://github.com/Kaiepi/p6-Net-Telnet) It's a WIP, and could use some love
