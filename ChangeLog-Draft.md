@@ -15,7 +15,7 @@ New in 2019.04:
     + Improve USAGE message for `@` sigilled parameters [d5faa02b]
     + Named parameters in `MAIN` now will accept a single parameter for a `@` sigilled parameter [87d219ee]
     + Fix issue with `Dateish.daycount` on the JVM backend [e84f7270]
-    + Improved error messages [2e8f326d]
+    + Improved error messages [2e8f326d][e3529622]
     + Fix reproducible builds by preventing ENV hash from being precompiled in [0990ecc4]
     + Fix issue with multiple dimensioned indexes throwing rather than failing [7bbbebc0][9ce87eeb] 
     + …
@@ -46,4 +46,4 @@ New in 2019.04:
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
-    + [411a415c][888cf8cd][89b44677][0d47db86][2a83be78][c99ae9b3][5598ddfc][634c5de0][b7562d3b][cec0839f]
+    + [411a415c][888cf8cd][89b44677][0d47db86][2a83be78][c99ae9b3][5598ddfc][634c5de0][b7562d3b][cec0839f][e11d0d54]
