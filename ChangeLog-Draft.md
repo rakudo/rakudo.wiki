@@ -33,11 +33,11 @@ New in 2019.04:
     + Add extensive testing of sprintf formats [dbf3638e][91218bcc][873de2da][448f525c][7ee08bb1][bdf6f151][d87aec38][298c313c]
   + Build system:
     + Correct some wording and improve support for the JavaScript backend [efa9f7a][83286e2]
-    + Shell runner scripts replaced by native executables [11c55fb88][bb7e60941][4459364ee][5bc626999][7846144e6][787596d00][9e63da478][1853eb91a][637ba57d5][e0f84e05b][2c9c823c9][4b461bf75][5366c4fac][7ab19817f][ed9b963d7]
-    + Rakudo is now relocatable on most platforms [d3d4b2e8b][1d538977e][1add622dc][efb35b003][4a7c487b8][090f1c96f][a542ec941][ffaf3fc3f][27adb5536][52b80c44d][4ec400be0][e00c9ea85][f0915e923][ab96f1a67][98a0df6ef][f20a2b6ee][aed292346][d76fe0ae1][a11e9ab50][171bb6eb5][efa9f54ee][e27c1ec3a][b989882db]
-    + Introduce PERL6_HOME and NQP_HOME which allow to control where Perl 6 and NQP look for their installation [472c8c90c][2633aad63][9196db5c3][f76db01b5][8055fc1b5]
-    + Clarify build files a bit [bafa52392][c1c108fdb][db5becfb1]
-    + Fix default target on nmake [44e0386af]
+    + Shell runner scripts replaced by native executables [11c55fb8][bb7e6094][4459364e][5bc62699][7846144e][787596d0][9e63da47][1853eb91][637ba57d][e0f84e05][2c9c823c][4b461bf7][5366c4fa][7ab19817][ed9b963d]
+    + Rakudo is now relocatable on most platforms [d3d4b2e8][1d538977][1add622d][efb35b00][4a7c487b][090f1c96][a542ec94][ffaf3fc3][27adb553][52b80c44][4ec400be][e00c9ea8][f0915e92][ab96f1a6][98a0df6e][f20a2b6e][aed29234][d76fe0ae][a11e9ab5][171bb6eb][efa9f54e][e27c1ec3][b989882d]
+    + Introduce PERL6_HOME and NQP_HOME which allow to control where Perl 6 and NQP look for their installation [472c8c90][2633aad6][9196db5c][f76db01b][8055fc1b]
+    + Clarify build files a bit [bafa5239][c1c108fd][db5becfb]
+    + Fix default target on nmake [44e0386a]
     + …
   + Efficiency:
     + …
