@@ -9,7 +9,7 @@ New in 2019.04:
   + Deprecations:
     + …
   + Fixes:
-    + Fix parsing of Unicode brackets in string interpolation [ba07a62]
+    + Fix parsing of Unicode brackets in string interpolation [ba07a62f]
     + Deleting values from `(Set|Bag|Mix)Hash` while iterating no longer crashes [a6a60705][1f066d96][63657986][c5664301][787d5bf6]
     + Unsmart USAGE message creation wrt mentioning only matching candidates [bea51993][dd1c8059][2b991664]
     + Improve USAGE message for `@` sigilled parameters [d5faa02b]
@@ -20,7 +20,7 @@ New in 2019.04:
     + Fix issue with multiple dimensioned indexes throwing rather than failing [7bbbebc0][9ce87eeb] 
     + …
   + Additions:
-    + Add the given value to sprint bad-directive-type errors [54a89b6]
+    + Add the given value to sprint bad-directive-type errors [54a89b6b]
     + Warn when reading from keyboard in MAIN-powered script when using slurp/lines/words [ad8b5a64][3060d1d0]
     + Telemetry's `snap` now also accepts an optional "checkpoint" message [afc9f849]
     + …
@@ -32,7 +32,7 @@ New in 2019.04:
     + Test against a accidental addition to CORE:: and SETTING:: namespaces [4825f31e]
     + Add extensive testing of sprintf formats [dbf3638e][91218bcc][873de2da][448f525c][7ee08bb1][bdf6f151][d87aec38][298c313c]
   + Build system:
-    + Correct some wording and improve support for the JavaScript backend [efa9f7a][83286e2]
+    + Correct some wording and improve support for the JavaScript backend [efa9f7a9][83286e29]
     + Shell runner scripts replaced by native executables [11c55fb8][bb7e6094][4459364e][5bc62699][7846144e][787596d0][9e63da47][1853eb91][637ba57d][e0f84e05][2c9c823c][4b461bf7][5366c4fa][7ab19817][ed9b963d][34162e96]
     + Rakudo is now relocatable on most platforms [d3d4b2e8][1d538977][1add622d][efb35b00][4a7c487b][090f1c96][a542ec94][ffaf3fc3][27adb553][52b80c44][4ec400be][e00c9ea8][f0915e92][ab96f1a6][98a0df6e][f20a2b6e][aed29234][d76fe0ae][a11e9ab5][171bb6eb][efa9f54e][e27c1ec3][b989882d][99176243][249c730e][340f692b][65217aaa][5a07a7fd][109ce1f4][8809b9ce][de42e719][cac95fbb]
     + Introduce PERL6_HOME and NQP_HOME which allow to control where Perl 6 and NQP look for their installation [472c8c90][2633aad6][9196db5c][f76db01b][8055fc1b]
