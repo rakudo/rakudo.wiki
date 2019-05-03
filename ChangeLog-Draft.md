@@ -17,6 +17,7 @@ New in 2019.04:
     + Fix issue with `Dateish.daycount` on the JVM backend [e84f7270]
     + Improved error messages [2e8f326d][e3529622]
     + Fix reproducible builds by preventing ENV hash from being precompiled in [0990ecc4]
+    + Fix lots more reproducibility issues in rakudo and precompiled modules
     + Fix issue with multiple dimensioned indexes throwing rather than failing [7bbbebc0][9ce87eeb] 
     + …
   + Additions:
