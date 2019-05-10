@@ -1,6 +1,6 @@
 **⚠ Feel free to edit this page.**
 
-New in 2019.04:
+New in 2019.05:
 
   + SPECIAL NOTES:
     + …
@@ -39,9 +39,11 @@ New in 2019.04:
     + Introduce PERL6_HOME and NQP_HOME which allow to control where Perl 6 and NQP look for their installation [472c8c90][2633aad6][9196db5c][f76db01b][8055fc1b]
     + Clarify build files a bit [bafa5239][c1c108fd][db5becfb]
     + Fix default target on nmake [44e0386a]
-    + Debugging commandline arguments now work on perl6 directly [8b9297de][9ce17929][2d3a7fbf][e26cd449]
+    + Debugging commandline arguments now work on perl6 directly [8b9297de][9ce17929][2d3a7fbf][e26cd449][25fe9b0b][3cde10a7][6df735b2][bb2c3f3a]
     + …
   + Efficiency:
+    + Made `Iterable (<=) Map` 2x to 3x as fast
+    + Save 2 allocations per set operator call [0b66e011][e316c1a1][7db3a06d][b559512a]
     + …
   + Internal:
     + [76b6416d][6599998c]
