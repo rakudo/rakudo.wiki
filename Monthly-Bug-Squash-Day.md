@@ -10,10 +10,9 @@ Every first Saturday of a month is a Bug Squash Day 🐞🔨 (a.k.a. Community B
 ## Dates
 |   Date     | Repository  |  How to contribute | Before | Result |
 |:----------:|:-----------:|:------------------:|:------:|--------|
-| ~2019-05-04~ | **[perl6/doc](https://github.com/perl6/doc/issues)** | [How to<br>participate](https://github.com/perl6/doc/blob/master/writing-docs/SQUASHATHONS.md)| 275 | Winner: [`taboege`](https://github.com/taboege)<br>Moral winner: [`lizmat`](https://github.com/lizmat)<br> 12 participants. |
-| 🍕🍕🍕🍕🍕<br>**2019-06-01**<br>🍕🍕🍕🍕🍕 | **[rakudo](https://github.com/rakudo/rakudo/)<br>([tickets](https://fail.rakudo.party/))**<br>Also tracked:<br>[NQP](https://github.com/perl6/nqp)<br>[MoarVM](https://github.com/MoarVM/MoarVM)<br>[roast](https://github.com/perl6/roast) | [**Rakudo<br>SQUASHathon<br>Guide**](https://github.com/rakudo/rakudo/wiki/Rakudo-SQUASHathon-Guide)<br>[CONTRIBUTING.md](https://github.com/rakudo/rakudo/blob/nom/CONTRIBUTING.md) | TBD  | |
+| ~2019-06-01~ | **[rakudo](https://github.com/rakudo/rakudo/)<br>([tickets](https://fail.rakudo.party/))**<br>Also tracked:<br>[NQP](https://github.com/perl6/nqp)<br>[MoarVM](https://github.com/MoarVM/MoarVM)<br>[roast](https://github.com/perl6/roast) | [**Rakudo<br>SQUASHathon<br>Guide**](https://github.com/rakudo/rakudo/wiki/Rakudo-SQUASHathon-Guide)<br>[CONTRIBUTING.md](https://github.com/rakudo/rakudo/blob/nom/CONTRIBUTING.md) | N/A  | Moral winner: lizmat. Winner: [`vrurg`](https://github.com/vrurg)<br>[Results](https://github.com/JJ/p6-app-squashathons/blob/master/resources/data/squashathon-June-2019.csv)|
+| 🍕🍕🍕🍕🍕<br>**2019-07-06**<br>🍕🍕🍕🍕🍕| TBD |  |   |
 | 2019-08-03 | **testneeded**<br>(<br>[tickets GH](https://github.com/rakudo/rakudo/issues?q=is%3Aopen+is%3Aissue+label%3Atestneeded))<br>[perl6/roast](https://github.com/perl6/roast)<br>[rakudo/rakudo](https://github.com/rakudo/rakudo) | [**How to contribute**](https://github.com/rakudo/rakudo/wiki/TestNeeded-SQUASHathon-page), [CONTRIBUTING.md](https://github.com/perl6/roast/blob/master/CONTRIBUTING.md)<br>[CONTRIBUTING.md](https://github.com/rakudo/rakudo/blob/master/CONTRIBUTING.md) | TBA<br>`testneeded` | |
-| 2019-07-06| Modules that<br>need help | [GUIDE](https://github.com/perl6/ecosystem/wiki/SQUASHathon) |   |
 
 *ᵃ – (optimistic) the number of commits can be over-estimated due to branch synchronizations*<br>
 *ᵇ – (pessimistic) only shows the number of people who interacted with one of the tracked repos on GitHub; interactions with [RT](https://rt.perl.org/) are not included*<br>
