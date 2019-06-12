@@ -18,17 +18,26 @@ New in 2019.06:
     + Improved error messages [2e8f326d][e3529622]
     + Fix reproducible builds by preventing ENV hash from being precompiled in [0990ecc4]
     + Fix lots more reproducibility issues in rakudo and precompiled modules
-    + Fix issue with multiple dimensioned indexes throwing rather than failing [7bbbebc0][9ce87eeb] 
+    + Fix issue with multiple dimensioned indexes throwing rather than failing [7bbbebc0][9ce87eeb]
+    + Make sure the REPL creates a history file if it doesn't exist [cb691da5]
+    + Make sure that `.head`/`.tail` can take `Cool` values [74c8f044]
+    + Make sure classes doing the `QuantHash` role should have `.hash` and `.Hash` [650bbc1d] 
+    + Fix `ThreadPoolScheduler.cue` when called with a `times` named parameter [48a12551]
+    + Fix `List.perl` for lazy lists [ec978780]
+    + Don't allow a `Junction` to be used in `Hash`/`Map` initialization [b5d529c7][358d59fd]
+    + Fix assigning a native array from an `Array` with deleted elements [ef766010]
     + …
   + Additions:
     + Add the given value to sprint bad-directive-type errors [54a89b6b]
     + Warn when reading from keyboard in MAIN-powered script when using slurp/lines/words [ad8b5a64][3060d1d0]
     + Telemetry's `snap` now also accepts an optional "checkpoint" message [afc9f849]
+    + `CompUnit::Repository::FileSystem` objects can now also be created from an `IO::Path` [e9bbefd3][b2e72d6d]
+    + Support for `use v6.e.PREVIEW` [d4afd480]
+    + `EVAL` now supports a `:check` flag to just text syntax (like `perl6 -c`) [d41f162d][5b3a8ce0]
     + …
   + Removals:
     + Removed several internal functions from CORE:: and SETTING:: namespaces [45eb1c5f][ed074cd1][80185031][bf57f762]
     + Removed wrappers for no longer existing internal function from RESTRICTED setting [47832fe1]
-    + WIP re-implementation of `sprintf` [8fc53ec2][12a094ad][7201d89e][29107b17][972a242f][1cad10b7][4ae023c7][af7b833f][74505389][d000a125][dc02335d][e6cbbcc8][0f3bdfb8][e84845ad][7931fc25]
   + Testing:
     + Test against a accidental addition to CORE:: and SETTING:: namespaces [4825f31e]
     + Add extensive testing of sprintf formats [dbf3638e][91218bcc][873de2da][448f525c][7ee08bb1][bdf6f151][d87aec38][298c313c]
@@ -42,14 +51,21 @@ New in 2019.06:
     + Debugging commandline arguments now work on perl6 directly [8b9297de][9ce17929][2d3a7fbf][e26cd449]
     + …
   + Efficiency:
-    + Made `Iterable (<=) Map` 2x to 3x as fast
-    + Save 2 allocations per set operator call [0b66e011][e316c1a1][7db3a06d][b559512a][25fe9b0b][3cde10a7][6df735b2][bb2c3f3a]
+    + Made `Iterable (<=) Map` 2x to 3x as fast [44a6468f]
+    + Save 2 allocations per set operator call [0b66e011][e316c1a1][7db3a06d][b559512a][25fe9b0b][3cde10a7][6df735b2][bb2c3f3a][3556f270]
+    + Make checking for `Inline::Perl5` faster [5b7870bf]
     + …
+  + Work in progress:
+    + Re-implementation of `sprintf` [8fc53ec2][12a094ad][7201d89e][29107b17][972a242f][1cad10b7][4ae023c7][af7b833f][74505389][d000a125][dc02335d][e6cbbcc8][0f3bdfb8][e84845ad][7931fc25]
+    + Providing an API to spesh logs [84144c79][4e677f04][f91de3e2]
+    + Providing an API to the MoarVM profiler logic [c4fdb642][e421e638][f7bcbb70][b51acee6][3910042a][28ce83a0][a70a82ea][51c6e585][19c74bd0][9e8da747][ef7f0408][8e49a86b][4b8eb734][6e3a4b93][ac698cd4]
+  + Code Esthetics:
+    + Remove superstitious parentheses [1db7e4b1][4a576aa9][5a3745b0]
   + Internal:
     + [76b6416d][6599998c]
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
-    + [411a415c][888cf8cd][89b44677][0d47db86][2a83be78][c99ae9b3][5598ddfc][634c5de0][b7562d3b][cec0839f][e11d0d54]
+    + [411a415c][888cf8cd][89b44677][0d47db86][2a83be78][c99ae9b3][5598ddfc][634c5de0][b7562d3b][cec0839f][e11d0d54][6a60a99f][e0076423]
   + Merge commits:
-    + [7a3f468d][6ba54fb9][b5843b0e][f4c23223][728ed87b][7af60cef][ca322cf4][6e2dc965]
+    + [7a3f468d][6ba54fb9][b5843b0e][f4c23223][728ed87b][7af60cef][ca322cf4][6e2dc965][235f14cd][f7bcbd25][3b710ade][ba6f3820][3c5a5322][2ff4a88b][1f89b12e][e50771e7][ca36c65b]
