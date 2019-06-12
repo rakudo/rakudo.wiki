@@ -42,7 +42,7 @@ New in 2019.06:
     + `CompUnit::Repository::FileSystem` objects can now also be created from an `IO::Path` [e9bbefd3][b2e72d6d]
     + Support for `use v6.e.PREVIEW` [d4afd480]
     + `EVAL` now supports a `:check` flag to just text syntax (like `perl6 -c`) [d41f162d][5b3a8ce0]
-    + Added the `CachedIterator` role for creating iterators on cached lists [94ba19f7]
+    + Added the `CachedIterator` role for creating iterators on cached lists [94ba19f7][a4d38539]
     + …
   + Removals:
     + Removed several internal functions from CORE:: and SETTING:: namespaces [45eb1c5f][ed074cd1][80185031][bf57f762]
