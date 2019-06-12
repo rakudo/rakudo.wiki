@@ -28,6 +28,8 @@ New in 2019.06:
     + Fix assigning a native array from an `Array` with deleted elements [ef766010]
     + Fix number of elements when `Slip`ping an `Array` [f5f41901]
     + Fix multi-dimensional `EXISTS-POS` for out of bounds dimensions [ca7408e9][c9a78928]
+    + Fix for type matching of parameterized roles [0023f64]
+    + Fix for role exports [163f0a0]
     + Improve error reporting on missing dependencies [aeba161c]
     + Make sure sorting a 2-element list with a mapper, is stable [ab56324d]
     + Make sure calling `push`/`append`/`unshift`/`prepend` as a sub with named parameters dies [b20ccbae]
