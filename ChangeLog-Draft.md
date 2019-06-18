@@ -7,7 +7,9 @@ New in 2019.06:
   + Security:
     + …
   + Deprecations:
-    + …
+    + `--profile-filename` will be deprecated in the future. Instead, there is a `--profile-kind` option that
+      accepts the `instrumented` (default) or `heap` arguments, and `--profile(-compile)` accept a filename
+      as an argument. [31e534c]
   + Fixes:
     + Fix parsing of Unicode brackets in string interpolation [ba07a62f]
     + Deleting values from `(Set|Bag|Mix)Hash` while iterating no longer crashes [a6a60705][1f066d96][63657986][c5664301][787d5bf6]
