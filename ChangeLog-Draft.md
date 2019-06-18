@@ -36,6 +36,7 @@ New in 2019.06:
     + Make sure sorting a 2-element list with a mapper, is stable [ab56324d]
     + Make sure calling `push`/`append`/`unshift`/`prepend` as a sub with named parameters dies [b20ccbae]
     + `Seq.list` now caches the iterator, just like `Seq.elems` [7af0fb1c]
+    + Make some methods return `Bool`s instead of 0|1 [6f8442a]
     + …
   + Additions:
     + Add the given value to sprint bad-directive-type errors [54a89b6b]
