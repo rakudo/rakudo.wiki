@@ -38,6 +38,7 @@ New in 2019.06:
     + Make sure calling `push`/`append`/`unshift`/`prepend` as a sub with named parameters dies [b20ccbae]
     + `Seq.list` now caches the iterator, just like `Seq.elems` [7af0fb1c]
     + Make some methods return `Bool`s instead of 0|1 [6f8442a]
+    + For roles with long-named signatures (see ;;) passing less parameters than required is now a error [6c023546]
     + …
   + Additions:
     + Add the given value to sprint bad-directive-type errors [54a89b6b]
