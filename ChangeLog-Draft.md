@@ -31,6 +31,7 @@ New in 2019.06:
     + Fix number of elements when `Slip`ping an `Array` [f5f41901]
     + Fix multi-dimensional `EXISTS-POS` for out of bounds dimensions [ca7408e9][c9a78928]
     + Fix for type matching of parameterized roles [0023f64c]
+    + Fix for type matching of roles against their "parent" classes [6c023546]
     + Fix for role exports [163f0a03]
     + Improve error reporting on missing dependencies [aeba161c]
     + Make sure sorting a 2-element list with a mapper, is stable [ab56324d]
@@ -46,6 +47,7 @@ New in 2019.06:
     + Support for `use v6.e.PREVIEW` [d4afd480]
     + `EVAL` now supports a `:check` flag to just text syntax (like `perl6 -c`) [d41f162d][5b3a8ce0]
     + Added the `CachedIterator` role for creating iterators on cached lists [94ba19f7][a4d38539]
+    + By default a parametric role group would now choose non-signatured candidate for introspection; if there is no such candidate then the first one would be chosen [6c023546]
     + …
   + Removals:
     + Removed several internal functions from CORE:: and SETTING:: namespaces [45eb1c5f][ed074cd1][80185031][bf57f762]
