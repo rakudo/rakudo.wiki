@@ -26,7 +26,6 @@ New in 2019.06:
     + Make sure classes doing the `QuantHash` role should have `.hash` and `.Hash` [650bbc1d] 
     + Fix `ThreadPoolScheduler.cue` when called with a `times` named parameter [48a12551]
     + Fix `List.perl` for lazy lists [ec978780]
-    + Don't allow a `Junction` to be used in `Hash`/`Map` initialization [b5d529c7][358d59fd]
     + Fix assigning a native array from an `Array` with deleted elements [ef766010]
     + Fix number of elements when `Slip`ping an `Array` [f5f41901]
     + Fix multi-dimensional `EXISTS-POS` for out of bounds dimensions [ca7408e9][c9a78928]
@@ -36,11 +35,15 @@ New in 2019.06:
     + Improve error reporting on missing dependencies [aeba161c]
     + Make sure sorting a 2-element list with a mapper, is stable [ab56324d]
     + Make sure calling `push`/`append`/`unshift`/`prepend` as a sub with named parameters dies [b20ccbae]
-    + `Seq.list` now caches the iterator, just like `Seq.elems` [7af0fb1c]
     + Make some methods return `Bool`s instead of 0|1 [6f8442ad]
     + For roles with long-named signatures (see `;;`) passing less parameters than required is now a error [6c023546]
     + `require` made to do the right thing when importing sigilless symbols [63b9e1fe]
-    + Fixed assignment of `Setty` types to a `SetHash` object [ed3db12c]
+    + Make sure `Channel.fail` will update status of `Promise.closed` [ef1ea42c]
+    + Make sure formatter information is kept when using operators on `Date`/`DateTime` [34c0e892][5bdeedcb][f05b1b08]
+    + Make sure `Junction`s used in a `grep` are interpreted in `Bool` context [86523869]
+    + Fix signatures on several multi methods in core [66d92c62][8969399b][9b639961]
+    + Make wording in `Test` more direct [a362fac5]
+    + Make colon parsing for adverbs more according to originally specced [76e5ee1b][91359141][c227693a][a26e95ba]
     + …
   + Additions:
     + Add the given value to sprint bad-directive-type errors [54a89b6b]
@@ -71,12 +74,13 @@ New in 2019.06:
     + Largely refactor the build system for better maintainance [7fc38d55][bf1bf73c][02e78700][50034d15][2f8a4d78]
     + …
   + Efficiency:
-    + Make internal `to-json` functionality about 3x as fast on MoarVM, 60% faster on JVM [667c75d3][8540c94d][a6a2ba90][e22aeafb][ee2f2d2d][dc782575]
+    + Make internal `to-json` functionality about 3x as fast on MoarVM, 60% faster on JVM [667c75d3][8540c94d][a6a2ba90][e22aeafb][ee2f2d2d][dc782575][1d4bcac3]
     + Made `Iterable (<=) Map` 2x to 3x as fast [44a6468f]
     + Save 2 allocations per set operator call [0b66e011][e316c1a1][7db3a06d][b559512a][25fe9b0b][3cde10a7][6df735b2][bb2c3f3a][3556f270]
+    + Make `Match` object construction cheaper [36fa16bb][95a7866c]
     + Make checking for `Inline::Perl5` faster [5b7870bf]
     + Don't use `.?` dispatch where possible [ffc47aae][2b0ac401][7b10a428]
-    + Make chained calls of `.reverse` much less memory hungry and a bit faster [2683b3d0][e118d4ef][719eefde]
+    + Make chained calls of `.reverse` much less memory hungry and a bit faster [2683b3d0][e118d4ef][719eefde][8ddc2ad5]
     + …
   + Work in progress:
     + Re-implementation of `sprintf` [8fc53ec2][12a094ad][7201d89e][29107b17][972a242f][1cad10b7][4ae023c7][af7b833f][74505389][d000a125][dc02335d][e6cbbcc8][0f3bdfb8][e84845ad][7931fc25]
@@ -89,6 +93,6 @@ New in 2019.06:
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
-    + [411a415c][888cf8cd][89b44677][0d47db86][2a83be78][c99ae9b3][5598ddfc][634c5de0][b7562d3b][cec0839f][e11d0d54][6a60a99f][e0076423][923af0b9][b4812913][fb174bcb][2fe3afae][45bcff80]
+    + [411a415c][888cf8cd][89b44677][0d47db86][2a83be78][c99ae9b3][5598ddfc][634c5de0][b7562d3b][cec0839f][e11d0d54][6a60a99f][e0076423][923af0b9][b4812913][fb174bcb][2fe3afae][45bcff80][7af0fb1c][94ba19f7][a4d38539][0c8f960e][f1512e9f][b5d529c7][358d59fd][0b976264][090f3f1b]
   + Merge commits:
-    + [7a3f468d][6ba54fb9][b5843b0e][f4c23223][728ed87b][7af60cef][ca322cf4][6e2dc965][235f14cd][f7bcbd25][3b710ade][ba6f3820][3c5a5322][2ff4a88b][1f89b12e][e50771e7][ca36c65b][9ca90cd7][2566db7b][fd1d626c][5620c63b][79a1d22c][a643b8be][af4e55a0][bd89d51e][3ff0d820][b3cceac9][e5b4c4de][370c866c][84fc6593]
+    + [7a3f468d][6ba54fb9][b5843b0e][f4c23223][728ed87b][7af60cef][ca322cf4][6e2dc965][235f14cd][f7bcbd25][3b710ade][ba6f3820][3c5a5322][2ff4a88b][1f89b12e][e50771e7][ca36c65b][9ca90cd7][2566db7b][fd1d626c][5620c63b][79a1d22c][a643b8be][af4e55a0][bd89d51e][3ff0d820][b3cceac9][e5b4c4de][370c866c][84fc6593][c416b15e][ed3db12c][e35180dc][fd492d28]
