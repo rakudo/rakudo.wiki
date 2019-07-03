@@ -69,7 +69,6 @@ New in 2019.07:
     + Test against a accidental addition to CORE:: and SETTING:: namespaces [4825f31e]
     + Add extensive testing of sprintf formats [dbf3638e][91218bcc][873de2da][448f525c][7ee08bb1][bdf6f151][d87aec38][298c313c]
   + Build system:
-    + Correct some wording and improve support for the JavaScript backend [83286e29]
     + Shell runner scripts replaced by native executables [11c55fb8][bb7e6094][4459364e][5bc62699][7846144e][787596d0][9e63da47][1853eb91][637ba57d][e0f84e05][2c9c823c][4b461bf7][5366c4fa][7ab19817][ed9b963d][34162e96][ef0bc23f][c63c06e7][40cc12ac]
     + Rakudo is now relocatable on most platforms [d3d4b2e8][1d538977][1add622d][efb35b00][4a7c487b][090f1c96][a542ec94][ffaf3fc3][27adb553][52b80c44][4ec400be][e00c9ea8][f0915e92][ab96f1a6][98a0df6e][f20a2b6e][aed29234][d76fe0ae][a11e9ab5][171bb6eb][efa9f54e][e27c1ec3][b989882d][99176243][249c730e][340f692b][65217aaa][5a07a7fd][109ce1f4][8809b9ce][de42e719][cac95fbb][0c8f269f][96e8d4f4][3fffe283][83f6256a][65ed8249][3f0dfcd7][f8ced498][3a4ebf34][75e234a2][6c5be5e0]
     + Introduce PERL6_HOME and NQP_HOME which allow to control where Perl 6 and NQP look for their installation [472c8c90][2633aad6][9196db5c][f76db01b][8055fc1b]
