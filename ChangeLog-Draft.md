@@ -1,6 +1,6 @@
 **⚠ Feel free to edit this page.**
 
-New in 2019.06:
+New in 2019.07:
 
   + SPECIAL NOTES:
     + …
@@ -23,7 +23,7 @@ New in 2019.06:
     + Fix issue with multiple dimensioned indexes throwing rather than failing [7bbbebc0][9ce87eeb]
     + Make sure the REPL creates a history file if it doesn't exist [cb691da5]
     + Make sure that `.head`/`.tail` can take `Cool` values [74c8f044]
-    + Make sure classes doing the `QuantHash` role should have `.hash` and `.Hash` [650bbc1d] 
+    + Make sure classes doing the `QuantHash` role should have `.hash` and `.Hash` [650bbc1d]
     + Fix `ThreadPoolScheduler.cue` when called with a `times` named parameter [48a12551]
     + Fix `List.perl` for lazy lists [ec978780]
     + Fix assigning a native array from an `Array` with deleted elements [ef766010]
@@ -44,7 +44,14 @@ New in 2019.06:
     + Fix signatures on several multi methods in core [66d92c62][8969399b][9b639961]
     + Make wording in `Test` more direct [a362fac5]
     + Make colon parsing for adverbs more according to originally specced [76e5ee1b][91359141][c227693a][a26e95ba]
+    + Fixed the bug #2688 (wrong values for asinh of negative argument) [5281c23a]
+    + Fixed type checking on curried roles [86290889][5f07a394][9b65b33b][9c6fa1e7]
+    + Fixed roles inheriting from a class failing to type check against that class [90d81c7f][41f6f9ea]
+    + Fixed laziness check on `[\+]` [8f424c9d]
+
     + …
+
+    + Various improvements to produced messages [6563f1ab]
   + Additions:
     + Add the given value to sprint bad-directive-type errors [54a89b6b]
     + Warn when reading from keyboard in MAIN-powered script when using slurp/lines/words [ad8b5a64][3060d1d0]
@@ -81,7 +88,10 @@ New in 2019.06:
     + Make checking for `Inline::Perl5` faster [5b7870bf]
     + Don't use `.?` dispatch where possible [ffc47aae][2b0ac401][7b10a428]
     + Make chained calls of `.reverse` much less memory hungry and a bit faster [2683b3d0][e118d4ef][719eefde][8ddc2ad5]
+    + Replaced internal json parser with JSON::Fast code [ce24f604][43ff9f1c][a8cd286a]
+    + Made `say(\x)` about 8% faster [9770c1aa]
     + …
+    + Many small internal optimizations [f0915624]
   + Work in progress:
     + Re-implementation of `sprintf` [8fc53ec2][12a094ad][7201d89e][29107b17][972a242f][1cad10b7][4ae023c7][af7b833f][74505389][d000a125][dc02335d][e6cbbcc8][0f3bdfb8][e84845ad][7931fc25]
     + Providing an API to spesh logs [84144c79][4e677f04][f91de3e2]
@@ -94,5 +104,48 @@ New in 2019.06:
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
     + [411a415c][888cf8cd][89b44677][0d47db86][2a83be78][c99ae9b3][5598ddfc][634c5de0][b7562d3b][cec0839f][e11d0d54][6a60a99f][e0076423][923af0b9][b4812913][fb174bcb][2fe3afae][45bcff80][7af0fb1c][94ba19f7][a4d38539][0c8f960e][f1512e9f][b5d529c7][358d59fd][0b976264][090f3f1b]
-  + Merge commits:
-    + [7a3f468d][6ba54fb9][b5843b0e][f4c23223][728ed87b][7af60cef][ca322cf4][6e2dc965][235f14cd][f7bcbd25][3b710ade][ba6f3820][3c5a5322][2ff4a88b][1f89b12e][e50771e7][ca36c65b][9ca90cd7][2566db7b][fd1d626c][5620c63b][79a1d22c][a643b8be][af4e55a0][bd89d51e][3ff0d820][b3cceac9][e5b4c4de][370c866c][84fc6593][c416b15e][ed3db12c][e35180dc][fd492d28]
+    + Merge commits [7a3f468d][6ba54fb9][b5843b0e][f4c23223][728ed87b][7af60cef][ca322cf4][6e2dc965][235f14cd][f7bcbd25][3b710ade][ba6f3820][3c5a5322][2ff4a88b][1f89b12e][e50771e7][ca36c65b][9ca90cd7][2566db7b][fd1d626c][5620c63b][79a1d22c][a643b8be][af4e55a0][bd89d51e][3ff0d820][b3cceac9][e5b4c4de][370c866c][84fc6593][c416b15e][ed3db12c][e35180dc][fd492d28]
+    + Revert "First try on fixing the build on Mac." [f9aebab5]
+    + Decontainerize non-scalar symbols upon import [3af3bde7]
+    + Revert "Decontainerize non-scalar symbols upon import" [8b9c7f70]
+    + Fix for SHORT-GIST dying with a non-Any inheriting parameter type [d4411c9a]
+    + Merge pull request #2728 from vrurg/SHORT-GIST-fix [b34ec3a6]
+    + Merge pull request #2726 from MasterDuke17/add_given_value_to_sprintf_error [595614fc]
+    + Merge pull request #2689 from ramillies/master [3be705f2]
+    + Make sure we don't actually show really large values [f99d64d8]
+    + Merge pull request #2168 from manwar/propose-fix-for-issue-1866 [b92afb0b]
+    + Added proto to plan multi as suggested. [fa91b780][4eecb3c8]
+    + Remove proto: it breaks stuff [cd318fb8]
+    + Tidify sources [15bbd1b9]
+    + Rebind submodule [8699455a]
+    + Update submodule [274e9c2d]
+    + Submodule update [abe7d5a9]
+    + Submodule update [1385bd26]
+    + Submodule update [287bbbe9]
+    + Submodule update [3a0a577c]
+    + Submodule update [19fbda4e]
+    + Submodule update [2f997ca4]
+    + Submodule update [1680fbec]
+    + Submodule update [a3703710]
+    + Submodule update [3a4435d8]
+    + Submodule update [8bd1372c]
+    + Submodule update [46787dac]
+    + Submodule update [77fa8a65]
+    + Submodule update [e506c8c2]
+    + Submodule update [a12004f3]
+    + Submodule update [0e95399b]
+    + Submodule update [db664da0]
+    + nqp-configure submodule update [475a21a9]
+    + nqp-configure submodule update [5624bcaf]
+    + Added myself to CREDITS [ab64aaaf]
+    + Fixed mistype in name [ed29caab]
+    + Merge branch 'release-2019.03.1' [cc261f62]
+    + Merge branch 'release-2019.03.1' [23d215dc]
+    + Typo [6d8077ce]
+    + Update CREDITS [67594c0b]
+    + Add releasable Sakefile [0cc563c8]
+    + claim the next rakudo release [4189e20c]
+    + Merge branch 'identify-mixin-types' [7b863b72]
+    + New roast test [387534d3]
+    + Merge pull request #2784 from vrurg/issue_2772 [c26ca6b0]
+    + Merge branch 'master' into release-2019.somewhen [c4c32ab4]
