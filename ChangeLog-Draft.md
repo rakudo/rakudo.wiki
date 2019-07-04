@@ -3,7 +3,7 @@
 New in 2019.07:
 
   + SPECIAL NOTES:
-    + …
+    + Upcoming releases after this one will have a different changelog format.
   + Security:
     + …
   + Deprecations:
@@ -48,10 +48,20 @@ New in 2019.07:
     + Fixed type checking on curried roles [86290889][5f07a394][9b65b33b][9c6fa1e7]
     + Fixed roles inheriting from a class failing to type check against that class [90d81c7f][41f6f9ea]
     + Fixed laziness check on `[\+]` [8f424c9d]
+    + Fix for rakudo/rakudo#2169 [c0134d2a]
+    + Fix for rakudo/rakudo#2739 [8f59177a]
+    + Properly represent constant constraint on Parameter.perl [a1591fbe]
+    + Fixed $*KERNEL.bits on Windows [5a9b720d][6e8df010]
+    + Re-instate manwar's first PR [33e2d7f4]
+    + Make sure creating a Failure from a Failure object throws [c9110654]
+    + Make a Failure throw when it is used as something Iterable [23fca8f6][4ffb4082]
+    + Fixed method cloning [d14fad4a]
+    + Merge class symbols into stub when using require stub:file<> [f03c7814]
+    + Made all operators in Real require definite objects [d8ad6224]
+    + fix for GH issue #2793 [95ce37d3]
+    + Fix for FatRat.base failure for large denominators [d4e1d8e7][b69964b5]
 
-    + …
-
-    + Various improvements to produced messages [6563f1ab]
+    + Various improvements to produced messages [6563f1ab][2732a286][69d88be3][1ec4f171][2f6e5fde]
   + Additions:
     + Add the given value to sprint bad-directive-type errors [54a89b6b]
     + Warn when reading from keyboard in MAIN-powered script when using slurp/lines/words [ad8b5a64][3060d1d0]
@@ -61,16 +71,18 @@ New in 2019.07:
     + `EVAL` now supports a `:check` flag to just text syntax (like `perl6 -c`) [d41f162d][5b3a8ce0]
     + Added the `CachedIterator` role for creating iterators on cached lists [94ba19f7][a4d38539]
     + By default a parametric role group would now choose non-signatured candidate for introspection; if there is no such candidate then the first one would be chosen [6c023546]
+    + Added an X::Cannot::Map exception [fd8a00a3][ef8899f6][a804ed0f]
     + …
   + Removals:
     + Removed several internal functions from CORE:: and SETTING:: namespaces [45eb1c5f][ed074cd1][80185031][bf57f762]
     + Removed wrappers for no longer existing internal function from RESTRICTED setting [47832fe1]
+    + Remove :where support for Signature/Parameter.perl [4cfe5ec1]
   + Testing:
     + Test against a accidental addition to CORE:: and SETTING:: namespaces [4825f31e]
     + Add extensive testing of sprintf formats [dbf3638e][91218bcc][873de2da][448f525c][7ee08bb1][bdf6f151][d87aec38][298c313c]
   + Build system:
     + Shell runner scripts replaced by native executables [11c55fb8][bb7e6094][4459364e][5bc62699][7846144e][787596d0][9e63da47][1853eb91][637ba57d][e0f84e05][2c9c823c][4b461bf7][5366c4fa][7ab19817][ed9b963d][34162e96][ef0bc23f][c63c06e7][40cc12ac]
-    + Rakudo is now relocatable on most platforms [d3d4b2e8][1d538977][1add622d][efb35b00][4a7c487b][090f1c96][a542ec94][ffaf3fc3][27adb553][52b80c44][4ec400be][e00c9ea8][f0915e92][ab96f1a6][98a0df6e][f20a2b6e][aed29234][d76fe0ae][a11e9ab5][171bb6eb][efa9f54e][e27c1ec3][b989882d][99176243][249c730e][340f692b][65217aaa][5a07a7fd][109ce1f4][8809b9ce][de42e719][cac95fbb][0c8f269f][96e8d4f4][3fffe283][83f6256a][65ed8249][3f0dfcd7][f8ced498][3a4ebf34][75e234a2][6c5be5e0]
+    + Rakudo is now relocatable on most platforms [d3d4b2e8][1d538977][1add622d][efb35b00][4a7c487b][090f1c96][a542ec94][ffaf3fc3][27adb553][52b80c44][4ec400be][e00c9ea8][f0915e92][ab96f1a6][98a0df6e][f20a2b6e][aed29234][d76fe0ae][a11e9ab5][171bb6eb][efa9f54e][e27c1ec3][b989882d][99176243][249c730e][340f692b][65217aaa][5a07a7fd][109ce1f4][8809b9ce][de42e719][cac95fbb][0c8f269f][96e8d4f4][3fffe283][83f6256a][65ed8249][3f0dfcd7][f8ced498][3a4ebf34][75e234a2][6c5be5e0][e20dcc4e]
     + Introduce PERL6_HOME and NQP_HOME which allow to control where Perl 6 and NQP look for their installation [472c8c90][2633aad6][9196db5c][f76db01b][8055fc1b]
     + Clarify build files a bit [bafa5239][c1c108fd][db5becfb]
     + Fix default target on nmake [44e0386a]
@@ -90,7 +102,7 @@ New in 2019.07:
     + Replaced internal json parser with JSON::Fast code [ce24f604][43ff9f1c][a8cd286a]
     + Made `say(\x)` about 8% faster [9770c1aa]
     + …
-    + Many small internal optimizations [f0915624]
+    + Many small internal optimizations [f0915624][29878d82]
   + Work in progress:
     + Re-implementation of `sprintf` [8fc53ec2][12a094ad][7201d89e][29107b17][972a242f][1cad10b7][4ae023c7][af7b833f][74505389][d000a125][dc02335d][e6cbbcc8][0f3bdfb8][e84845ad][7931fc25]
     + Providing an API to spesh logs [84144c79][4e677f04][f91de3e2]
@@ -98,12 +110,13 @@ New in 2019.07:
   + Code Esthetics:
     + Remove superstitious parentheses [1db7e4b1][4a576aa9][5a3745b0]
   + Internal:
-    + [76b6416d][6599998c]
+    + Refactor $*KERNEL internal use of uname [ec40933d]
+    + ? [76b6416d][6599998c]
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
     + [411a415c][888cf8cd][89b44677][0d47db86][2a83be78][c99ae9b3][5598ddfc][634c5de0][b7562d3b][cec0839f][e11d0d54][6a60a99f][e0076423][923af0b9][b4812913][fb174bcb][2fe3afae][45bcff80][7af0fb1c][94ba19f7][a4d38539][0c8f960e][f1512e9f][b5d529c7][358d59fd][0b976264][090f3f1b]
-    + Merge commits [7a3f468d][6ba54fb9][b5843b0e][f4c23223][728ed87b][7af60cef][ca322cf4][6e2dc965][235f14cd][f7bcbd25][3b710ade][ba6f3820][3c5a5322][2ff4a88b][1f89b12e][e50771e7][ca36c65b][9ca90cd7][2566db7b][fd1d626c][5620c63b][79a1d22c][a643b8be][af4e55a0][bd89d51e][3ff0d820][b3cceac9][e5b4c4de][370c866c][84fc6593][c416b15e][ed3db12c][e35180dc][fd492d28]
+    + [7a3f468d][6ba54fb9][b5843b0e][f4c23223][728ed87b][7af60cef][ca322cf4][6e2dc965][235f14cd][f7bcbd25][3b710ade][ba6f3820][3c5a5322][2ff4a88b][1f89b12e][e50771e7][ca36c65b][9ca90cd7][2566db7b][fd1d626c][5620c63b][79a1d22c][a643b8be][af4e55a0][bd89d51e][3ff0d820][b3cceac9][e5b4c4de][370c866c][84fc6593][c416b15e][ed3db12c][e35180dc][fd492d28]
     + Revert "First try on fixing the build on Mac." [f9aebab5]
     + Decontainerize non-scalar symbols upon import [3af3bde7]
     + Revert "Decontainerize non-scalar symbols upon import" [8b9c7f70]
@@ -116,24 +129,7 @@ New in 2019.07:
     + Added proto to plan multi as suggested. [fa91b780][4eecb3c8]
     + Remove proto: it breaks stuff [cd318fb8]
     + Tidify sources [15bbd1b9]
-    + Rebind submodule [8699455a]
-    + Update submodule [274e9c2d]
-    + Submodule update [abe7d5a9]
-    + Submodule update [1385bd26]
-    + Submodule update [287bbbe9]
-    + Submodule update [3a0a577c]
-    + Submodule update [19fbda4e]
-    + Submodule update [2f997ca4]
-    + Submodule update [1680fbec]
-    + Submodule update [a3703710]
-    + Submodule update [3a4435d8]
-    + Submodule update [8bd1372c]
-    + Submodule update [46787dac]
-    + Submodule update [77fa8a65]
-    + Submodule update [e506c8c2]
-    + Submodule update [a12004f3]
-    + Submodule update [0e95399b]
-    + Submodule update [db664da0]
+    + Rebind submodule [8699455a][274e9c2d][abe7d5a9][1385bd26][287bbbe9][3a0a577c][19fbda4e][2f997ca4][1680fbec][a3703710][3a4435d8][8bd1372c][46787dac][77fa8a65][e506c8c2][a12004f3][0e95399b][db664da0]
     + nqp-configure submodule update [475a21a9]
     + nqp-configure submodule update [5624bcaf]
     + Added myself to CREDITS [ab64aaaf]
@@ -148,3 +144,25 @@ New in 2019.07:
     + New roast test [387534d3]
     + Merge pull request #2784 from vrurg/issue_2772 [c26ca6b0]
     + Merge branch 'master' into release-2019.somewhen [c4c32ab4]
+    + [NQP Bump] Brings 7 commits [70d61b21]
+    + Simplify Parameter.perl wrt to post constraints [99ba0ea8]
+    + Remove watch-path tests for now [3afbc120]
+    + Bump NQP_REVISION [7bd3b3a0]
+    + Fix use of nqp::getattr with sometimes wrong class [c21054de]
+    + Bump NQP_REVISION [fc4aca08]
+    + Merge pull request #2770 from rakudo/use-nqp-uname [ffe84099]
+    + Merge pull request #2777 from vrurg/fix_Configure_for_relocatable [68c2c9fe]
+    + Move QuantHash.kv build logic to !SET-SELF [0e07079b]
+    + Add basic check for keys in SETTING:: and PROCESS:: [9399ea11]
+    + Merge pull request #2789 from tony-o/master [17c9d88f]
+    + Initial support for macro functions. [122cc364]
+    + Fixed masking of tools/lib/NQP in .gitignore [d3287c22]
+    + Reconsidered membership of expand_macros sub [04a3758a]
+    + Started filling in with macros [cdd2a7fd]
+    + Merge pull request #1 from rakudo/master [8fa3360d]
+    + Bump NQP_REVISION [b5bf7cd4]
+    + First working implementation of Configure [3627de6d]
+    + [JVM] Don't run some test files that hang [507c3c37]
+    + Constructing new build subsystem [6d40290e]
+    + [JVM] Don't run tests for read-int8 et al. (NYI) [adba017f]
+    + Merge branch 'master' of … into … [bf571ed1][d4024f2f][90077d8b][11129880][ca690002][2ca4a9b3][430121a1][2e8031ec][fffa2545][59747a29][8d14502e][ccac77a7][55fdc78b][1aef5d31][389427a0][961158a1][2fb3b231][f3c5ce7c][2e8b449e][bba187bb][906008f6][00bf4a81][8268513f][4327173e][ad60fc95][0de0563f][752a870b][5f6c1ba1][3979acc2][b87f7971]
