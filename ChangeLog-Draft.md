@@ -1,5 +1,7 @@
 **⚠ Feel free to edit this page.**
 
+**⚠ TODO: reword, clean up and mention build revamp**
+
 New in 2019.07:
   + SPECIAL NOTES:
     + Upcoming releases after this one will have a different changelog format.
