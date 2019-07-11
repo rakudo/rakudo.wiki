@@ -1,7 +1,5 @@
 **⚠ Feel free to edit this page.**
 
-**⚠ TODO: reword, clean up and mention build revamp**
-
 New in 2019.07:
   + SPECIAL NOTES:
     + Upcoming releases after this one will have a different changelog format.
@@ -13,13 +11,13 @@ New in 2019.07:
     + Fixed parsing of Unicode brackets in string interpolation [ba07a62f]
     + Deleting values from `(Set|Bag|Mix)Hash` while iterating no longer crashes [a6a60705][1f066d96][63657986][c5664301][787d5bf6]
     + Unsmart USAGE message creation wrt mentioning only matching candidates [bea51993][dd1c8059][2b991664]
-    + Improve USAGE message for `@` sigilled parameters [d5faa02b]
-    + Named parameters in `MAIN` now will accept a single parameter for a `@` sigilled parameter [87d219ee]
-    + Fix reproducible builds by preventing ENV hash from being precompiled in [0990ecc4]
-
-    + Fix lots more reproducibility issues in rakudo and precompiled modules [50699817][7926cdd6][95af2f4c][a2ba5737][4af81c36][5ee341cc][5b8b9c0c][5dcc687e][aa1d1ce0][7b5a9981][a973dae6][4d44bd93][8ec2c43f][532d19fc][5669bc92][37b7ef7c][5c24182f][c5bc71e3][cd11b507][b0dd44b0]
-
-    + Import symbols into BEGIN time EVAL'ed code in a predictable order [e1f1eb00]
+    + Improved USAGE message for `@` sigilled parameters [d5faa02b]
+    + Named parameters in `MAIN` will now accept a single parameter for a `@` sigilled parameter [87d219ee]
+    + Fixed a lot of reproducibility issues in Rakudo and precompiled modules
+        [0990ecc4][50699817][7926cdd6][95af2f4c][a2ba5737][4af81c36][5ee341cc]
+        [5b8b9c0c][5dcc687e][aa1d1ce0][7b5a9981][a973dae6][4d44bd93][8ec2c43f]
+        [532d19fc][5669bc92][37b7ef7c][5c24182f][c5bc71e3][cd11b507][b0dd44b0]
+        [e1f1eb00]
     + Fixed an issue with multiple dimensioned indexes throwing rather than failing [7bbbebc0][9ce87eeb]
     + Made sure the REPL creates a history file if it doesn't exist [cb691da5]
     + Made sure that `.head`/`.tail` can take `Cool` values [74c8f044]
@@ -32,7 +30,6 @@ New in 2019.07:
     + Fixed for type matching of parameterized roles [0023f64c]
     + Fixed for type matching of roles against their "parent" classes [6c023546]
     + Fixed for role exports [163f0a03]
-    + Improved error reporting on missing dependencies [aeba161c]
     + Made sure sorting a 2-element list with a mapper, is stable [ab56324d]
     + Made sure calling `push`/`append`/`unshift`/`prepend` as a sub with named parameters dies [b20ccbae]
     + Made some methods return `Bool`s instead of 0|1 [6f8442ad]
@@ -58,35 +55,30 @@ New in 2019.07:
     + Fixed method cloning [d14fad4a]
     + Merge class symbols into stub when using require stub:file<> [f03c7814]
     + Made all operators in Real require definite objects [d8ad6224]
-    + fix for GH issue #2793 [95ce37d3]
-    + Fix for FatRat.base failure for large denominators [d4e1d8e7][b69964b5]
+    + Implemented `:123foo` parameter format in POD config [95ce37d3]
+    + Fixed `FatRat.base` failure for large denominators [d4e1d8e7][b69964b5]
     + Avoid notification queue growth in Channel.Supply [d5044de2]
     + Allow :at/:in/:every to be Inf/-Inf/NaN in ThreadPoolScheduler.cue [cc88d63d]
     + fix error when set RAKUDO_EXCEPTIONS_HANDLER (#2823) [939ea419]
-
     + Fix bogus role conflict when the same method is added under multiple names [e274f4a2]
-    + Fix off-by-one error in infinite range subscript [35b69f07]
-    + Improve ThreadPoolScheduler.cue behaviour when Inf/-Inf/NaN is passed [de76a056]
+    + Fixed an off-by-one error in infinite range subscript [35b69f07]
+    + Improved ThreadPoolScheduler.cue behaviour when `Inf`/`-Inf`/`NaN` is passed [de76a056]
     + Handle edge cases with :at/:in in CurrentThreadScheduler.cue [c977d6c5]
     + Throw X::Scheduler::CueInNaNSeconds instead of dying [9b46cb90]
     + Run block passed to ThreadPoolScheduler.cue once if :every is Inf [1a19c660]
-    + Fix compile_in_context with an immediate block [b9f89954]
-
+    + Fixed `compile_in_context` with an immediate block [b9f89954]
     + Moar runner [134b1baa][8fac1099][c4f33fce][afc79c24][474997fc]
-
     + Parse `a & a` as a conjunction, not concat Needed to fix https://github.com/rakudo/rakudo/issues/2901 jnthn++ for the actual fix [f18af941]
-
     + Allow capture argument to MAIN to accept arguments [410ff564]
     + Made Date.truncate-to('day') a no-op [e943f3eb]
     + Fix for rakudo/rakudo#2739 [24eb4d59][d8a41f7e]
     + Make `is export` export role's group [120b8d95]
     + Fix RI's from-json creating nested arrays on assign [b7e0e894]
-    + Implement more fine-grained deconting of exported symbols [93f20871]
-
+    + Implemented a more fine-grained deconting of exported symbols [93f20871]
     + Require Java 9 for JVM backend [ea94966d][8a37b931][b1fac3d6]
     + Various fixes for the JVM backend [e84f7270][a5b22387][f26fbd37][3e51bd4e][1aae63a6][5e8451f7][96a976b3][417fa68e][f1c80fdd][07b4f743][ee2297b5]
     + Various fixes for the JS backend [0ecd037b][4f8a16e0][6e650cd3][b0668b26][75e2fb70][9d187287][7aa72ce0][1aae63a6][f1c80fdd][8abfbbc4][07f6ccc3][88712199][ea795710]
-    + Various improvements to produced messages [2e8f326d][e3529622][6563f1ab][2732a286][69d88be3][1ec4f171][2f6e5fde]
+    + Various improvements to produced messages [aeba161c][2e8f326d][e3529622][6563f1ab][2732a286][69d88be3][1ec4f171][2f6e5fde]
   + Additions:
     + Add the given value to sprint bad-directive-type errors [54a89b6b]
     + Warn when reading from keyboard in MAIN-powered script when using slurp/lines/words [ad8b5a64][3060d1d0]
@@ -110,42 +102,55 @@ New in 2019.07:
     + Test against a accidental addition to CORE:: and SETTING:: namespaces [4825f31e]
     + Add extensive testing of sprintf formats [dbf3638e][91218bcc][873de2da][448f525c][7ee08bb1][bdf6f151][d87aec38][298c313c]
   + Build system:
-    + Shell runner scripts replaced by native executables [11c55fb8][bb7e6094][4459364e][5bc62699][7846144e][787596d0][9e63da47][1853eb91][637ba57d][e0f84e05][2c9c823c][4b461bf7][5366c4fa][7ab19817][ed9b963d][34162e96][ef0bc23f][c63c06e7][40cc12ac]
-    + Rakudo is now relocatable on most platforms [d3d4b2e8][1d538977][1add622d][efb35b00][4a7c487b][090f1c96][a542ec94][ffaf3fc3][27adb553][52b80c44][4ec400be][e00c9ea8][f0915e92][ab96f1a6][98a0df6e][f20a2b6e][aed29234][d76fe0ae][a11e9ab5][171bb6eb][efa9f54e][e27c1ec3][b989882d][99176243][249c730e][340f692b][65217aaa][5a07a7fd][109ce1f4][8809b9ce][de42e719][cac95fbb][0c8f269f][96e8d4f4][3fffe283][83f6256a][65ed8249][3f0dfcd7][f8ced498][3a4ebf34][75e234a2][6c5be5e0][e20dcc4e]
-    + Introduce PERL6_HOME and NQP_HOME which allow to control where Perl 6 and NQP look for their installation [472c8c90][2633aad6][9196db5c][f76db01b][8055fc1b]
-    + Clarify build files a bit [bafa5239][c1c108fd][db5becfb]
-    + Fix default target on nmake [44e0386a]
-    + Debugging commandline arguments now work on perl6 directly [8b9297de][9ce17929][2d3a7fbf][e26cd449]
-    + Rakudo NQP libs are now installed into /share/perl6/lib instead of /share/nqp/lib [34476c3a]
-    + The "perl6" Perl 6 CompUnit repo was renamed to "core" and is now installed in it's own folder [80dff595][4d5b254e]
-    + Largely refactor the build system for better maintainance [7fc38d55][bf1bf73c][02e78700][50034d15][2f8a4d78]
-    + …
+    + Shell runner scripts replaced by native executables [11c55fb8][bb7e6094]
+        [4459364e][5bc62699][7846144e][787596d0][9e63da47][1853eb91][637ba57d]
+        [e0f84e05][2c9c823c][4b461bf7][5366c4fa][7ab19817][ed9b963d][34162e96]
+        [ef0bc23f][c63c06e7][40cc12ac]
+    + Rakudo is now relocatable on most platforms [d3d4b2e8][1d538977]
+        [1add622d][efb35b00][4a7c487b][090f1c96][a542ec94][ffaf3fc3][27adb553]
+        [52b80c44][4ec400be][e00c9ea8][f0915e92][ab96f1a6][98a0df6e][f20a2b6e]
+        [aed29234][d76fe0ae][a11e9ab5][171bb6eb][efa9f54e][e27c1ec3][b989882d]
+        [99176243][249c730e][340f692b][65217aaa][5a07a7fd][109ce1f4][8809b9ce]
+        [de42e719][cac95fbb][0c8f269f][96e8d4f4][3fffe283][83f6256a][65ed8249]
+        [3f0dfcd7][f8ced498][3a4ebf34][75e234a2][6c5be5e0][e20dcc4e]
+    + Introduce PERL6_HOME and NQP_HOME which allow to control where Perl 6 and
+        NQP look for their installation [472c8c90][2633aad6][9196db5c]
+        [f76db01b][8055fc1b]
+    + Clarified build files a bit [bafa5239][c1c108fd][db5becfb]
+    + Fixed default target on `nmake` [44e0386a]
+    + Debugging commandline arguments now work on perl6 directly [8b9297de]
+        [9ce17929][2d3a7fbf][e26cd449]
+    + Rakudo NQP libs are now installed into `/share/perl6/lib` instead
+        of `/share/nqp/lib` [34476c3a]
+    + The "perl6" Perl 6 CompUnit repo was renamed to "core" and is now
+        installed in it's own folder [80dff595][4d5b254e]
+    + Largely refactored the build system for better maintenance [7fc38d55]
+        [bf1bf73c][02e78700][50034d15][2f8a4d78]
   + Efficiency:
-    + Make internal `to-json` functionality about 3x as fast on MoarVM, 60% faster on JVM [667c75d3][8540c94d][a6a2ba90][e22aeafb][ee2f2d2d][dc782575][1d4bcac3]
+    + Made internal `to-json` functionality about 3x as fast on MoarVM, 1.6x as fast on JVM [667c75d3][8540c94d][a6a2ba90][e22aeafb][ee2f2d2d][dc782575][1d4bcac3]
     + Made `Iterable (<=) Map` 2x to 3x as fast [44a6468f]
     + Save 2 allocations per set operator call [0b66e011][e316c1a1][7db3a06d][b559512a][25fe9b0b][3cde10a7][6df735b2][bb2c3f3a][3556f270]
-    + Make `Match` object construction cheaper [36fa16bb][95a7866c]
-    + Make checking for `Inline::Perl5` faster [5b7870bf]
+    + Made `Match` object construction cheaper [36fa16bb][95a7866c]
+    + Made checking for `Inline::Perl5` faster [5b7870bf]
     + Don't use `.?` dispatch where possible [ffc47aae][2b0ac401][7b10a428]
-    + Make chained calls of `.reverse` much less memory hungry and a bit faster [2683b3d0][e118d4ef][719eefde][8ddc2ad5]
+    + Made chained calls of `.reverse` much less memory hungry and a bit faster [2683b3d0][e118d4ef][719eefde][8ddc2ad5]
     + Replaced internal json parser with JSON::Fast code [ce24f604][43ff9f1c][a8cd286a]
     + Made `say(\x)` about 8% faster [9770c1aa]
-    + Change the value of RAKUDO_FIRST_FLAG to avoid collision with MVM_CF_FORWARDER_VALID [bf61f597]
+    + Changed the value of `RAKUDO_FIRST_FLAG` to avoid collision with `MVM_CF_FORWARDER_VALID` [bf61f597]
     + ReifiedListIterator can be a PredictiveIterator [9107215a]
     + Many small internal optimizations [f0915624][29878d82][a9b9cdc9][17643d49][29ce2ce3][847783e2][165f9184][2eb93b2d][286aa29e][a21cf6ae][86d66ea1][9dad99b8][0e7c6e77][c361736e][cbb9034a][ce30ff2a][bed0695d]
   + Work in progress:
     + Re-implementation of `sprintf` [8fc53ec2][12a094ad][7201d89e][29107b17][972a242f][1cad10b7][4ae023c7][af7b833f][74505389][d000a125][dc02335d][e6cbbcc8][0f3bdfb8][e84845ad][7931fc25]
     + Providing an API to spesh logs [84144c79][4e677f04][f91de3e2]
     + Providing an API to the MoarVM profiler logic [c4fdb642][e421e638][f7bcbb70][b51acee6][3910042a][28ce83a0][a70a82ea][51c6e585][19c74bd0][9e8da747][ef7f0408][8e49a86b][4b8eb734][6e3a4b93][ac698cd4][26a309b2][9203ef2e][a32ad594][29966a1a][e623265e][13d3f0d4][161d7eef]
-    
   + Internal:
-    + Refactor $*KERNEL internal use of uname [ec40933d]
+    + Refactored `$*KERNEL` internal use of uname [ec40933d]
     + ? [76b6416d][6599998c]
-    + Avoid hack involving early return in Test.pm6 [84b0e380]
-    + Fix .&fail after better return handler tracking [90722780]
+    + Avoid hack involving early return in `Test.pm6` [84b0e380]
+    + Fixed `.&fail` after better return handler tracking [90722780]
     + Retain current return from default behavior [69c535ec]
-    + Expose newmixintype via Metamodel::Primitives [4702c245]
-    + Unbreak subclassing of Parameter [d31fb270]
+    + Expose newmixintype via `Metamodel::Primitives` [4702c245]
+    + Unbreak subclassing of `Parameter` [d31fb270]
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
