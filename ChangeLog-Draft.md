@@ -1,4 +1,5 @@
 **⚠ Feel free to edit this page.**
+
 New in 2019.07:
   + SPECIAL NOTES:
     + Upcoming releases after this one will have a different changelog format
