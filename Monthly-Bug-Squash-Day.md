@@ -11,7 +11,7 @@ Every first Saturday of a month is a Bug Squash Day 🐞🔨 (a.k.a. Community B
 |   Date     | Repository  |  How to contribute | Before | Result |
 |:----------:|:-----------:|:------------------:|:------:|--------|
 | ~2019-07-06~| [Math sequences squashathon](https://github.com/ajs/perl6-Math-Sequences) | [Instructions](http://ajs.github.io/tools/2019/06/12/perl6-integer-sequences.html) |   | [60 sequences implemented!](https://github.com/ajs/perl6-Math-Sequences/issues/30#issuecomment-509005868)<br>Winner: [`thundergnat`](https://github.com/thundergnat) |
-| 🍕🍕🍕🍕🍕<br>**2019-08-03**<br>🍕🍕🍕🍕🍕 | Love for [modules.perl6.org](https://modules.perl6.org)<br>[Issues](https://github.com/perl6/modules.perl6.org/issues) | TBD | 29 |   |
+| 🍕🍕🍕🍕🍕<br>**2019-08-03**<br>🍕🍕🍕🍕🍕 | Mystery topic! |  |  |   |
 | 2019-09-07 | **testneeded**<br>(<br>[tickets GH](https://github.com/rakudo/rakudo/issues?q=is%3Aopen+is%3Aissue+label%3Atestneeded))<br>[perl6/roast](https://github.com/perl6/roast)<br>[rakudo/rakudo](https://github.com/rakudo/rakudo) | [**How to contribute**](https://github.com/rakudo/rakudo/wiki/TestNeeded-SQUASHathon-page), [CONTRIBUTING.md](https://github.com/perl6/roast/blob/master/CONTRIBUTING.md)<br>[CONTRIBUTING.md](https://github.com/rakudo/rakudo/blob/master/CONTRIBUTING.md) | TBA<br>`testneeded` | |
 
 *ᵃ – (optimistic) the number of commits can be over-estimated due to branch synchronizations*<br>
