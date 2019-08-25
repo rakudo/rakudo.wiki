@@ -10,7 +10,6 @@ Every first Saturday of a month is a Bug Squash Day 🐞🔨 (a.k.a. Community B
 ## Dates
 |   Date     | Repository  |  How to contribute | Before | Result |
 |:----------:|:-----------:|:------------------:|:------:|--------|
-| ~2019-07-06~| [Math sequences squashathon](https://github.com/ajs/perl6-Math-Sequences) | [Instructions](http://ajs.github.io/tools/2019/06/12/perl6-integer-sequences.html) |   | [60 sequences implemented!](https://github.com/ajs/perl6-Math-Sequences/issues/30#issuecomment-509005868)<br>Winner: [`thundergnat`](https://github.com/thundergnat) |
 | ~2019-08-03~ |  **[Documentation proofreading](https://github.com/perl6/doc/issues/2924) and [rest of doc issues](https://github.com/perl6/doc/issues)** | [How to<br>participate](https://github.com/perl6/doc/issues/2924)| 283 | 28 pages proofread<br>Winner: [`uzluisf`](https://github.com/uzluisf) |
 | 🍕🍕🍕🍕🍕<br>**2019-09-07**<br>🍕🍕🍕🍕🍕 | **[Red](https://github.com/FCO/Red)** | [How to contribute](https://github.com/FCO/Red/blob/master/CONTRIBUTING.md) | [145 things](https://github.com/FCO/Red/labels/Documentation) | |
 | 2019-10-05 | **testneeded**<br>(<br>[tickets GH](https://github.com/rakudo/rakudo/issues?q=is%3Aopen+is%3Aissue+label%3Atestneeded))<br>[perl6/roast](https://github.com/perl6/roast)<br>[rakudo/rakudo](https://github.com/rakudo/rakudo) | [**How to contribute**](https://github.com/rakudo/rakudo/wiki/TestNeeded-SQUASHathon-page), [CONTRIBUTING.md](https://github.com/perl6/roast/blob/master/CONTRIBUTING.md)<br>[CONTRIBUTING.md](https://github.com/rakudo/rakudo/blob/master/CONTRIBUTING.md) | TBA<br>`testneeded` | |
@@ -41,4 +40,5 @@ When you come across an old ticket that is unclear or unnecessarily overloaded, 
 If the ticket is asking for more than one thing, **replace with new smaller tickets** and close it. If you see a lot of out-of-place discussion, try to understand the main point and create a new highly-specific ticket to replace it.
 
 ## Notes
+
 In October, [Hacktoberfest](https://hacktoberfest.digitalocean.com/) and SQUASHathon happen at the same time, so people participating in SQUASHathon are also hacktoberfesting.
