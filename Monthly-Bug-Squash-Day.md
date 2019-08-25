@@ -11,7 +11,7 @@ Every first Saturday of a month is a Bug Squash Day 🐞🔨 (a.k.a. Community B
 |   Date     | Repository  |  How to contribute | Before | Result |
 |:----------:|:-----------:|:------------------:|:------:|--------|
 | ~2019-08-03~ |  **[Documentation proofreading](https://github.com/perl6/doc/issues/2924) and [rest of doc issues](https://github.com/perl6/doc/issues)** | [How to<br>participate](https://github.com/perl6/doc/issues/2924)| 283 | 28 pages proofread<br>Winner: [`uzluisf`](https://github.com/uzluisf) |
-| 🍕🍕🍕🍕🍕<br>**2019-09-07**<br>🍕🍕🍕🍕🍕 | **[Red](https://github.com/FCO/Red)** | [How to contribute](https://github.com/FCO/Red/blob/master/CONTRIBUTING.md) | [145 things](https://github.com/FCO/Red/labels/Documentation) | |
+| 🍕🍕🍕🍕🍕<br>**2019-09-07**<br>🍕🍕🍕🍕🍕 | Documenting **[Red](https://github.com/FCO/Red)**, the Perl 6 ORM. Issues are [documented here](https://github.com/FCO/Red/labels/Documentation) | [How to contribute](https://github.com/FCO/Red/blob/master/CONTRIBUTING.md) | [145 issues](https://github.com/FCO/Red/labels/Documentation) | |
 | 2019-10-05 | **testneeded**<br>(<br>[tickets GH](https://github.com/rakudo/rakudo/issues?q=is%3Aopen+is%3Aissue+label%3Atestneeded))<br>[perl6/roast](https://github.com/perl6/roast)<br>[rakudo/rakudo](https://github.com/rakudo/rakudo) | [**How to contribute**](https://github.com/rakudo/rakudo/wiki/TestNeeded-SQUASHathon-page), [CONTRIBUTING.md](https://github.com/perl6/roast/blob/master/CONTRIBUTING.md)<br>[CONTRIBUTING.md](https://github.com/rakudo/rakudo/blob/master/CONTRIBUTING.md) | TBA<br>`testneeded` | |
 
 *ᵃ – (optimistic) the number of commits can be over-estimated due to branch synchronizations*<br>
