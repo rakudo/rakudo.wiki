@@ -1,1 +1,1 @@
-Changelog is now edited in draft releases. Feel free to [edit the draft of the upcoming release](https://github.com/rakudo/rakudo/releases/tag/untagged-6b8933b7d5a28a730d40).
+Changelog is now edited in draft releases. Feel free to [edit the draft of the upcoming release](https://github.com/rakudo/rakudo/releases).
