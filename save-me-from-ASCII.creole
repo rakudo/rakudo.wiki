@@ -180,9 +180,9 @@ Rakudo PR: https://github.com/rakudo/rakudo/pull/1348
 We already have superscripts {{{4² # Woohoo!}}}, but what about subscripts ({{{*₂}}})?
 The choice of unicode characters is pretty much obvious, but what should be the meaning?
 
-There are *three* options:
+There are *four* options:
 * Subscripts could be allowed in variable names at the end, so that you can write {{{my $x₁ = 5}}}.  This has been implemented as [Slang::Subscripts](https://modules.perl6.org/dist/Slang::Subscripts)
-* Subscripts could be allowed in variable names at the same places where we allow digits, so that you can write {{{my $H₂SO₄ = 5}}}
+* Subscripts could be allowed in variable names at the same places where we allow digits, so that you can write {{{my $H₂SO₄ = 5}}}.  Implemented in https://github.com/rakudo/rakudo/pull/3219
 * Subscripts could act like array subscripts so that you can write {{{@x₁}}} which will be equivalent to {{{@x[1]}}}
 * Numbers in other bases: HU08₃₆
 
