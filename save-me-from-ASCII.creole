@@ -181,13 +181,14 @@ We already have superscripts {{{4² # Woohoo!}}}, but what about subscripts ({{{
 The choice of unicode characters is pretty much obvious, but what should be the meaning?
 
 There are *three* options:
-* Subscripts could be allowed in variable names so that you can write {{{my $x₁ = 5}}}
+* Subscripts could be allowed in variable names at the end, so that you can write {{{my $x₁ = 5}}}.  This has been implemented as [Slang::Subscripts](https://modules.perl6.org/dist/Slang::Subscripts)
+* Subscripts could be allowed in variable names at the same places where we allow digits, so that you can write {{{my $H₂SO₄ = 5}}}
 * Subscripts could act like array subscripts so that you can write {{{@x₁}}} which will be equivalent to {{{@x[1]}}}
-* **UPDATE:** Numbers in other bases: HU08₃₆
+* Numbers in other bases: HU08₃₆
 
-@AlexDaniel insists on the second option, but most people strongly want the first one.
+@AlexDaniel insists on the third option, but most people strongly want the first or second one.
 
-If we go for the second option, then there are some other interesting possibilities:
+If we go for the third option, then there are some other interesting possibilities:
 * We can use low asterisk to act like a subscript whatever star: {{{@x⁎₋₁}}}
 * Or we can use {{{ₙ}}} as a last index of the array. Like: {{{@xₙ}}}. Perhaps this would make mathematicians happy.
 
