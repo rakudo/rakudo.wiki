@@ -55,6 +55,18 @@ my %h = 42 => 62 # noo!
 my %h = 42 ⇒ 62 # yeaah!
 }}}
 
+=== additional quoting delimiters
+
+¿? , ¡! and — — as Spanish inspired quoting delimiters (to act the same as "")
+
+{{{
+say ¿foo $*IN bar?             # foo <STDIN> bar
+say ¡foo %*ENV<USER> bar!      # foo liz bar
+say —foo { Date.today } bar—   # foo 2019-10-06 bar
+}}}
+
+Available in https://github.com/rakudo/rakudo/pull/3218 .
+
 ----
 == Questionable things
 
