@@ -1,8 +1,8 @@
-The intention of this class of [SQUASHathons](https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-Day) is to write tests for Perl 6 ([roast](https://github.com/perl6/roast/)) and for the Rakudo compiler ([in the Rakudo repo](https://github.com/rakudo/rakudo/tree/master/t)). Continuing development has created a small pile of tickets, and any help reducing it will be much appreciated.
+The intention of this class of [SQUASHathons](https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-Day) is to write tests for Raku ([roast](https://github.com/perl6/roast/)) and for the Rakudo compiler ([in the Rakudo repo](https://github.com/rakudo/rakudo/tree/master/t)). Continuing development has created a small pile of tickets, and any help reducing it will be much appreciated.
 
 There are many different ways you can help. This page discusses some of them in detail.
 
-Consider joining [#perl6-dev](https://webchat.freenode.net/?channels=#perl6-dev) and talking to humans. Chances are it will be much easier for you to join the channel and ask for guidance rather than read all the details that this page provides.
+Consider joining [#raku-dev](https://webchat.freenode.net/?channels=#raku-dev) and talking to humans. Chances are it will be much easier for you to join the channel and ask for guidance rather than read all the details that this page provides.
 
 ## Resolving ``testneeded`` tickets
 * Go to [GitHub tickets for Rakudo](https://github.com/rakudo/rakudo/issues?q=is%3Aissue+is%3Aopen+label%3A%22tests+needed%22) or [GitHub tickets for `roast`](https://github.com/perl6/roast/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Atestneeded). There are also some [older tickets on RT](http://fail.rakudo.party/t/TESTNEEDED)
