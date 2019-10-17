@@ -5,7 +5,7 @@ There are many different ways you can help. This page discusses some of them in 
 Consider joining [#perl6-dev](https://webchat.freenode.net/?channels=#perl6-dev) and talking to humans. Chances are it will be much easier for you to join the channel and ask for guidance rather than read all the details that this page provides.
 
 ## Resolving ``testneeded`` tickets
-* Go to [GitHub tickets for Rakudo](https://github.com/rakudo/rakudo/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Atestneeded) or [GitHub tickets for `roast`](https://github.com/perl6/roast/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Atestneeded). There are also some [older tickets on RT](http://fail.rakudo.party/t/TESTNEEDED)
+* Go to [GitHub tickets for Rakudo](https://github.com/rakudo/rakudo/issues?q=is%3Aissue+is%3Aopen+label%3A%22tests+needed%22) or [GitHub tickets for `roast`](https://github.com/perl6/roast/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Atestneeded). There are also some [older tickets on RT](http://fail.rakudo.party/t/TESTNEEDED)
 * Any ticket in those lists is practically a ticket for [roast](https://github.com/perl6/roast/), so in most cases that's what you would be submitting a [PR](https://help.github.com/articles/about-pull-requests/) for. See [roast/CONTRIBUTING.md](https://github.com/perl6/roast/blob/master/CONTRIBUTING.md).
 * In some (relatively rare) cases the behavior should not be spec-ed in roast, but instead tests have to be added to rakudo. See [`rakudo/tree/master/t`](https://github.com/rakudo/rakudo/tree/master/t) and [rakudo/CONTRIBUTING.md](https://github.com/rakudo/rakudo/blob/nom/CONTRIBUTING.md).
 
