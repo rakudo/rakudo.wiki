@@ -1,4 +1,4 @@
-Every first Saturday of a month is a Bug Squash Day 🐞🔨 (a.k.a. Community Bug SQUASHathon). This falls approximately between rakudo release dates, so everyone is expected to hang around on [#perl6](https://webchat.freenode.net/?channels=#perl6) channel and have fun. Each month a repository is chosen, and the goal is to resolve as many bugs as possible in that repository.
+Every first Saturday of a month is a Bug Squash Day 🐞🔨 (a.k.a. Community Bug SQUASHathon). This falls approximately between rakudo release dates, so everyone is expected to hang around on [#raku](https://webchat.freenode.net/?channels=#raku) channel and have fun. Each month a repository is chosen, and the goal is to resolve as many bugs as possible in that repository.
 
 ## Prizes
 * Every squashathon contributor gets free virtual pizza!
@@ -11,7 +11,7 @@ Every first Saturday of a month is a Bug Squash Day 🐞🔨 (a.k.a. Community B
 |   Date     | Repository  |  How to contribute | Before | Result |
 |:----------:|:-----------:|:------------------:|:------:|--------|
 | ~2019-08-03~ |  **[Documentation proofreading](https://github.com/perl6/doc/issues/2924) and [rest of doc issues](https://github.com/perl6/doc/issues)** | [How to<br>participate](https://github.com/perl6/doc/issues/2924)| 283 | 28 pages proofread<br>Winner: [`uzluisf`](https://github.com/uzluisf) |
-| ~2019-09-07~ | Documenting **[Red](https://github.com/FCO/Red)**, the Perl 6 ORM. Issues are [documented here](https://github.com/FCO/Red/labels/Documentation) | [How to contribute](https://github.com/FCO/Red/blob/master/CONTRIBUTING.md) | [165 issues](https://github.com/FCO/Red/labels/Documentation) | [Stats](https://gist.github.com/ff2acbb3849bfdd902158ef76eccff00)<br>Winner: [@Xliff](https://github.com/Xliff) |
+| ~2019-09-07~ | Documenting **[Red](https://github.com/FCO/Red)**, the Raku 6 ORM. Issues are [documented here](https://github.com/FCO/Red/labels/Documentation) | [How to contribute](https://github.com/FCO/Red/blob/master/CONTRIBUTING.md) | [165 issues](https://github.com/FCO/Red/labels/Documentation) | [Stats](https://gist.github.com/ff2acbb3849bfdd902158ef76eccff00)<br>Winner: [@Xliff](https://github.com/Xliff) |
 | 🍕🍕🍕🍕🍕<br>**2019-10-19**<br>🍕🍕🍕🍕🍕 | **testneeded**<br>([tickets](https://github.com/rakudo/rakudo/issues?q=is%3Aissue+is%3Aopen+label%3A%22tests+needed%22))<br>[perl6/roast](https://github.com/perl6/roast)<br>[rakudo/rakudo](https://github.com/rakudo/rakudo) | [**How to contribute**](https://github.com/rakudo/rakudo/wiki/TestNeeded-SQUASHathon-page), [CONTRIBUTING.md](https://github.com/perl6/roast/blob/master/CONTRIBUTING.md)<br>[CONTRIBUTING.md](https://github.com/rakudo/rakudo/blob/master/CONTRIBUTING.md) | 62 tickets | |
 
 *ᵃ – (optimistic) the number of commits can be over-estimated due to branch synchronizations*<br>
@@ -23,11 +23,11 @@ Every first Saturday of a month is a Bug Squash Day 🐞🔨 (a.k.a. Community B
 **Old squashathons are [moved to this other page](https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-day-(archived-events)).**
 
 ## Recommendations
-During the day keep an eye on [#perl6](https://webchat.freenode.net/?channels=#perl6) channel and try to **help others**. Some people will likely be contributing to the chosen repo for the first time, so be ready to guide them. While doing that, see if CONTRIBUTING docs can be improved to make the process easier.
+During the day keep an eye on [#raku](https://webchat.freenode.net/?channels=#raku) channel and try to **help others**. Some people will likely be contributing to the chosen repo for the first time, so be ready to guide them. While doing that, see if CONTRIBUTING docs can be improved to make the process easier.
 
 When contributing yourself, try to **focus on resolving bugs**. Comments and other progress on RFCs and feature requests is welcome too, but the primary goal of the event is to reduce the amount of [technical debt](https://en.wikipedia.org/wiki/Technical_debt), not increase it. Therefore, refrain from implementing completely new things. Mostly this does not apply to perl6/roast or perl6/doc repos (more tests and more documentation is exactly what we want).
 
-If you don't have push access to the repo, **ask for a commit bit** on [#perl6](https://webchat.freenode.net/?channels=#perl6) channel. However, contributing to [rakudo](https://github.com/rakudo/rakudo/) requires signing a CLA, so use Pull Requests instead during the months when Rakudo is being SQUASHathoned.
+If you don't have push access to the repo, **ask for a commit bit** on [#raku](https://webchat.freenode.net/?channels=#raku) channel. However, contributing to [rakudo](https://github.com/rakudo/rakudo/) requires signing a CLA, so use Pull Requests instead during the months when Rakudo is being SQUASHathoned.
 
 When you start working on some github issue, please **self-assign yourself** to make sure that no work is wasted.
 
