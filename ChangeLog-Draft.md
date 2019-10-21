@@ -1,4 +1,4 @@
-New in 2019.09:
+New in 2019.10:
   + SPECIAL NOTES:
     + …
   + Security:
