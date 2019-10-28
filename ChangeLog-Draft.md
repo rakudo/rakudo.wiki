@@ -28,7 +28,16 @@ New in 2019.10:
   + Removals:
     + …
   + Build system:
-    + …
+    + Don't throw errors when building from a release archive [78c05c12]
+    + Fix installation to `/usr` [1e0220ff]
+    + Replace build runner script with a native executable [93669907][f1170895][0365662e][f7f9b1fc][ceb457e1][12d9e34a]
+    + Replace nqp script with a native executable [abc072cd]
+    + Set up process for binary releases [34273916][1c764404][f7b4d71f]
+    + Add `--nqp-home` and `--perl6-home` configure options to set custom home dirs [e16e61a8]
+    + Remove `--libdir` configure option [cdd57cd0]
+    + Don't create folders outside the build directory during the build [cbd1dc27]
+    + Minor build system fixes [165f3fbf][3d5c5517][579ac66e][d487cd85][c2808b32][cfb0a267]
+    + General build system cleanup [90de22f8][983c3985][4ce5b7c5][ff9272b1][608c6cdc][9fefa336]
   + Efficiency:
     + …
   + Internal:
@@ -38,4 +47,5 @@ New in 2019.10:
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
-    + …
+    + Merges [99e60a22][085ed2f5][8728730e][cde40557][ee584d29][0eee9a95][84b3e9fd][c4e80486][1fef7838][26696e49]
+    + NQP bumps [50cf6779][7466d3fa][dcf8c16d][960e3b26][b0c2a117]
