@@ -1,4 +1,4 @@
-** ⚠ TODO rephrase, add missing **
+**⚠ TODO rephrase, add missing**
 
 New in 2019.10:
   + SPECIAL NOTES:
