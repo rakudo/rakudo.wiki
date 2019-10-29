@@ -15,7 +15,7 @@ New in 2019.10:
     + Fix for #2166 [58c2d649]
     + Fix for rakudo/rakudo#2178 [da65fb5b]
     + Fixed a bug when a wrapped method is called first [2e915d74]
-    + Make socket family handling portable [16607d3f][17f66039][39b04dc9]
+    + Make socket family handling portable [16607d3f][17f66039][39b04dc9][7e106265][d7d8d37e]
     + Fix for R#3035 [eb88e64e][fcf1f761][a46c414f]
     + Propagate laziness in KeyValue/Pair Iterators [abbd1285]
     + Fix "Missing serialize REPR function for REPR NativeRef (StrLexRef)" [f13ac2c0]
@@ -24,7 +24,10 @@ New in 2019.10:
     + Keep containers in Maps [2ee82afe][42d6e0bc][cb1fbf66]
     + Make sure Date.new-from-daycount takes right candidate [ac11774d]
     + set -municode when building the runner on MinGW  ??? [ebe385b7]
+    + Pod: allow empty config value [7c3b2572]
+    + Skip consume-all-chars in BYTE_SUPPLY_DECODER after exceptions [91624312]
     + Various improvements to produced messages [fd9b826f]
++ Actually handle passing :every(Inf) to ThreadPoolScheduler.cue properly [74f2d3f4]
     + …
   + Changes:
     + [6.e] Pseudo-packages now return `Failure` for a missing symbol (was `Nil`) [56af07bf] [dbc871c0]
@@ -40,6 +43,7 @@ New in 2019.10:
     + Individual language-release `CORE`s are now accessible via `CORE::v6<rev>` namespaces. [6a885908]
     + Added `nqp::p6client*` family of ops for finding first Perl 6 caller from different package and determining its language version. [86525a3b]
     + Add gb2312 to the encoding lists [a95cb03b]
+    + Add GB18030 to the encoding lists [4cee2c36]
     + Added support for Unicode v12.1 [f5ef0b3c][7056a25a]
     + …
   + Removals:
@@ -58,13 +62,16 @@ New in 2019.10:
   + Efficiency:
     + NativeCall: no need to create lots of Int/Num to "CArray.allocate" [f44c14c3]
     + NativeCall: turns out CArray nulls itself out when resizing [82fc4e57]
-    + Many small internal optimizations [af108863]
+    + Don't recompile a dependency if another process did it for us [23cfe1c6]
+    + Many small internal optimizations [af108863][01b86fa8][c7056f20][0dd6573a][207b825e]
     + …
   + Internal:
     + Reduce .moarvm size by replacing `die X::Foo.new` by `X::Foo.new.throw` [6d8f4050][88dfe55c]
     + Add `Sprintf.pm6` stub for development convenience [4bd25bf5]
     + Bump NQP for default-int [290cd792][5876d38a][62e2555e][1e4d3ac4][cf6f6d92]
     + Optimizer: Don't use Int*Ref in first arg of if/unless/while/until [84ee0c8c]
+    + Show stagestats for dependent precompilation [238f8e57]
+    + flush stderr in stagestats report [960e5b4a]
     + …
 
 <br><br><br><br><br><br>
@@ -83,6 +90,10 @@ New in 2019.10:
     + .samemark: Support emoji, flags and Prepend [91cd4011]
     + Revert ".samemark: Support emoji, flags and Prepend" [efd7146c]
     + Further refine test for showing message [7668301d]
+    + add better err msgs for invalid open brackets for inline and leading declarator blocks [749831b2]
+    + save work [03fb9e6e]
+    + add comments, reformat to see process more clearly [24bd36bc]
+    + Revert changes to #| comment blocks [9f1794cf]
     + Other stuff:
     + Removed extra spaces before signatures [f5e40b2f]
     + Intermidate results, hit multi-dispatch proto choosing bug [e297418e]
@@ -109,3 +120,10 @@ New in 2019.10:
     + fix the link in "Windows guide" [ebc541f1]
     + Bump the margin of performance test to pass on i386 [193d4dc4]
     + [NQP Bump] Brings 6 commits [082c09e0]
+    + [NQP Bump] Brings 15 commits [90ffa349]
+    + Remove an obsolete line about the pumpking [636ddcdb]
+    + Remove trailing whitespace [15e06010]
+    + Remove more pumpking mentions [a8528ecd]
+    + [JVM] Don't stub Rakudo::Internals::HyperWorkBatch [e5d2933b]
+    + [js] [NQP Bump] Brings 4 commits [cd8463a8]
+    + add doc containing Damian's comments [a362f4eb]
