@@ -49,8 +49,7 @@ New in 2019.10:
   + Build system:
     + Don't throw errors when building from a release archive [78c05c12]
     + Fix installation to `/usr` [1e0220ff]
-    + Replace build runner script with a native executable [93669907][f1170895][0365662e][f7f9b1fc][ceb457e1][12d9e34a]
-    + Replace nqp script with a native executable [abc072cd]
+    + Fix build in folders with spaces [93669907][f1170895][0365662e][f7f9b1fc][ceb457e1][12d9e34a][abc072cd]
     + Set up process for binary releases [34273916][1c764404][f7b4d71f]
     + Add `--nqp-home` and `--perl6-home` configure options to set custom home dirs [e16e61a8]
     + Remove `--libdir` configure option [cdd57cd0]
