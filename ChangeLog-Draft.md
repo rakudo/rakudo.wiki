@@ -1,3 +1,5 @@
+** ⚠ TODO rephrase, add missing **
+
 New in 2019.10:
   + SPECIAL NOTES:
     + …
@@ -10,6 +12,11 @@ New in 2019.10:
     + `die` and `fail` now use $! from the calling lexical scope if called without arguments [56af07bf] [dbc871c0]
     + Fixed a bug in `require` with incorrect installation of imported submodules [56af07bf] [dbc871c0]
     + Fix passing of formatter in operations on `Date` objects [971d4bf6]
+    + Fix for #2166 [58c2d649]
+    + Fix for rakudo/rakudo#2178 [da65fb5b]
+    + Fixed a bug when a wrapped method is called first [2e915d74]
+    + Make socket family handling portable [16607d3f][17f66039][39b04dc9]
+    + Fix for R#3035 [eb88e64e][fcf1f761]
     + …
   + Changes:
     + [6.e] Pseudo-packages now return `Failure` for a missing symbol (was `Nil`) [56af07bf] [dbc871c0]
@@ -43,9 +50,20 @@ New in 2019.10:
   + Internal:
     + Reduce .moarvm size by replacing `die X::Foo.new` by `X::Foo.new.throw` [6d8f4050][88dfe55c]
     + Add `Sprintf.pm6` stub for development convenience [4bd25bf5]
+    + Bump NQP for default-int [290cd792][5876d38a][62e2555e][1e4d3ac4][cf6f6d92]
     + …
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
     + Merges [99e60a22][085ed2f5][8728730e][cde40557][ee584d29][0eee9a95][84b3e9fd][c4e80486][1fef7838][26696e49]
+    + More merges [6e24ad57][21655061][6fff0c03][a830b15c][82405159][7a0bfd4f][93d3b3f6][b58b3b91][9b214033][7d8cba1c][d6985fd6][669a3b9f][db5214c5][aba44e23][20e74837][4357739a][3f610d16][357e1c49][4eb4c0c7][152d3c5b][9b0432d8][c112ac12][f66c238f][9b183ccd][d1f9d284][9457aeeb][1d526835][8abd2aaf][bc45af3b][f1bcf98c][22702ea3][38aa128c][ad51a3a2][678372e0][a7302f0a][040354f5][15d9c937][ef9d1354][0fbf92ca][1463ce02][2a5b642d][ac707d2a][d1c1afd5][6051e129][7a8bb0be][aa43bd55][d549e7e7][71646ead][bba92c02][db7af3e7][e5142619][10ded7c9][2b52e0f5][636888c6][f98045b2][3f699e26][9ea523dd][84b8b9b9][8e8868a2][7a8c5ebe][f53c8288][497c9e07][0455f42e][c757ada6][0f3c59c7][a222a7a2][34519db5][6b2739a8][480271eb][66e0561f][7cf2481d][59e683f6][fce96423][b6bbc364][ef2ee791][827aa6ee][7dede2d3][2bc3ac4b][7e5bd319][ebf5ff1f][6960e7d6][d00674b3][168c9c2f][d420f300][8ea57163][c70b0d77][186dc027][6a1f6818][df657a35][bfaec974][29f1b803][9e75874b][db849a65][2058cfbb][b45d99d4][cfc0f46c][afbe64a4][4b2a45ff]
     + NQP bumps [50cf6779][7466d3fa][dcf8c16d][960e3b26][b0c2a117]
+    + Removed extra spaces before signatures [f5e40b2f]
+    + Intermidate results, hit multi-dispatch proto choosing bug [e297418e]
+    + Intermidiate commit [b959ec9b]
+    + Got working model for the new subset behavior [09242aa7]
+    + Remove debug leftovers [631a5e98]
+    + Activate nominalization for 6.e [bc093fab]
+    + Nearly final implementation for 6.e [995c6424]
+    + Clean up [51f2f13b]
+    + Intermediate state commit [f753efe1]
