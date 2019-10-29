@@ -27,7 +27,7 @@ New in 2019.10:
     + Pod: allow empty config value [7c3b2572]
     + Skip consume-all-chars in BYTE_SUPPLY_DECODER after exceptions [91624312]
     + Various improvements to produced messages [fd9b826f]
-+ Actually handle passing :every(Inf) to ThreadPoolScheduler.cue properly [74f2d3f4]
+    + Actually handle passing :every(Inf) to ThreadPoolScheduler.cue properly [74f2d3f4]
     + …
   + Changes:
     + [6.e] Pseudo-packages now return `Failure` for a missing symbol (was `Nil`) [56af07bf] [dbc871c0]
@@ -38,8 +38,6 @@ New in 2019.10:
     + [6.e] `SETTING::` pseudo-package includes all symbols from all available `CORE`s [56af07bf] [dbc871c0]
     + [6.e] `UNIT::` pseudo-package includes all lexicals visible at unit level [56af07bf] [dbc871c0]
     + [6.e] Symbol binding is now possible for all pseudo-packages [56af07bf] [dbc871c0]
-    + Individual language-release `CORE`s are now accessible via `CORE::v6<rev>` namespaces. [6a885908]
-    + Added `nqp::p6client*` family of ops for finding first Perl 6 caller from different package and determining its language version. [86525a3b]
     + Individual language-release `CORE`s are now accessible via `CORE::v6<rev>` namespaces. [6a885908]
     + Added `nqp::p6client*` family of ops for finding first Perl 6 caller from different package and determining its language version. [86525a3b]
     + Add gb2312 to the encoding lists [a95cb03b]
