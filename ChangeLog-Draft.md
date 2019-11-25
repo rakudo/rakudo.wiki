@@ -1,87 +1,101 @@
-**⚠ TODO rephrase, finalize**
+**⚠ TODO finalize**
 
-New in 2019.10:
+New in 2019.11:
   + SPECIAL NOTES:
     + …
   + Fixes:
-    + Fixed loading of `CORE`s allowing for defining new symbols for new language releases [56af07bf] [dbc871c0]
-    + `die` and `fail` now use $! from the calling lexical scope if called without arguments [56af07bf] [dbc871c0]
-    + Fixed a bug in `require` with incorrect installation of imported submodules [56af07bf] [dbc871c0]
-    + Fix passing of formatter in operations on `Date` objects [971d4bf6]
-    + Fix for #2166 [58c2d649]
-    + Fix for rakudo/rakudo#2178 [da65fb5b]
+    + Fixed loading of `CORE`s allowing for defining new symbols for
+        new language releases [56af07bf][dbc871c0]
+    + `die` and `fail` now use `$!` from the calling lexical scope if
+        called without arguments [56af07bf][dbc871c0]
+    + Fixed a bug in `require` with incorrect installation of imported
+        submodules [56af07bf][dbc871c0]
+    + Fixed passing of formatter in operations on `Date` objects [971d4bf6]
+    + Fixed `:D` check when used with `where` [58c2d649]
+    + Fixed `.wrap` when used with `callsame`/`nextsame`/etc. [da65fb5b]
     + Fixed a bug when a wrapped method is called first [2e915d74]
-    + Make socket family handling portable [16607d3f][17f66039][39b04dc9][7e106265][d7d8d37e]
-    + Fix for R#3035 [eb88e64e][fcf1f761][a46c414f]
-    + Propagate laziness in KeyValue/Pair Iterators [abbd1285]
-    + Fix "Missing serialize REPR function for REPR NativeRef (StrLexRef)" [f13ac2c0]
-    + Clear signature before parsing block [7cab810b]
-    + Fix (or greatly reduce chance of) segfault when using meta ops in threaded code [60cfbb39]
-    + Keep containers in Maps [2ee82afe][42d6e0bc][cb1fbf66]
-    + Make sure Date.new-from-daycount takes right candidate [ac11774d]
-    + set -municode when building the runner on MinGW  ??? [ebe385b7]
-    + Pod: allow empty config value [7c3b2572]
-    + Skip consume-all-chars in BYTE_SUPPLY_DECODER after exceptions [91624312]
-    + Various improvements to produced messages [fd9b826f]
-    + Actually handle passing :every(Inf) to ThreadPoolScheduler.cue properly [74f2d3f4]
+    + Make socket family handling portable [16607d3f][17f66039]
+        [39b04dc9][7e106265][d7d8d37e]
+    + Fixed the signature of `signal` [eb88e64e][fcf1f761][a46c414f]
+    + Fixed laziness propagation in KeyValue/Pair iterators [abbd1285]
+    + Fixed outer signatures getting into string interpolation [7cab810b]
+    + Fixed segfault when using meta ops in threaded code [60cfbb39]
+    + Fixed Maps to keep containers [2ee82afe][42d6e0bc][cb1fbf66]
+    + Made sure `Date.new-from-daycount` takes right candidate [ac11774d]
+    + Fixed RakuDoc parser to allow empty config values [7c3b2572]
+    + Fixed handling of `:every(Inf)` in `ThreadPoolScheduler.cue` [74f2d3f4]
     + Fixed Proc to return Failure with non-zero signals [89fc9f35][6b42d314]
     + Made sure that Backtrace.list lists all the frames [559c24f0]
-    + Make the Buf.write-* methods return self [dae981e8]
-    + Allow type objects on Buf.write-int/num/bits [43b5e768][18ff9052]
+    + Made the `Buf.write-*` methods return self [dae981e8]
+    + Allowed type objects on `Buf.write-int/num/bits` [43b5e768][18ff9052]
     + Fixed exception propagation with race inside race [9d1505d1]
-    + Throw if keep/break is invoked on a vow more than once [c7ec96aa][0f31d353][5aa998f1][f32b86a9][b8f92d25]
+    + Made sure that doing keep/break on a vow more than once throws
+        [c7ec96aa][0f31d353][5aa998f1][f32b86a9][b8f92d25]
+    + Various improvements to produced messages [fd9b826f]
   + Changes:
-    + [6.e] Pseudo-packages now return `Failure` for a missing symbol (was `Nil`) [56af07bf] [dbc871c0]
-    + `EVAL` doesn't wrap evaluated code into own `CORE` context but shares the one used by the calling scope. It also means that `use v6.X` statement is not effective inside `EVAL`s anymore [56af07bf] [dbc871c0]
-    + [6.e] Grammar now returns Failure when failing to parse [daebcd26][4cdd2d10][d46a9084]
+    + [6.e] Pseudo-packages now return `Failure` for a missing
+        symbol (was `Nil`) [56af07bf][dbc871c0]
+    + `EVAL` doesn't wrap evaluated code into own `CORE` context but
+        shares the one used by the calling scope. It also means that
+        `use v6.X` statement is not effective inside `EVAL`s anymore
+        [56af07bf][dbc871c0]
+    + [6.e] Grammar now returns Failure when failing to parse [daebcd26]
+        [4cdd2d10][d46a9084]
   + Additions:
-    + [6.e] `LEXICAL::` pseudo-package includes all symbols visible in the lexical scope, including dynamic symbols from caller chain [56af07bf] [dbc871c0]
-    + [6.e] `SETTING::` pseudo-package includes all symbols from all available `CORE`s [56af07bf] [dbc871c0]
-    + [6.e] `UNIT::` pseudo-package includes all lexicals visible at unit level [56af07bf] [dbc871c0]
-    + [6.e] Symbol binding is now possible for all pseudo-packages [56af07bf] [dbc871c0]
-    + Individual language-release `CORE`s are now accessible via `CORE::v6<rev>` namespaces. [6a885908]
-    + Added `nqp::p6client*` family of ops for finding first Perl 6 caller from different package and determining its language version. [86525a3b]
-    + Add GB2312 and GB18030 encodings [a95cb03b][4cee2c36]
+    + [6.e] `LEXICAL::` pseudo-package includes all symbols visible in
+        the lexical scope, including dynamic symbols from caller
+        chain [56af07bf][dbc871c0]
+    + [6.e] `SETTING::` pseudo-package includes all symbols from all
+        available `CORE`s [56af07bf] [dbc871c0]
+    + [6.e] `UNIT::` pseudo-package includes all lexicals visible at
+        unit level [56af07bf] [dbc871c0]
+    + [6.e] Symbol binding is now possible for all
+        pseudo-packages [56af07bf][dbc871c0]
+    + Individual language-release `CORE`s are now accessible
+        via `CORE::v6<rev>` namespaces. [6a885908]
+    + Added `nqp::p6client*` family of ops for finding first Raku
+        caller from different package and determining its language
+        version [86525a3b]
+    + Added GB2312 and GB18030 encodings [a95cb03b][4cee2c36]
     + Added support for Unicode v12.1 [f5ef0b3c][7056a25a]
-  + Removals:
-    + …
   + Build system:
     + Added `raku` and `rakudo` executables [5090206d][ab0a6d61]
     + Added `--rakudo-home` alias to `--perl6-home` [dfeb7126]
+    + Added `--nqp-home` and `--perl6-home` configure options to set custom home dirs [e16e61a8]
     + Added `RAKU_HOME` environment variable [dfeb7126]
     + Added support for `.rakumod` extension [daa16b9c]
     + Added `--silent-build` option [f9ee6043]
+    + Fixed libffi include issue [98e0bb68]
     + Fixed errors when building from a release archive [78c05c12]
     + Fixed installation to `/usr` [1e0220ff]
     + Fixed build in folders with spaces [93669907][f1170895][0365662e][f7f9b1fc][ceb457e1][12d9e34a][abc072cd]
-    + Set up process for binary releases [34273916][1c764404][f7b4d71f]
-    + Add `--nqp-home` and `--perl6-home` configure options to set custom home dirs [e16e61a8]
-    + Remove `--libdir` configure option [cdd57cd0]
-    + Don't create folders outside the build directory during the build [cbd1dc27]
+    + Created a process for making binary releases [34273916][1c764404][f7b4d71f]
+    + Removed `--libdir` configure option [cdd57cd0]
+    + Fixed the build to not create folders outside the build directory [cbd1dc27]
     + Minor build system fixes [165f3fbf][3d5c5517][579ac66e][d487cd85][c2808b32][cfb0a267]
     + General build system cleanup [90de22f8][983c3985][4ce5b7c5][ff9272b1][608c6cdc][9fefa336]
-    + Fixed libffi include issue [98e0bb68]
-
   + Efficiency:
-    + NativeCall: no need to create lots of Int/Num to "CArray.allocate" [f44c14c3]
-    + NativeCall: turns out CArray nulls itself out when resizing [82fc4e57]
-    + Don't recompile a dependency if another process did it for us [23cfe1c6]
-    + Many small internal optimizations [af108863][01b86fa8][c7056f20][0dd6573a][207b825e][e424248a][57f4a4c9][19e075ff][c3926928][44a6a0de][696eea2d][1d4c21d0][6f5232f4][3697325c].6297b0e4][519cfdeb][25abfe2b][1e2b0ec5]
-    + …
+    + Made sure dependencies are not recompiled if another process
+        already did it [23cfe1c6]
+    + Many small internal optimizations [af108863][01b86fa8][c7056f20]
+        [0dd6573a][207b825e][e424248a][57f4a4c9][19e075ff][c3926928]
+        [44a6a0de][696eea2d][1d4c21d0][6f5232f4][3697325c].6297b0e4]
+        [519cfdeb][25abfe2b][1e2b0ec5][f44c14c3][82fc4e57]
   + Internal:
-    + Reduce .moarvm size by replacing `die X::Foo.new` by `X::Foo.new.throw` [6d8f4050][88dfe55c]
-    + Add `Sprintf.pm6` stub for development convenience [4bd25bf5]
-    + Bump NQP for default-int [290cd792][5876d38a][62e2555e][1e4d3ac4][cf6f6d92]
+    + Reduced `.moarvm` size by replacing `die X::Foo.new` by
+        `X::Foo.new.throw` [6d8f4050][88dfe55c]
+    + Added `Sprintf.pm6` stub for development convenience [4bd25bf5]
+    + Default NQP vars and ops to int instead of num [290cd792][5876d38a][62e2555e][1e4d3ac4][cf6f6d92]
     + Optimizer: Don't use Int*Ref in first arg of if/unless/while/until [84ee0c8c]
     + Show stagestats for dependent precompilation [238f8e57]
-    + flush stderr in stagestats report [960e5b4a]
+    + Flush stderr in stagestats report [960e5b4a]
     + Added `nqp::p6getlexclient` op and `$*OPTIMIZER-SYMBOLS` [cbce0edd][f8768ae5]
     + Added more tests for symbols in CORE and SETTING [5cd45f91][53bb28d0]
     + Fixed inconsistent state of NativeCall subs after repossession [573f6a2f]
     + Fixed native subs declared in BEGIN blocks and role bodies [e45bb341]
     + Fixed optimizer interfering with some native subs [d662912e]
     + Fixed leaking an open file handle when re-precompiling [2dd570de]
-    + …
+    + Fixed BYTE_SUPPLY_DECODER breaking after exceptions [91624312]
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
@@ -300,3 +314,5 @@ New in 2019.10:
     + Fix debug message for initial timer worker thread [c745d6b1]
     + Preserve compiler version in EVALs [0eea939f]
     + [NQP Bump] Brings 2 commits [7b1977ec]
+    + Fixed "Missing serialize REPR function for REPR NativeRef (StrLexRef)" [f13ac2c0]
+    + set -municode when building the runner on MinGW  ??? [ebe385b7]
