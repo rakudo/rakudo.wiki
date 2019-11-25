@@ -1,15 +1,15 @@
-**⚠ TODO finalize**
+**⚠ TODO rephrase, finalize**
 
-New in 2019.11:
+New in 2019.10:
   + SPECIAL NOTES:
     + …
   + Fixes:
     + Fixed loading of `CORE`s allowing for defining new symbols for
-        new language releases [56af07bf][dbc871c0]
+        new language releases [56af07bf]
     + `die` and `fail` now use `$!` from the calling lexical scope if
-        called without arguments [56af07bf][dbc871c0]
+        called without arguments [56af07bf]
     + Fixed a bug in `require` with incorrect installation of imported
-        submodules [56af07bf][dbc871c0]
+        submodules [56af07bf]
     + Fixed passing of formatter in operations on `Date` objects [971d4bf6]
     + Fixed `:D` check when used with `where` [58c2d649]
     + Fixed `.wrap` when used with `callsame`/`nextsame`/etc. [da65fb5b]
@@ -34,23 +34,23 @@ New in 2019.11:
     + Various improvements to produced messages [fd9b826f]
   + Changes:
     + [6.e] Pseudo-packages now return `Failure` for a missing
-        symbol (was `Nil`) [56af07bf][dbc871c0]
+        symbol (was `Nil`) [56af07bf]
     + `EVAL` doesn't wrap evaluated code into own `CORE` context but
         shares the one used by the calling scope. It also means that
         `use v6.X` statement is not effective inside `EVAL`s anymore
-        [56af07bf][dbc871c0]
+        [56af07bf]
     + [6.e] Grammar now returns Failure when failing to parse [daebcd26]
         [4cdd2d10][d46a9084]
   + Additions:
     + [6.e] `LEXICAL::` pseudo-package includes all symbols visible in
         the lexical scope, including dynamic symbols from caller
-        chain [56af07bf][dbc871c0]
+        chain [56af07bf]
     + [6.e] `SETTING::` pseudo-package includes all symbols from all
-        available `CORE`s [56af07bf] [dbc871c0]
+        available `CORE`s [56af07bf]
     + [6.e] `UNIT::` pseudo-package includes all lexicals visible at
-        unit level [56af07bf] [dbc871c0]
+        unit level [56af07bf]
     + [6.e] Symbol binding is now possible for all
-        pseudo-packages [56af07bf][dbc871c0]
+        pseudo-packages [56af07bf]
     + Individual language-release `CORE`s are now accessible
         via `CORE::v6<rev>` namespaces. [6a885908]
     + Added `nqp::p6client*` family of ops for finding first Raku
