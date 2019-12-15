@@ -2,8 +2,13 @@
 
 New in 2019.12:
 
-  + SPECIAL NOTES:
-    + …
+This release features... (5-10 line highlights text, add a sentence or two for every larger change)
+
+SPECIAL NOTES:
+  + …
+
+Detailed list of individual changes:
+
   + Security:
     + …
   + Deprecations:
