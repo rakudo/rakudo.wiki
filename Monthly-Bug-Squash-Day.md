@@ -15,7 +15,7 @@ Every first Saturday of a month is a Bug Squash Day 🐞🔨 (a.k.a. Community B
 | ~2019-10-19~ | **testneeded**<br>([tickets](https://github.com/rakudo/rakudo/issues?q=is%3Aissue+is%3Aopen+label%3A%22tests+needed%22))<br>[perl6/roast](https://github.com/perl6/roast)<br>[rakudo/rakudo](https://github.com/rakudo/rakudo) | [**How to contribute**](https://github.com/rakudo/rakudo/wiki/TestNeeded-SQUASHathon-page), [CONTRIBUTING.md](https://github.com/perl6/roast/blob/master/CONTRIBUTING.md)<br>[CONTRIBUTING.md](https://github.com/rakudo/rakudo/blob/master/CONTRIBUTING.md) | 62 tickets | [Stats](https://gist.github.com/f86198c3246873cc24cfb8c9d6fd915a)<br>Winner:<br>[@Altai-man](https://github.com/Altai-man)<br>(with 7 pull requests!)|
 | ~2019-11-01~ | No squashathon this month, take care of yourself! | ♥ | | |
 | ~2019-12-07~ | [Raku FAQ](https://docs.raku.org/language/faq) | [GUIDE](https://github.com/Raku/doc/issues/3109) | N/A | [Stats](https://gist.github.com/d6b72dbdd238498307fce9e77d01d752)<br>Winner:<br>[@MasterDuke17](https://github.com/MasterDuke17) |
-| ~2020-01-04~ | No squashathon this month. Happy New Year! | 🎉 | | |
+| ~2020-01-01~ | No squashathon this month. Happy New Year! | 🎉 | | |
 | 🍕🍕🍕🍕🍕<br>**2020-02-02**<br>🍕🍕🍕🍕🍕 | [old-issue-tracker](https://github.com/perl6/old-issue-tracker) | | | |
 
 *ᵃ – (optimistic) the number of commits can be over-estimated due to branch synchronizations*<br>
