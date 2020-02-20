@@ -45,7 +45,7 @@ Detailed list of individual changes:
     + Simplify exception throwing in bootstrap [d18c69b2]
     + Make `Str.comb(Regex)` about 1.8x as fast [9e8adb65][4df7472d]
     + Make `Str.split(Regex)` about 15% faster [931f5ae0][ba2c58a3]
-    + Make `Supply.unique` a few percent faster [32bd4ed83]
+    + Make `Supply.unique` a few percent faster [32bd4ed8]
     + Make internal `Match` stringification a few percent faster [495ddcc1]
     + Make various aspects of `Date` and `DateTime` faster [076ef98b][ced67b83][b086a9f2][99b67a4b][e979f173][af8cca77][65d0422b][b19c4eec][fa7d3bf7][16962c84][c0e8091e][0286904b]
     + Make `Date.new(Str)` about 9.8x as fast [0408d6e4][497afdad]
@@ -65,7 +65,7 @@ Detailed list of individual changes:
   + Internal:
     + Simplify leap date updating logic [25c84b3a][bdb00749]
     + Removed perlcritic config file [5ac792ac]
-    + Add support for `use BUILDPLAN class` [8fdce75]
+    + Add support for `use BUILDPLAN class` [8fdce756]
     + Add support for nqp arrays to `dd` [255318ec]
     + Correctly set up values for `$*DISTRO` initialization [22d5ffc3]
     + Change file extensions to Raku format [61821ffa][8c242d5e][582c14a8][5e9d98c2][ea1cb407][3b8104ec][4677f741][ac652c0e][e5723208][deac4407][7b679604][416fd513][ca99c7ca][54375179][82ea3292][4ec31e2c]
