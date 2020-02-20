@@ -38,6 +38,9 @@ Detailed list of individual changes:
     + Add `:i(ignorecase)` and `:m(ignoremark)` support to `index`, `starts-with`, `ends-with`, `contains`, `substr-eq`, `indices` [b19c4eec][49aaa6ff][60b0d86a][84987742][0b2236a1][d91c773a][2e3c091c][46ef7f48][9f710029][19576d6c][90fc61bb][ec13c3d0][ea44c194][327c74a6][73c5a25e][d49a418e][5a716a39][7cb04813][0761a882][b140d7a9][c2e608b2][a6acfd0a][aefc851b][597288be][b32048df]
     + The `IterationBuffer` class now has a `Seq` method [c87f5df9]
     + The `Compiler` class now has a `backend` method [61b416ed]
+    + The `Match` class now has a `replace-with` method [b43c839a][1ac3c5c0][7f3e852f][cd4ab4f3][930e5182]
+[dfb563af][488feafc][b4e00120]
+    + `Cool.subst` doesn't need a replacement string anymore [dfb563af]
     + …
   + Removals:
     + …
