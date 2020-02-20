@@ -24,7 +24,10 @@ Detailed list of individual changes:
     + Restore exact stringification behaviour of `index`, `indices`, `contains` on `List` [21762929]
     + Improve invalid TypeSmiley error message [246f20db]
     + Assume 1 core is always available in case `nqp::cpucores` fails [1a7f16bc]
-    + `Lock.protect` now allows return of a container [b90bebae] 
+    + `Lock.protect` now allows return of a container [b90bebae]
+    + Fix `Parameter.raku`'s handling of default values [21b80974][2aa4d095]
+    + Work around spurious error in `Lock::Async` that crashes MoarVM [d18d6e9a][28541444]
+    + Fix handle leak when chaining `Proc::Async` [cdbd60c1]
     + …
   + Additions:
     + Make an improperly typed default for an attribute a compile time error [d8e859d0][05b5f81b][a8bb85a0][b6fa5f5d][13c9da97][4c0761a5][c592b80e]
@@ -32,7 +35,7 @@ Detailed list of individual changes:
     + Added `BagHash.add` and `BagHash.remove` methods [c1b8ff60]
     + Added `Version.Version` null-coercion, so that `Version` objects can coerce themselves [4b64338a]
     + `Str.contains` now also can take a `Regex` [c3c5dae1]
-    + Add `:i(ignorecase)` and `:m(ignoremark)` support to `index`, `starts-with`, `ends-with`, `contains`, `substr-eq`, `indices` [b19c4eec][49aaa6ff][60b0d86a][84987742][0b2236a1][d91c773a][2e3c091c][46ef7f48][9f710029][19576d6c][90fc61bb][ec13c3d0][ea44c194][327c74a6][73c5a25e][d49a418e][5a716a39][7cb04813][0761a882][b140d7a9][c2e608b2][a6acfd0a][aefc851b]
+    + Add `:i(ignorecase)` and `:m(ignoremark)` support to `index`, `starts-with`, `ends-with`, `contains`, `substr-eq`, `indices` [b19c4eec][49aaa6ff][60b0d86a][84987742][0b2236a1][d91c773a][2e3c091c][46ef7f48][9f710029][19576d6c][90fc61bb][ec13c3d0][ea44c194][327c74a6][73c5a25e][d49a418e][5a716a39][7cb04813][0761a882][b140d7a9][c2e608b2][a6acfd0a][aefc851b][597288be][b32048df]
     + The `IterationBuffer` class now has a `Seq` method [c87f5df9]
     + The `Compiler` class now has a `backend` method [61b416ed]
     + …
@@ -73,6 +76,7 @@ Detailed list of individual changes:
     + Tests added [21320191][ffabf8d5]
     + Remove unused `nqp::p6decodelocaltime`, NQP already has `nqp::decodelocaltime` [e2ba546f][663c427e]
     + Rename the `Junction` `$!storage` attribute to `$!eigenstates` [1a6f83c6][911cac4e]
+    + Simplify fetching of the kept `Promise` sentinel in `Lock::Async` [e81e5162]
     + …
 
 <br><br><br><br><br><br>
