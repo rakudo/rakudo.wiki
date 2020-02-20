@@ -41,6 +41,7 @@ Detailed list of individual changes:
     + The `Match` class now has a `replace-with` method [b43c839a][1ac3c5c0][7f3e852f][cd4ab4f3][930e5182]
 [dfb563af][488feafc][b4e00120]
     + `Cool.subst` doesn't need a replacement string anymore [dfb563af]
+    + `Supply.first` now also works without a matcher [57dbc358]
     + …
   + Removals:
     + …
@@ -67,6 +68,7 @@ Detailed list of individual changes:
     + Make creation of a `Junction` about 3.5x as fast [470f7fd0]
     + Make `Junction.defined` between 15% and 40% faster [7a561d63][423d9ad8][6844be9d]
     + `Hash.DELETE-KEY` does one less hash lookup [9217b1c7]
+    + Make various aspects of `Proc::Async` faster [0c5a7075][ca49dcbd][1db41618][356bf3f7][05916efa]
     + …
   + Internal:
     + Simplify leap date updating logic [25c84b3a][bdb00749]
