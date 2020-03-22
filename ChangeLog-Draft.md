@@ -78,6 +78,7 @@ Detailed list of individual changes:
     + Correctly set up values for `$*DISTRO` initialization [22d5ffc3]
     + Change file extensions to Raku format [61821ffa][8c242d5e][582c14a8][5e9d98c2][ea1cb407][3b8104ec][4677f741][ac652c0e][e5723208][deac4407][7b679604][416fd513][ca99c7ca][54375179][82ea3292][4ec31e2c]
     + Other internal changes related to Perl 6 -> Raku migration [10e5390b][8fd7172c][af292586][81014e78][925e73df][dd7b4ce5]
+    + Implement use of environment variable RAKULIB to replace deprecated PERL6LIB []
     + Tests added [21320191][ffabf8d5]
     + Remove unused `nqp::p6decodelocaltime`, NQP already has `nqp::decodelocaltime` [e2ba546f][663c427e]
     + Rename the `Junction` `$!storage` attribute to `$!eigenstates` [1a6f83c6][911cac4e]
