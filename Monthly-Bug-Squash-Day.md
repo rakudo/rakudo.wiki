@@ -18,7 +18,7 @@ Every first Saturday of a month is a Bug Squash Day 🐞🔨 (a.k.a. Community B
 | ~2020-01-01~ | No squashathon this month. Happy New Year! | 🎉 | | |
 | ~2020-02-08~ | [old-issue-tracker](https://github.com/Raku/old-issue-tracker) | [README](https://github.com/Raku/old-issue-tracker/blob/master/README.md) | 1272 tickets | [updated tickets](https://gist.github.com/a60322ff73b1faac22ed64b6c0478b68)<br>[log and stats](https://gist.github.com/484c4b653cbd93624058405cdaf78723) |
 | 🍕🍕🍕🍕🍕<br>**2020-03-01**<br>🍕🍕🍕🍕🍕 | No squashathon this month. Just go and have fun! | 🥳 | | |
-| 🍕🍕🍕🍕🍕<br>**2020-04-01**<br>🍕🍕🍕🍕🍕 | No squashathon this month. Stay home and be safe! | ♥ | | |
+| 🍕🍕🍕🍕🍕<br>**2020-04-01**<br>🍕🍕🍕🍕🍕 | No squashathon this month. Stay home and take care! | ♥ | | |
 
 *ᵃ – (optimistic) the number of commits can be over-estimated due to branch synchronizations*<br>
 *ᵇ – (pessimistic) only shows the number of people who interacted with one of the tracked repos on GitHub; interactions with [RT](https://rt.perl.org/) are not included*<br>
