@@ -21,10 +21,15 @@ Detailed list of individual changes:
     + Make format of all `QuantHash`'s classes `.gist` uniform [cf01f7a2]
     + `Method` objects that don't have `*%_` in their signature, `.gist` ok [ac5f353a]
     + Fix `DateTime` default stringification when the second is 0 [95de7859]
-    + Make `Blob/Buf.list` non-lazy so they can be used in hypers [6d146b56]
-    + Hide unnecessary implementation detail [aed658d6][b639221d][86bc3b3d][75f34c52][
+    + Make `Blob/Buf.list` non-lazy so they can be used in hypers [6d146b56][291aa580]
+    + Remove unnecessary parentheses from `Pair.raku` [35a827af]
+    + `IO::CatHandle.slurp` did not accept `:bin` parameter [42c4c3fc]
+    + Fixed some cases where `IO::Handle.slurp` was used without `:close` [efab398e]
+    + Remove undocumented `Seq.new-consumed` [0f97a7f5]
+    + Move implementation detail to internals [aed658d6][b639221d][86bc3b3d][75f34c52][d3385e73][73c7ded2][9429728c][509a7f6e][439b8609]
     + …
   + Additions:
+    + Added `docs/IN-MEMORIAM.md` to commemorate departed contributors [9b6d89b1][f9f3b662][170add26]
     + Implement use of environment variable RAKULIB to replace deprecated PERL6LIB [88f04b6]
     + Show timing information when installing core modules in build process [58e61356]
     + Added multiple needles feature to `Str.index` [4cec44a3]
@@ -33,19 +38,24 @@ Detailed list of individual changes:
     + `Str` now has `.Date` and `DateTime` coercers [d95d218f]
     + `Date.yyyy-mm-dd` now takes a separator parameter, defaulting to `-` [3017cfea]
     + Added `Date.dd-mm-yyyy` and `Date.mm-dd-yyyy` methods [70ac9b72]
+    + `IterationBuffer` now has a `.Slip` method for easier iteration [d68fe5eb]
+    + Add `is implementation-detail` trait and hide exposed internals with it [12a33637][09c1b05a][2ae9fdf0][20c978e6][78371bb0][1d57d17d][0c36feb0]
     + …
   + Removals:
     + …
   + Build system:
     + …
   + Efficiency:
-    + CompUnit::* optimizations: [1dbb227c][0249f23e][28bd4247][b4cdccc1][cb7be78c][638c8955][c9d9a096][83fed554][2cc509c0][f1cdfb18][9d1b3f63][db6d2306][7c9951cc][83ddbaba][196db682][551c157f][07643d37][e56eddd8][20d3713c][b4d32c97][8ac2eecc][4e3e937b][6c7ffbdb][17c45d89][89503809][747a35ba][dedb7444][cbd75f72][81ac37f8][f54ad732][fae4d45d][d55146bd][e33fe878][b712789e][e756e622][199888ab][95e8906c][5271d122][f48b80c3][954e545c][ef2d7d84][778ce379][1a0cc947][11b186c8][dec40dc4][d38d76d5][f31bd5ba][e1af7407][33fc8950][a62da301][0736bf7d][437f9f46][6e95e1b0][6723d3ad][24fd100d][b3f7ad2f][c29a2bf0][b07224f6][7de42d4b][7b5e1434][68cadd79][f980898f][bec2ac4c][d66068c1][31197cd3][2899d737][d4231b1f][c2a1ee95][6d3f1c12][dceef85f][859d8f04][5ea1c346][2a58eb39][3d6e8d6d]
     + Simplify "previous setting" logic [9f4a0f1c]
     + Make creation of `Failure` objects faster [79ca396e]
     + Make default `DateTime` stringification about 12% faster [0e872356][d95141ed]
     + Make all `IO::Path` filetest methods a few percent faster [76c20d28][355b520b][bd9d7c1c]
     + Make `IO::Path.mode` about 14x as fast [a093b7fa]
     + Make `Date.yyyy-mm-dd` about 250x as fast [3017cfea][f9ecf6e8]
+    + Make accessing native shaped arrays about 15x faster [80f2aebf]
+    + Make `Seq.Numeric` and `Seq.Int` slightly faster [b7b9358f]
+    + `...` (SEQUENCE) optimizations: [fc8c8281][935ee309][08545a33][d2ed7faa][fbf54e17][0fba27d7][8fe30b9c][58fa99b2][cf6177ef][75c6ac34][500dc662][9286def3][13559242]
+    + CompUnit::* optimizations: [1dbb227c][0249f23e][28bd4247][b4cdccc1][cb7be78c][638c8955][c9d9a096][83fed554][2cc509c0][f1cdfb18][9d1b3f63][db6d2306][7c9951cc][83ddbaba][196db682][551c157f][07643d37][e56eddd8][20d3713c][b4d32c97][8ac2eecc][4e3e937b][6c7ffbdb][17c45d89][89503809][747a35ba][dedb7444][cbd75f72][81ac37f8][f54ad732][fae4d45d][d55146bd][e33fe878][b712789e][e756e622][199888ab][95e8906c][5271d122][f48b80c3][954e545c][ef2d7d84][778ce379][1a0cc947][11b186c8][dec40dc4][d38d76d5][f31bd5ba][e1af7407][33fc8950][a62da301][0736bf7d][437f9f46][6e95e1b0][6723d3ad][24fd100d][b3f7ad2f][c29a2bf0][b07224f6][7de42d4b][7b5e1434][68cadd79][f980898f][bec2ac4c][d66068c1][31197cd3][2899d737][d4231b1f][c2a1ee95][6d3f1c12][dceef85f][859d8f04][5ea1c346][2a58eb39][3d6e8d6d][ea4bdf94][38a0eb82]
     + …
   + Internal:
     + …
@@ -53,5 +63,5 @@ Detailed list of individual changes:
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
     + Minor: [1d11885a]
-    + Bumps: [4f63764c][979d384a][a47372a1][35ac7c49][8f015aa0][a4680db1][a5017544]
+    + Bumps: [4f63764c][979d384a][a47372a1][35ac7c49][8f015aa0][a4680db1][a5017544][9ebbad30][e8e2d3c8][82b32498][35488134]
     + Merge Commits: [7afd05a2][efdb3de2][357cae86][66b78ccb][b6851c3e][d43261de][9087cc83][59780bd6][830e0820][1de9b294][e49a85ec][5d8123a2][1fad174c][8ae2106f]
