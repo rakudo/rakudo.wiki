@@ -25,8 +25,6 @@ Detailed list of individual changes:
     + Remove unnecessary parentheses from `Pair.raku` [35a827af]
     + `IO::CatHandle.slurp` did not accept `:bin` parameter [42c4c3fc]
     + Fixed some cases where `IO::Handle.slurp` was used without `:close` [efab398e]
-    + Remove undocumented `Seq.new-consumed` [0f97a7f5]
-    + Move implementation detail to internals [aed658d6][b639221d][86bc3b3d][75f34c52][d3385e73][73c7ded2][9429728c][509a7f6e][439b8609]
     + …
   + Additions:
     + Added `docs/IN-MEMORIAM.md` to commemorate departed contributors [9b6d89b1][f9f3b662][170add26]
@@ -42,6 +40,8 @@ Detailed list of individual changes:
     + Add `is implementation-detail` trait and hide exposed internals with it [12a33637][09c1b05a][2ae9fdf0][20c978e6][78371bb0][1d57d17d][0c36feb0]
     + …
   + Removals:
+    + Remove undocumented `Seq.new-consumed` [0f97a7f5]
+    + Move implementation detail to internals [aed658d6][b639221d][86bc3b3d][75f34c52][d3385e73][73c7ded2][9429728c][509a7f6e][439b8609]
     + …
   + Build system:
     + …
