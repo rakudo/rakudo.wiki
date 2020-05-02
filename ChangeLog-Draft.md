@@ -28,7 +28,7 @@ Detailed list of individual changes:
     + …
   + Additions:
     + Added `docs/IN-MEMORIAM.md` to commemorate departed contributors [9b6d89b1][f9f3b662][170add26]
-    + Implement use of environment variable RAKULIB to replace deprecated PERL6LIB [88f04b6]
+    + Implement use of environment variable RAKULIB to replace deprecated PERL6LIB [88f04b63]
     + Show timing information when installing core modules in build process [58e61356]
     + Add multiple needles feature to `Str.index/rindex` [4cec44a3][cf02c2e9]
     + `dd` can now also handle `BOOTContext` objects [8b70bfb8]
@@ -62,5 +62,6 @@ Detailed list of individual changes:
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
     + Minor: [1d11885a]
-    + Bumps: [4f63764c][979d384a][a47372a1][35ac7c49][8f015aa0][a4680db1][a5017544][9ebbad30][e8e2d3c8][82b32498][35488134]
-    + Merge Commits: [7afd05a2][efdb3de2][357cae86][66b78ccb][b6851c3e][d43261de][9087cc83][59780bd6][830e0820][1de9b294][e49a85ec][5d8123a2][1fad174c][8ae2106f]
+    + Bumps: [4f63764c][979d384a][a47372a1][35ac7c49][8f015aa0][a4680db1][a5017544][9ebbad30][e8e2d3c8][82b32498][35488134][aaa3fdcc][9d854281][156356ea][478239e6]
+    + Merge Commits: [7afd05a2][efdb3de2][357cae86][66b78ccb][b6851c3e][d43261de][9087cc83][59780bd6][830e0820][1de9b294][e49a85ec][5d8123a2][1fad174c][8ae2106f][135e217f][e0005de7][88f04b63]
+    + Reverts: [6354c915][8dcf652d][89992967][9e494c83][adc61a8f][eb19a3d2][bde8d379][bbc4fff8]
