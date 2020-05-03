@@ -1,6 +1,6 @@
 **⚠ Feel free to edit this page.**
 
-New in 2020.03:
+New in 2020.05:
 
 This release features... (5-10 line highlights text, add a sentence or two for every larger change)
 
@@ -25,10 +25,11 @@ Detailed list of individual changes:
     + Remove unnecessary parentheses from `Pair.raku` [35a827af]
     + `IO::CatHandle.slurp` did not accept `:bin` parameter [42c4c3fc]
     + Fixed some cases where `IO::Handle.slurp` was used without `:close` [efab398e]
+    + `run` routine with `out` named parameter being a `Handle` and `merge` flag enabled now writes both stdout and stderr to the handle [1f838791]
     + …
   + Additions:
     + Added `docs/IN-MEMORIAM.md` to commemorate departed contributors [9b6d89b1][f9f3b662][170add26]
-    + Implement use of environment variable RAKULIB to replace deprecated PERL6LIB [88f04b63]
+    + Implement support of environment variables `RAKULIB` and `RAKUDOLIB` to eventually replace deprecated `PERL6LIB` [b3bb0d38][cc165a05][1fd660a9][00c0dec3][be9bb4b1][30a3186b][e8f7eb56][61124c35][013b47d2]
     + Show timing information when installing core modules in build process [58e61356]
     + Add multiple needles feature to `Str.index/rindex` [4cec44a3][cf02c2e9]
     + `dd` can now also handle `BOOTContext` objects [8b70bfb8]
@@ -45,6 +46,7 @@ Detailed list of individual changes:
   + Build system:
     + …
   + Efficiency:
+    + Speed up compilation of large projects [c9092582][6956c063]
     + Simplify "previous setting" logic [9f4a0f1c]
     + Make creation of `Failure` objects faster [79ca396e]
     + Make default `DateTime` stringification about 12% faster [0e872356][d95141ed]
@@ -54,14 +56,23 @@ Detailed list of individual changes:
     + Make accessing native shaped arrays about 15x faster [80f2aebf]
     + Make `Seq.Numeric` and `Seq.Int` slightly faster [b7b9358f]
     + `...` (SEQUENCE) optimizations: [fc8c8281][935ee309][08545a33][d2ed7faa][fbf54e17][0fba27d7][8fe30b9c][58fa99b2][cf6177ef][75c6ac34][500dc662][9286def3][13559242]
-    + CompUnit::* optimizations: [1dbb227c][0249f23e][28bd4247][b4cdccc1][cb7be78c][638c8955][c9d9a096][83fed554][2cc509c0][f1cdfb18][9d1b3f63][db6d2306][7c9951cc][83ddbaba][196db682][551c157f][07643d37][e56eddd8][20d3713c][b4d32c97][8ac2eecc][4e3e937b][6c7ffbdb][17c45d89][89503809][747a35ba][dedb7444][cbd75f72][81ac37f8][f54ad732][fae4d45d][d55146bd][e33fe878][b712789e][e756e622][199888ab][95e8906c][5271d122][f48b80c3][954e545c][ef2d7d84][778ce379][1a0cc947][11b186c8][dec40dc4][d38d76d5][f31bd5ba][e1af7407][33fc8950][a62da301][0736bf7d][437f9f46][6e95e1b0][6723d3ad][24fd100d][b3f7ad2f][c29a2bf0][b07224f6][7de42d4b][7b5e1434][68cadd79][f980898f][bec2ac4c][d66068c1][31197cd3][2899d737][d4231b1f][c2a1ee95][6d3f1c12][dceef85f][859d8f04][5ea1c346][2a58eb39][3d6e8d6d][ea4bdf94][38a0eb82]
+    + CompUnit::* optimizations: [1dbb227c][0249f23e][28bd4247][b4cdccc1][cb7be78c][638c8955][c9d9a096][83fed554][2cc509c0][f1cdfb18][9d1b3f63][db6d2306][7c9951cc][83ddbaba][196db682][551c157f][07643d37][e56eddd8][20d3713c][b4d32c97][8ac2eecc][4e3e937b][6c7ffbdb][17c45d89][89503809][747a35ba][dedb7444][cbd75f72][81ac37f8][f54ad732][fae4d45d][d55146bd][e33fe878][b712789e][e756e622][199888ab][95e8906c][5271d122][f48b80c3][954e545c][ef2d7d84][778ce379][1a0cc947][11b186c8][dec40dc4][d38d76d5][f31bd5ba][e1af7407][33fc8950][a62da301][0736bf7d][437f9f46][6e95e1b0][6723d3ad][24fd100d][b3f7ad2f][c29a2bf0][b07224f6][7de42d4b][7b5e1434][68cadd79][f980898f][bec2ac4c][d66068c1][31197cd3][2899d737][d4231b1f][c2a1ee95][6d3f1c12][dceef85f][859d8f04][5ea1c346][2a58eb39][3d6e8d6d][ea4bdf94][38a0eb82][2075489e]
+    + Be better at inlining `any` Junction [76923bee]
+    + Optimize symbol lookup at compunit creation time [35832540][75da4cfe]
+    + Numerous small optimizations [014d493a]
     + …
   + Internal:
+    + Fix CircleCI configuration [efba9639][ffcc6198]
+    + Update Appveyor perl requirement on Windows to 5.22 [370956b9]
+    + Be more robust when working with git reference directories that has spaces in path [3ec58489][e6044dfc][2f0dd45e]
+    + Move prebuild archive scripts to scripts folder [e1114208]
+    + Change update-submodules.pl to not use the shell at all [0ae8b4e0]
+    + Fix installation of perl6 aliases [aeb418a5]
     + …
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
-    + Minor: [1d11885a]
+    + Minor: [1d11885a][bf2a542f][26f4a369][3134ec77][358c5a81]
     + Bumps: [4f63764c][979d384a][a47372a1][35ac7c49][8f015aa0][a4680db1][a5017544][9ebbad30][e8e2d3c8][82b32498][35488134][aaa3fdcc][9d854281][156356ea][478239e6]
-    + Merge Commits: [7afd05a2][efdb3de2][357cae86][66b78ccb][b6851c3e][d43261de][9087cc83][59780bd6][830e0820][1de9b294][e49a85ec][5d8123a2][1fad174c][8ae2106f][135e217f][e0005de7][88f04b63]
-    + Reverts: [6354c915][8dcf652d][89992967][9e494c83][adc61a8f][eb19a3d2][bde8d379][bbc4fff8]
+    + Merge Commits: [7afd05a2][efdb3de2][357cae86][66b78ccb][b6851c3e][d43261de][9087cc83][59780bd6][830e0820][1de9b294][e49a85ec][5d8123a2][1fad174c][8ae2106f][135e217f][e0005de7][88f04b63][b3bb0d38][0f223ac9]
+    + Reverts: [6354c915][8dcf652d][89992967][9e494c83][adc61a8f][eb19a3d2][bde8d379][bbc4fff8][ffce0b52][502fd7fd][a27005b3][8454f8db][ac9c8ec8][59a86c3a][c7daf157][7ea452cb][4e64c594][b5123bb2][4277ffdd][365b8815][237b1679][b88cef34][508cb7e0][7c368164][40d41a30][771b9543]
