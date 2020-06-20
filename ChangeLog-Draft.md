@@ -55,7 +55,7 @@ Detailed list of individual changes:
     + Fix `.comb(Str)` to ensure non-overlapping results [8d5a0f70]
     + Fix `Instant.raku` for Rational values [f506cc03]
     + Fix sorting of 2 element native arrays [becb85eb]
-    + Make sure `push-all` does not push when exhausted [077300c5]
+    + Make sure `push-all` does not push when exhausted when splitting using a regex [077300c5]
     + Improve error message for method calls placed after white space [4278e4c2]
     + Improve `X::Syntax::Variable::MissingInitializer` exception's error message [ee005d8b]
     + Improve `X::Method::NotFound` exception's error message to only suggest a submethod if correct [b02a7413]
