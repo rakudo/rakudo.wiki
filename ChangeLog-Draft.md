@@ -11,7 +11,7 @@ SPECIAL NOTES:
     for the user to enter something and issue an EOF.  If STDIN is *not*
     connected to a terminal, then Raku will read from STDIN and process
     that as the source of a program.
-    + The `run` routine, `Proc.spawn` and `Proc::Async.new` are
+  + The `run` routine, `Proc.spawn` and `Proc::Async.new` are
     extended with a new argument `:$win-verbatim-args` defaulting to
     `False`. If the argument is left off or set to False, the
     arguments are quoted according to the Microsoft convention. This
@@ -23,8 +23,7 @@ SPECIAL NOTES:
 Detailed list of individual changes:
 
   + Changes:
-
-Support verbatim argument handling for `Proc` [709941c6]
+    + Support verbatim argument handling for `Proc` [709941c6][9a75738f]
     + Signatures of `slurp` and `spurt` routines not accepting redundant arguments is now compile time error rather than run-time one [22f43444]
     + The `Distro.desc` method now states codename for MacOS [b4b2a5ec]
     + The `gist` method output for multi-dimensional arrays is truncated now [cfc3e57f][4bfe5bd5]
@@ -46,11 +45,13 @@ Support verbatim argument handling for `Proc` [709941c6]
     + Fix `.comb(Str)` to ensure non-overlapping results [8d5a0f70]
     + Fix `Instant.raku` for Rational values [f506cc03]
     + Fix sorting of 2 element native arrays [becb85eb]
+    + Make sure `push-all` does not push when exhausted [077300c5]
     + Improve error message for method calls placed after white space [4278e4c2]
     + Improve `X::Syntax::Variable::MissingInitializer` exception's error message [ee005d8b]
     + Improve `X::Method::NotFound` exception's error message to only suggest a submethod if correct [b02a7413]
     + Improve `malformed loop spec` related errors [d3c3e534]
     + Improve error message for case of too many directives in routine `sprintf` [c988f832]
+    + Improve detection of a version control conflict marker to provide an error message [65e412f7]
   + Additions:
     + Add `IO::Handle.do-not-close-automatically` method [61046d76][999d04aa]
     + Add `IO::Path::Parts` class [4387f280][187312b8][e9ea048b][30ae200f]
@@ -64,7 +65,9 @@ Support verbatim argument handling for `Proc` [709941c6]
   + Removals:
 
   + Efficiency:
-    + Make generation of regex results faster [15961f91][272c4636][ed65d733][e3fa44ab][7f47db80][0b48651c]
+    + Make creation of regex captures faster [15961f91][272c4636][ed65d733][e3fa44ab][7f47db80][0b48651c][537a6e41][f627d2c8][6f6b2dfe][219199bb]
+    + Make file test methods like `.d` or `.x` faster [c821bbc5]
+    + Make `Match.caps` about 35% faster [87e91def]
     + Make `Str.split(Regex)` up to 2x faster [9c74d983]
     + Make `Str.split(Regex, *%_)` up to 2x faster [a9796fe5]
     + Make `dir` routine about 15% faster [700b7432]
@@ -77,7 +80,6 @@ Support verbatim argument handling for `Proc` [709941c6]
     + Make `IO::Spec::Unix.path` about 3.5x as fast [8dc58abf]
     + Make `IO::Spec::Unix.basename` and `IO::Spec::Unic.extension` about 1.7x as fast [f89fad87]
     + Make `IO::Spec::Unix.tmpdir` about 1.8x as fast [a2860ead]
-    + Make file test methods like `.d` or `.x` faster [c821bbc5]
     + Make `WhateverCode.ACCEPTS` about 2x as fast [853e6227]
     + Make `IO::Path.sibling` about 2x as fast [a5eb1d4a]
     + Make `IO::Path.succ` and `IO::Path.pred` about 3x as fast [26b9f388][7238b094]
@@ -85,7 +87,7 @@ Support verbatim argument handling for `Proc` [709941c6]
     + Make `IO::Path.parent(N)` about 2x as fast [f93ce875]
     + Make `IO::Path.child` about 1.4x as fast [f5b2c240]
     + Make `IO::Path.add` about 1.25x as fast [718d305b]
-    + Make `IO::Path.dir` between 1.5x and 2.2x as fast [b63976a8]
+    + Make `IO::Path.dir` between 1.5x and 2.2x as fast [b63976a8][6b22c1eb][7691742a][9b9d9f64]
     + Make `IO::Path.is-absolute` a bit faster [fc88b9c2][bd7fcb28]
     + Make `IO::Path.spurt` up to 35% faster [7571f65a]
     + Make `IO::Path.slurp` up to 4.7x as fast [d03fa4b0][cde948ae][36d89cf6]
@@ -101,25 +103,29 @@ Support verbatim argument handling for `Proc` [709941c6]
     + Prevent `$*OUT` lookup for each eigenstate of Junction when calling `print` or `put` [4297cb05]
     + Make `printf` routine up to 5% faster [e46d4590]
     + Streamline variable `is` and `of` handling [5561669b]
+    + Make `Hash.sort` a tiny bit faster [cd617248]
     + Various small optimizations [a9074977][b50fd8b5][65e17c40]
-  + Internal:[adfa192b][8bb0235b]
-    + Set up CI with Azure Pipelines [ae07d685][43213e49][55529de1][78fe25b8][42c37997][4085cfdc][5b4faed3][5587574e][fce783a1]
+  + Internal:
+    + Set up CI with Azure Pipelines [ae07d685][43213e49][55529de1][78fe25b8][42c37997][4085cfdc][5b4faed3][5587574e][fce783a1][adfa192b]
     + Fix `main-version.nqp` dependencies [b71cb3ae]
     + Improve `say`, `put`, `print`, `note` methods of `IO::Handle` [7a902b5e][88d98225][627b39b8][438c1d2f][483cac3a][2b38666f]
     + Simplify `Shaped1Array.reverse` [de173a18]
+    + Simplify `EVAL(:check)` code [afe85110]
     + Rework part of `Match` internals [0a84aa7f]
     + Simplify `Kernel.signals` using `Signal` values [5644c709]
+    + Simplify `Grammar.parse` code [f10e5bce][8be24067][1402c1d1]
     + Allow debuggers for Rakudo to be specified by environment variables [48e073e2]
     + Default to using egdb when possible in rakudo-gdb-m which covers OpenBSD developer environments [b01b0120]
-    + Various internal improvements to the code base [ef0c457b][e71d3cb0][37533ee6][b3d933b4][4afaab73][3796405b][17bf5d5f][d9defb6c][2aac854f][799d627a][a56e62de][c1decf2a][a69465a7][26d88b9e][44b27019][95f7d34e][b5bf1bf4][285717a0][21c3ef82][4103a309][a616fe57][e645ff6a][ea8c04db][ad9b9f4f][9942ccc0][1c94538e][9f73351b][e9f80357][a431968e][519a5726][4ba70b7a][496e9166][d984e7c2][bf01f845][da9943a4][150af9a2][6f459456][92d01836][98dec90d][792a0f00][902401b7][4d1ef59e]
+    + Introduce INTERPOLATE [417a591a][777e7b65][3f9f23a9][638517da][05907227]
+    + Various internal improvements to the code base [ef0c457b][e71d3cb0][37533ee6][b3d933b4][4afaab73][3796405b][17bf5d5f][d9defb6c][2aac854f][799d627a][a56e62de][c1decf2a][a69465a7][26d88b9e][44b27019][95f7d34e][b5bf1bf4][285717a0][21c3ef82][4103a309][a616fe57][e645ff6a][ea8c04db][ad9b9f4f][9942ccc0][1c94538e][9f73351b][e9f80357][a431968e][519a5726][4ba70b7a][496e9166][d984e7c2][bf01f845][da9943a4][150af9a2][6f459456][92d01836][98dec90d][792a0f00][902401b7][4d1ef59e][2bfaab6c]
     + Update `INSTALL.txt` for the latest changes [8bb0235b][e1db95e8][bd5e19e4]
-    + Various small improvements to compiler's user-facing documentation [dac68b27][302bc8ed][736ce715][10a8f6a2][627ffd42][3d6756b3][eab17e7a][18ecb604][2cff6dd9][77b2f2a5][197bba98][621577b4][d09cf9d8][8a8f62ca][a79efdef][797c96de][8c3f013d][11afa53b]
+    + Various small improvements to compiler's user-facing documentation [dac68b27][302bc8ed][736ce715][10a8f6a2][627ffd42][3d6756b3][eab17e7a][18ecb604][2cff6dd9][77b2f2a5][197bba98][621577b4][d09cf9d8][8a8f62ca][a79efdef][797c96de][8c3f013d][11afa53b][fbb0abc1]
     + Various changes to documentation related to renaming process [6ead4ce1][142d03be][e0384ee0][0ccd4cfe][4d6031f6][d53a3b1a][de6ebd4e][b0032395]
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
-    + Other: [46648b9b][fe14bcb7][0d238d89][40fdfee1][002acb1b][25f8395c][c8570e87][45df9bc4][e1cefecc][7bace1be]
+    + Other: [46648b9b][fe14bcb7][0d238d89][40fdfee1][002acb1b][25f8395c][c8570e87][45df9bc4][e1cefecc][7bace1be][81344705][f11d7508]
     + Minor: [dac68b27][2b6a5829][3d2522ee][43c1f50f][5965cc31][4a3f29db][d7ce52bf][0ca0f587][649ef238][9a583dcb][8eb72140][e95eb3a9][cc499cb9][f51fba28]
-    + Bumps: [c68d4fc4][8440e219][986f8ab6][796f3d4c][83b2a15c][61a39f35][fc9df315][ff155842]
-    + Merge Commits: [c2dc0e57][cc10570d][9a0aa988][0a3f4f95][2c9168b9][4e758ac3][9f770020]d6576888][ee22c2ef][1a536ca9][87ee57b2][8989eb91][b39bbc71][a601e7f3][6a79e18f][85fa569c][b5f23aa0][c75d25c5][1464310b][a4ea2c78][f0594084][846dee32][3e487cb7][81c0e145][c2dc0e57][cc10570d][9a0aa988][0a3f4f95][2c9168b9][4e758ac3][9f770020][d6576888][8e4e23ab][96c3c532][0c854320][9a7d0e6c][2bcccfb6][4ee0f6a0][b4bc9bb4][62adc88c][8509621b][3ad8fedf]
-    + Reverts: [8cbd4e47][a0efef5e][89e570c2][c362bd82][c3b12906][be36ec38][4bdc9d68][eab75110][800878a1][02793520][6f990170][dc4fcb09][41568cb7][8b94d8d2]
+    + Bumps: [c68d4fc4][8440e219][986f8ab6][796f3d4c][83b2a15c][61a39f35][fc9df315][ff155842][5b507c8a][e2b12308][26a7869b]
+    + Merge Commits: [c2dc0e57][cc10570d][9a0aa988][0a3f4f95][2c9168b9][4e758ac3][9f770020]d6576888][ee22c2ef][1a536ca9][87ee57b2][8989eb91][b39bbc71][a601e7f3][6a79e18f][85fa569c][b5f23aa0][c75d25c5][1464310b][a4ea2c78][f0594084][846dee32][3e487cb7][81c0e145][c2dc0e57][cc10570d][9a0aa988][0a3f4f95][2c9168b9][4e758ac3][9f770020][d6576888][8e4e23ab][96c3c532][0c854320][9a7d0e6c][2bcccfb6][4ee0f6a0][b4bc9bb4][62adc88c][8509621b][3ad8fedf][f4747daf][1b52f017]
+    + Reverts: [8cbd4e47][a0efef5e][89e570c2][c362bd82][c3b12906][be36ec38][4bdc9d68][eab75110][800878a1][02793520][6f990170][dc4fcb09][41568cb7][8b94d8d2][484f0744][e231558c]
