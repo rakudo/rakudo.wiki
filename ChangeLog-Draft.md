@@ -39,7 +39,7 @@ Detailed list of individual changes:
     + The `rotate` method now returns `Seq` instead of `List` [4b501bd4]
     + Add CACHEDIR.TAG to mark cache dirs as cache [37646b86][c3bdb617][ef90599e]
     + Improve GNU C++ name mangling [4f672c27]
-    + Make `Instant.perl` input simpler [c0b5fb28]
+    + Make `Instant.raku` output simpler [c0b5fb28]
     + Improve smartmatching against `Mu`/`Any`/`Junction` types
       (`Mu.new ~~ Mu` does not die anymore, `any(Mu, Any) ~~ Mu` returns `True` now) [3b4794f4][840d3e81]
   + Fixes:
