@@ -2,10 +2,17 @@
 
 New in 2020.06:
 
-This release features... (5-10 line highlights text, add a sentence or two for every larger change)
+This release features a new API for handling command line arguments on
+Windows, changes in `dir` behavior, as well as numerous efficiency
+tweaks, additions and internal improvements.
 
 SPECIAL NOTES:
-  + Since this release, wen you start Raku with "-" as a single positional parameter, it
+  + Results of `dir` routine called with dirty base path are presented
+    as cleaned up for some paths (like `///` or `a/../a`) unlike
+    before. While compatibility with most of other cases is preserved
+    and no ecosystem fallout was observed, be cautious of the possible
+    observable changes if the code does not clean dirty paths using `cleanup` method.
+  + Since this release, when you start Raku with "-" as a single positional parameter, it
     will now check if STDIN is connected to a terminal.  If it is, then
     the REPL will be started, rather than appearing to freeze waiting
     for the user to enter something and issue an EOF.  If STDIN is *not*
@@ -24,7 +31,8 @@ Detailed list of individual changes:
 
   + Changes:
     + Support verbatim argument handling for `Proc` [709941c6][9a75738f]
-    + Signatures of `slurp` and `spurt` routines not accepting redundant arguments is now compile time error rather than run-time one [22f43444]
+    + Signatures of `slurp` and `spurt` routines not accepting redundant arguments is
+      now compile time error rather than run-time one [22f43444]
     + The `Distro.desc` method now states codename for MacOS [b4b2a5ec]
     + The `gist` method output for multi-dimensional arrays is truncated now [cfc3e57f][4bfe5bd5]
     + Parametrization a variable type in form `my $foo is Type[Foo, Bar]` works for all types now [de43f193]
@@ -32,12 +40,14 @@ Detailed list of individual changes:
     + Add CACHEDIR.TAG to mark cache dirs as cache [37646b86][c3bdb617][ef90599e]
     + Improve GNU C++ name mangling [4f672c27]
     + Make `Instant.perl` input simpler [c0b5fb28]
-    + Improve smartmatching against `Mu`/`Any`/`Junction` types (`Mu.new ~~ Mu` does not die anymore, `any(Mu, Any) ~~ Mu` returns `True` now) [3b4794f4][840d3e81]
+    + Improve smartmatching against `Mu`/`Any`/`Junction` types
+      (`Mu.new ~~ Mu` does not die anymore, `any(Mu, Any) ~~ Mu` returns `True` now) [3b4794f4][840d3e81]
   + Fixes:
     + Fix code objects created BEGIN time EVAL getting lost in precompilation [537f8877][169f63d9]
     + The `is` routine from `Test` module now handles types that cannot be stringified and
       compares them using `raku` method now [c9e94623]
-    + Fix various JVM and JS backend issues [8e5b610a][2b81f978][12f8f1eb][5b86436c][1464b35e][a059373e][9fe471cf]
+    + Fix various JVM and JS backend issues [8e5b610a][2b81f978]
+      [12f8f1eb][5b86436c][1464b35e][a059373e][9fe471cf]
     + Fix BEGIN time `EVAL` accidentally running CHECK phasers of the outer comp unit [eeb4f43f][b874c68e]
     + Fix results o `"١٢٣".Numeric` and `"١٢٣".Int` [c2e8b22f]
     + Fix race in `PIO` method of `IO::Handle` [f33ce01c]
@@ -61,11 +71,9 @@ Detailed list of individual changes:
     + Add `RAKU_REPL_OUTPUT_METHOD` environment variable which sets
       the method used to stringify a value of an expression in REPL, default is `gist` [285717a0]
     + Add `:chomp` named argument to `Str.lines` similar to the same named argument of `IO::Handle.new` [1bcc5d73]
-
-  + Removals:
-
   + Efficiency:
-    + Make creation of regex captures faster [15961f91][272c4636][ed65d733][e3fa44ab][7f47db80][0b48651c][537a6e41][f627d2c8][6f6b2dfe][219199bb]
+    + Make creation of regex captures faster [15961f91][272c4636]
+      [ed65d733][e3fa44ab][7f47db80][0b48651c][537a6e41][f627d2c8][6f6b2dfe][219199bb]
     + Make file test methods like `.d` or `.x` faster [c821bbc5]
     + Make `Match.caps` about 35% faster [87e91def]
     + Make `Str.split(Regex)` up to 2x faster [9c74d983]
@@ -87,7 +95,8 @@ Detailed list of individual changes:
     + Make `IO::Path.parent(N)` about 2x as fast [f93ce875]
     + Make `IO::Path.child` about 1.4x as fast [f5b2c240]
     + Make `IO::Path.add` about 1.25x as fast [718d305b]
-    + Make `IO::Path.dir` between 1.5x and 2.2x as fast [b63976a8][6b22c1eb][7691742a][9b9d9f64]
+    + Make `IO::Path.dir` between 1.5x and 2.2x as fast [b63976a8]
+      [6b22c1eb][7691742a][9b9d9f64]
     + Make `IO::Path.is-absolute` a bit faster [fc88b9c2][bd7fcb28]
     + Make `IO::Path.spurt` up to 35% faster [7571f65a]
     + Make `IO::Path.slurp` up to 4.7x as fast [d03fa4b0][cde948ae][36d89cf6]
@@ -106,9 +115,11 @@ Detailed list of individual changes:
     + Make `Hash.sort` a tiny bit faster [cd617248]
     + Various small optimizations [a9074977][b50fd8b5][65e17c40]
   + Internal:
-    + Set up CI with Azure Pipelines [ae07d685][43213e49][55529de1][78fe25b8][42c37997][4085cfdc][5b4faed3][5587574e][fce783a1][adfa192b]
+    + Set up CI with Azure Pipelines [ae07d685][43213e49][55529de1]
+      [78fe25b8][42c37997][4085cfdc][5b4faed3][5587574e][fce783a1][adfa192b]
     + Fix `main-version.nqp` dependencies [b71cb3ae]
-    + Improve `say`, `put`, `print`, `note` methods of `IO::Handle` [7a902b5e][88d98225][627b39b8][438c1d2f][483cac3a][2b38666f]
+    + Improve `say`, `put`, `print`, `note` methods of `IO::Handle` [7a902b5e]
+      [88d98225][627b39b8][438c1d2f][483cac3a][2b38666f]
     + Simplify `Shaped1Array.reverse` [de173a18]
     + Simplify `EVAL(:check)` code [afe85110]
     + Rework part of `Match` internals [0a84aa7f]
@@ -117,10 +128,20 @@ Detailed list of individual changes:
     + Allow debuggers for Rakudo to be specified by environment variables [48e073e2]
     + Default to using egdb when possible in rakudo-gdb-m which covers OpenBSD developer environments [b01b0120]
     + Introduce INTERPOLATE [417a591a][777e7b65][3f9f23a9][638517da][05907227]
-    + Various internal improvements to the code base [ef0c457b][e71d3cb0][37533ee6][b3d933b4][4afaab73][3796405b][17bf5d5f][d9defb6c][2aac854f][799d627a][a56e62de][c1decf2a][a69465a7][26d88b9e][44b27019][95f7d34e][b5bf1bf4][285717a0][21c3ef82][4103a309][a616fe57][e645ff6a][ea8c04db][ad9b9f4f][9942ccc0][1c94538e][9f73351b][e9f80357][a431968e][519a5726][4ba70b7a][496e9166][d984e7c2][bf01f845][da9943a4][150af9a2][6f459456][92d01836][98dec90d][792a0f00][902401b7][4d1ef59e][2bfaab6c]
+    + Various internal improvements to the code base [ef0c457b][e71d3cb0]
+      [37533ee6][b3d933b4][4afaab73][3796405b][17bf5d5f][d9defb6c][2aac854f]
+      [799d627a][a56e62de][c1decf2a][a69465a7][26d88b9e][44b27019][95f7d34e]
+      [b5bf1bf4][285717a0][21c3ef82][4103a309][a616fe57][e645ff6a][ea8c04db]
+      [ad9b9f4f][9942ccc0][1c94538e][9f73351b][e9f80357][a431968e][519a5726]
+      [4ba70b7a][496e9166][d984e7c2][bf01f845][da9943a4][150af9a2][6f459456]
+      [92d01836][98dec90d][792a0f00][902401b7][4d1ef59e][2bfaab6c]
     + Update `INSTALL.txt` for the latest changes [8bb0235b][e1db95e8][bd5e19e4]
-    + Various small improvements to compiler's user-facing documentation [dac68b27][302bc8ed][736ce715][10a8f6a2][627ffd42][3d6756b3][eab17e7a][18ecb604][2cff6dd9][77b2f2a5][197bba98][621577b4][d09cf9d8][8a8f62ca][a79efdef][797c96de][8c3f013d][11afa53b][fbb0abc1]
-    + Various changes to documentation related to renaming process [6ead4ce1][142d03be][e0384ee0][0ccd4cfe][4d6031f6][d53a3b1a][de6ebd4e][b0032395]
+    + Various small improvements to compiler's user-facing documentation [dac68b27]
+      [302bc8ed][736ce715][10a8f6a2][627ffd42][3d6756b3][eab17e7a][18ecb604]
+      [2cff6dd9][77b2f2a5][197bba98][621577b4][d09cf9d8][8a8f62ca][a79efdef]
+      [797c96de][8c3f013d][11afa53b][fbb0abc1]
+    + Various changes to documentation related to renaming process
+      [6ead4ce1][142d03be][e0384ee0][0ccd4cfe][4d6031f6][d53a3b1a][de6ebd4e][b0032395]
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
