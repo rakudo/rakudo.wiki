@@ -6,8 +6,6 @@ This release features set equality operators support and introduces improvements
 
 Detailed list of individual changes:
 
-  + Changes:
-    + 
   + Fixes:
     + Improve "Method not found" error message for some rare cases [0a86798f]
     + Fix calling `.say`/`.put`/`.note` methods on Match objects [9f546ef6]
@@ -21,7 +19,6 @@ Detailed list of individual changes:
     + Add support for Supply.tail(*-3) [eaa72afa]
     + Make `Supply.head(*-3)` consistent with `List.head(*-3)` [5c8c7324][70e5cfb9]
   + Efficiency:
-    + 
     + Make <a b c d>.permutations between 23 and 85x faster [682a4d4f]
     + Make IO::Handle.read(1) about 3x as fast and consuming less memory [2946ed64][252b9349]
   + Internal:
