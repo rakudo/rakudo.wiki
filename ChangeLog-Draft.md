@@ -11,7 +11,7 @@ Detailed list of individual changes:
     + Fix calling `.say`/`.put`/`.note` methods on Match objects [9f546ef6]
     + Add word wrapping to numerous error messages, improve wording [eb589c03][1b84e036][3cb29a03][6db1fb1d][80aaede3][42031860][f70a3ccd][3ffed2fb][a7a1fe24][cd8846ad][83a126b3][3add8615][3d9a9fc4][697596fd][56e5f7dc][88b0e7a3][7a93c907][f550c9f9][a4b982cd][93963433][58685eeb][5f423a7e][92f8c19b][5627e02b][5b7ecdc0][a7455050][f96a641f][1f93724f][98c7e512][248664c6][3bc4fa90]
     + Wordwrap `Mu.WHY` [16d24a21]
-    + Fix check for valid Raku module extension to be exact match instead of suffix-like [d4eef8d4]
+    + Fix check for valid Raku module extension to be an exact match instead of suffix-like one [d4eef8d4]
     + Fix result of `.raku` method called on a generic typed array [90f86d4c]
   + Additions:
     + Set equality operators: `(==)` Unicode `≡` and `≢` which allow to check for sameness of the operands using QuantHash semantics (for example, `1,2,3 (==) 3,1,2` returns `True`) [701f4cfb][dbd69ba7]
