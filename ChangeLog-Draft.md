@@ -18,6 +18,7 @@ Detailed list of individual changes:
     + Add support for Supply.tail(*) and .tail(Inf) [9ccfc90e]
     + Add support for Supply.tail(*-3) [eaa72afa]
     + Make `Supply.head(*-3)` consistent with `List.head(*-3)` [5c8c7324][70e5cfb9]
+    + Rakudo now supports the `--rakudo-home` command line option to specify the path of the Rakudo home [914bcbad]
   + Efficiency:
     + Make <a b c d>.permutations between 23 and 85x faster [682a4d4f]
     + Make IO::Handle.read(1) about 3x as fast and consuming less memory [2946ed64][252b9349]
@@ -38,5 +39,5 @@ Detailed list of individual changes:
     + Other: 
     + Minor: 
     + Bumps: [f1960baa][8d2156b0][6536f801][682a7964][1b3780f7][c38b5a36][8543f855]
-    + Merge Commits: [f470b544][34f985de][56d550c4][37d58315][847dd8db][15fae6d4]
+    + Merge Commits: [f470b544][34f985de][56d550c4][37d58315][847dd8db][15fae6d4][262209e9]
     + Reverts: [0144905f][c7c18c21][ed5bbf7f][631ab687][9e9851a8][c389cb52][2f6677b2][f6acd50c][8e2bc227][85320f46][6e73aa52][1a0be01f][4a115c40]
