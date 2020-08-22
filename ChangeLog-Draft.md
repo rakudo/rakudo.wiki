@@ -1,43 +1,44 @@
 **⚠ Feel free to edit this page.**
 
-New in 2020.07:
-
-This release features set equality operators support and introduces improvements to error messages.
+New in 2020.08:
 
 Detailed list of individual changes:
 
+  + Changes:
+    + Methods `name` and `usage-name` of `Parameter` now return empty `Str` when there is no name instead of `Nil`. Method `default` returns `Code` type object when no default was provided instead of `Any` type object [c11f4b18]
+    + Remove redundant `(())` from `Map.new.raku` [491e1def]
+    + Routine `done-testing` of `Test` module now returns `Bool` indicating if the tests passed or not [337848fe]
+  + Deprecations:
+    + Deprecate `--nqp-lib` command line option, which had no effect for more than a year [9071653e]
   + Fixes:
-    + Improve "Method not found" error message for some rare cases [0a86798f]
-    + Fix calling `.say`/`.put`/`.note` methods on Match objects [9f546ef6]
-    + Add word wrapping to numerous error messages, improve wording [eb589c03][1b84e036][3cb29a03][6db1fb1d][80aaede3][42031860][f70a3ccd][3ffed2fb][a7a1fe24][cd8846ad][83a126b3][3add8615][3d9a9fc4][697596fd][56e5f7dc][88b0e7a3][7a93c907][f550c9f9][a4b982cd][93963433][58685eeb][5f423a7e][92f8c19b][5627e02b][5b7ecdc0][a7455050][f96a641f][1f93724f][98c7e512][248664c6][3bc4fa90]
-    + Wordwrap `Mu.WHY` [16d24a21]
-    + Fix check for valid Raku module extension to be an exact match instead of suffix-like one [d4eef8d4]
-    + Fix result of `.raku` method called on a generic typed array [90f86d4c]
+    + Make `X::Method::NotFound` exception more user-friendly [b36afcb3][760034ef][eb0ca2a3][66adb771][acc5e64d][4546a603]
+    + Fix false positive typechecking exceptions for some generic types [3d5fba7b][973b83de][8d40691d][1db17c46][1eb712d5]
+    + Ensure `Routine` subtypes are composed before performing mixins with their instances [7f2ae26c][e3c2646e]
+    + Fix mixing in a role with attributes into a NQP class [1b5f6b98][9e51d01b]
+    + Make exceptions thrown by supply iterators don't claim to have originally been thrown within the iterator itself [fcfc60b6]
+    + Fix `Baggy.pickpairs` called with a `Callable` [08f81f24]
+    + Fix a rare, yet possible data race [9d6d8dd7]
   + Additions:
-    + Set equality operators: `(==)` Unicode `≡` and `≢` which allow to check for sameness of the operands using QuantHash semantics (for example, `1,2,3 (==) 3,1,2` returns `True`) [701f4cfb][dbd69ba7]
-    + Add support for Supply.tail(*) and .tail(Inf) [9ccfc90e]
-    + Add support for Supply.tail(*-3) [eaa72afa]
-    + Make `Supply.head(*-3)` consistent with `List.head(*-3)` [5c8c7324][70e5cfb9]
-    + Rakudo now supports the `--rakudo-home` command line option to specify the path of the Rakudo home [914bcbad]
+    + Add `set_parameterizer`, `parameterize_type`, `type_parameterized`, `type_parameters` and `type_parameter_at` methods for `Metamodel::Primitives` [2ab94429]
   + Efficiency:
-    + Make <a b c d>.permutations between 23 and 85x faster [682a4d4f]
-    + Make IO::Handle.read(1) about 3x as fast and consuming less memory [2946ed64][252b9349]
+    + 
   + Internal:
-    + Micro-optimize `buf8.new` creation code in compiler [ed936c14]
-    + Give `Supply.tail` its own candidate [1a91af8c]
-    + Add `Str.naive-word-wrapper` (implementation detail) [056d6a4e][9ea66e13][6db1fb1d][45893495][821f582f][3674f812]
-    + Make `IO::Path` use its own `.succ` / `.pred` logic [305fc7bd]
-    + Remove placeholder files [07009cc0]
-    + Re-imagine `CompUnit::Repository::FileSystem!distribution` [f3b1c8df]
-    + Change `perl6` to `Raku` in nqp-configure submodule URL [ddebab5a]
-    + Refactor `Rakudo home` and `NQP home` handling [e4f020ca]
-    + Do core setting name mapping via compiler config [6e087e13]
-    + Fix for spectest not seeing Inline::Perl5 [d5630720]
+    + Type `Parameter` methods [c11f4b18]
+    + Fix release pipeline to not delete the GNU/Linux build [4ad4bd30]
+    + Make `Rakudo::Internals::JSON` up to 4.4x as fast [b60e1636][43bd739f]
+    + Do roast-related cleanup, add `quicktest` make target [1e20dfca][6fd09811][333ce78c][dd8cd411]
+    + Rework `tools/update-passing-test-data.pl` to support backends [ea0c98cf]
+    + Make `main-version.nqp` a backend-specific configuration file [80b0747a]
+    + Add a `Perl6::SysConfig` class [ace5e22f]
+    + Simplify binary release instructions a little [27eb5ea9]
+    + Add tests to make sure profilers can be invoked [d7aa7e66]
+    + Remove an outdated workaround from `Cool` implementation [a3af5833]
+    + Fix incorrect method call [02a83442]
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
-    + Other: 
-    + Minor: 
-    + Bumps: [f1960baa][8d2156b0][6536f801][682a7964][1b3780f7][c38b5a36][8543f855]
-    + Merge Commits: [f470b544][34f985de][56d550c4][37d58315][847dd8db][15fae6d4][262209e9]
-    + Reverts: [0144905f][c7c18c21][ed5bbf7f][631ab687][9e9851a8][c389cb52][2f6677b2][f6acd50c][8e2bc227][85320f46][6e73aa52][1a0be01f][4a115c40]
+    + Other: [b89332c5][7244d029]
+    + Minor: [7ad90144]
+    + Bumps: [639a917f][9b72c970][a84952fb]
+    + Merge Commits: [afe2f691][18f9d9dc][c9ae42c7][7b1540d3][5a791f2b][4abaaa65][8ca13eb2][09020c1c][3843a1e8][17f7f156][d8f0507d][d4bac47f][798614cb][6d9f39d1][a6509a38][2db92e04][88aa6db7][aa1b3ed3]
+    + Reverts: [03c90985][892a5de9][65213f30][2ac0473c][baa808dc][e9e9b93d][a2fe4f10][51ea87a3][b5443c28]
