@@ -1,6 +1,6 @@
 **⚠ Feel free to edit this page.**
 
-New in 2021.01:
+New in 2021.02:
 
 Detailed list of individual changes:
 
