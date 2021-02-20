@@ -2,8 +2,6 @@
 
 New in 2021.02:
 
-Detailed list of individual changes:
-
   + Additions:
     + Add support of the `is implementation-detail` trait
       for classes and roles [4384fc5c]
