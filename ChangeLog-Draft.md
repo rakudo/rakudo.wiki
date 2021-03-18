@@ -12,7 +12,7 @@ New in 2021.03:
     + Make xx on a constant value about 5% faster [bf67b1f7]
   + Fixes:
     + Kernel.signals no longer returns unwanted extraneous data [d3aab833]
-    + .of method on type objects fixed [ee5244b2]
+    + Fixed .of method on type objects [ee5244b2]
     + Set up proper precedence info for a number of infix operators [ceac5217][affdd058]
     + Fix hypering on Map [b21bb5ab]
     + Fix hypering when using next [d18653c4]
