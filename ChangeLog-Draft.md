@@ -3,10 +3,11 @@
 New in 2021.03:
 
   + Additions:
+    + The `Pod::To::Text` module's output supports rendering of multi-level lists now [76dab72f]
   + Changes:
     + Make printf directive error more descriptive [171d3c42]
   + Efficiency:
-    + Make sorting and related infix operators about 2x as fast [70a8e366][d61d9836][b2ae599a][0ad991e4][599b6ea5][afab11e6][9ad4717][7f2dba7a]
+    + Make sorting and related infix operators about 2x as fast [70a8e366][d61d9836][b2ae599a][0ad991e4][599b6ea5][afab11e6][9ad47170][7f2dba7a]
     + Make >>. slightly faster by skipping one level of indirection [3d2940af]
     + Make BagHash.add a few percent faster [7c0a556e]
     + Make xx on a constant value about 5% faster [bf67b1f7]
