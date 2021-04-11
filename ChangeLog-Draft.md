@@ -11,6 +11,7 @@ New in 2021.04:
   + Changes:
 
   + Efficiency:
+  * Make `now` ~38x faster [0665851]
 
   + Fixes:
 
