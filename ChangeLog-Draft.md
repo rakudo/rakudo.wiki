@@ -20,8 +20,8 @@ New in 2021.04:
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
-    + Other: 
-    + Minor: 
-    + Bumps: 
+    + Other: fc359927
+    + Minor: b20d4d88
+    + Bumps: 580ee974,
     + Merge Commits: 
     + Reverts: 
