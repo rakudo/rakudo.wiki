@@ -7,21 +7,22 @@ New in 2021.04:
   + Removals:
 
   + Build System:
+    * Handle signals (e.g. out of memory) on Unixes more gracefully. [71d31a61]
 
   + Changes:
 
   + Efficiency:
-  * * Make `now` ~38x faster [0665851]
+    * Make `now` ~38x faster [0665851]
 
   + Fixes:
 
   + Internal:
-
+    * Disable superseded CIs: Travis, AppVeyor and CircleCI [d272f4fd]
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
-    + Other: fc359927
-    + Minor: b20d4d88
-    + Bumps: 580ee974,
-    + Merge Commits: 
+    + Other: [fc359927]
+    + Minor: [b20d4d88][2562d574]
+    + Bumps: [580ee974]
+    + Merge Commits: [76022f6f][2c7acb74]
     + Reverts: 
