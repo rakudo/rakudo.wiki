@@ -5,6 +5,7 @@ New in 2021.04:
   + Additions:
     + Make methods `keys`, `values`, `kv`, `pairs`, `antipairs`, `invert` work on `Enum`
       [3a112938][615030d2]
+    + Make `uniname` method work on all `Cool` values such as `Num` or `Match` [31331a28]
     + Add the `user` and `group` methods to `IO::Path` [2fa6413b]
     + Add new methods `day-fraction`, `modified-julian-date` and `julian-date` to `DataTime` [6841ed5e]
   + Deprecations:
@@ -26,11 +27,12 @@ New in 2021.04:
     + Make `Str.uniparse` about 10% faster [9cc65028]
     + Make the `lines` and `words` subroutines up to 20x as fast [b954ef94]
     + Make `my %h is QuantHash = ...`  about 5x as fast [ec73d6c9]
-    + Make `Int.unival` about 30% faster [fb19daa7]
-    + Make `Str.unival` a few percent faster [bcfa5489]
+    + Make `Int.unival` and `Str.unival` faster [fb19daa7][bcfa5489][504c89a9]
     + Make `Str.ords` up to 2x as fast [74e449ec]
     + Make `List.sum` faster [18c4c5d4][8f4db8b6]
     + Make `Any.sum` about 40% faster and check for laziness [07aa4aea]
+    + Make `chrs` method faster for native int arrays [f75957dd]
+    + Make `uninames` method about 2x as fast [d14dda68]
     + Micro-optimization of a for loop construct [23036f1d]
     + Micro-optimization of startup [9ec3a128]
   + Fixes:
@@ -58,13 +60,14 @@ New in 2021.04:
       [db778174][fe133c2b][9d1b4821][71960b16]
     + Introduce `throw-iterator-cannot-be-empty` and `fail-iterator-cannot-be-empty`
       internal helper methods [ac9f40d8]
+    + Abstract `unival` logic into separate class [504c89a9]
     + Various smaller fixes and improvements [f0a345df][2a972b24][6d03c78b]
-      [8668474d][e191266f][b0910d5b]
+      [8668474d][e191266f][b0910d5b][bc8a0997]
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
     + Other: [fc359927][932685f5]
     + Minor: [b20d4d88][2562d574]
-    + Bumps: [580ee974][195e4461][fe0c2daa]
+    + Bumps: [580ee974][195e4461][fe0c2daa][80d2034e]
     + Merge Commits: [76022f6f][2c7acb74][bccb2ce2][b21a0c37][11ba67d4][e8b9e040][6d27bf65][776f1a62][71d31a61][06658515][8fc4cb56]
     + Reverts: [23b0bed8][ea102883]
