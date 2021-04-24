@@ -4,21 +4,23 @@ New in 2021.04:
 
   + Additions:
     + Make methods `keys`, `values`, `kv`, `pairs`, `antipairs`, `invert` work on `Enum`
-      [3a112938][615030d2]
+      [3a112938][615030d2][b1556cba]
     + Make `uniname` method work on all `Cool` values such as `Num` or `Match` [31331a28]
     + Add the `user` and `group` methods to `IO::Path` [2fa6413b]
     + Add new methods `day-fraction`, `modified-julian-date` and `julian-date` to `DataTime`
       [6841ed5e][457925e9][39260262][2689eac1]
+    + Allow `uniparse` to be called on `Cool` [075d6921]
     + Add warnings on improper use of `contains` and `index` methods [39a3862b]
   + Deprecations:
+    + Deprecate `Cool.path` method, use `Cool.IO` instead [c715b5cb]
     + The NQP operators `time_i` and `time_n` were deprecated in favor of `time` which
       returns integer nanoseconds since the epoch [b6448c7e][acaef290][c1f341cc]
-  + Removals:
-
   + Build System:
     * Properly handle signals (e.g. out of memory) during build phase
       and provide a more informative output [03854ed7]
   + Changes:
+    + Rename `deterministic` method on `Iterator` introduced in 2020.12 into
+     `is-deterministic` [596ccef3]
     + Calling `ord` method on `Str:U` now throws an exception
       instead of silently returning `Nil` [92dc60b7]
     + The subroutine `subtest` from the `Test` module now outputs a test header
@@ -40,10 +42,16 @@ New in 2021.04:
     + Make `Datish.daycount` calculation about 30% faster [c07639e6]
     + Make `uniprop` method about 30x as fast [c9aceda4][54c95ebe][885d6390]
     + Make `uniprops` method about 4x as fast [97b2b3f0]
+    + Make `Baggy.AT-KEY` about 60% faster [74af72de]
+    + Optimize various cases of iteration when `Iterator` produces no values [0bbeb2de]
     + Micro-optimization of a for loop construct [23036f1d]
     + Micro-optimization of startup [9ec3a128]
   + Fixes:
-    + Make backtraces consistent on all backends [2e79780e][0b91b21a]
+    + Fix a regression in command line arguments parser introduced
+      in the 2021.03 release, where certain complex default arguments
+      would throw errors when used in a pre-compiled module [10c3dbb9]
+    + Fix compilation failure with `EVAL` in precompiled module's mainline [c05b23f1]
+    + Make backtraces consistent on all back-ends [2e79780e][0b91b21a]
     + Fix and edge case of sub-signature handling, making `say :([]) eqv :(@);`
       properly result in `False` [41fd1d9f]
     + Make signal handler setup synchronous to avoid race conditions [2d1f4904]
@@ -56,16 +64,22 @@ New in 2021.04:
     + Fix a potential issue during inlining [c0d7464a]
     + Fix `Int.uniname` to handle big negative and big positive integers [af6662a3]
     + Fix handling of holes in `raku` method for native str arrays [2d1510a9]
+    + Fix resource leak when iterating files using `dir` method on `IO::Path` [62c976a4]
+    + Fix an exception when `grab` was called on an empty `SetHash` [e9e3b5fb]
+    + Fix `DateTime` equivalence check with `eqv` relying on `raku` representation [01a0c934]
     + Fix methods `substr`, `substr-rw`, `chop`, `chomp`, `pred`, succ`, `comb`,
      `lines`, `words`, `wordcase`, `trans`, `indent`, `uc`, `lc`, `tc`, `fc`,
      `tclc`, `flip`, `split, `trim`, `trim-leading`, `trim-trailing`,
-      `samemark`, `samespace`, `samecase` and `infix:<~>` when called on a `Str` subclass
+      `samemark`, `samespace`, `samecase`, `subst`, `subst-mutate`
+      when called on a `Str` subclass
       [da34b40a][f4bfeea6][813d4f1a][a26ff404][b4813bbd][3e43a729]
-      [a4a915ec][995d39c0][5ca26c2a][e2ec1607][b93e7c57][c5057e86]
-      [1819caa1]
-    + Make sure `List.join` method handles subclasses of `Str` properly [95d61d68]
+      [a4a915ec][995d39c0][5ca26c2a][e2ec1607][c5057e86][1819caa1]
+      [ffcda845][fd037828][9398ae68]
     + Make sure methods `comb`, `chop`, `chomp`, `substr`, `substr-rw`
       called on a `Allomorph` return Str [7a77b397][ba814fde]
+    + Make sure `trim`, `trim-leading`, `trim-trailing`, `split`,
+     `samecase`, `samemark`, `samespace` methods handle `Allomorph` values
+      correctly [9a9a59c9][a2399ce9][7e87e20c][fb6441bc]
   + Internal:
     * Disable superseded CIs: Travis, AppVeyor and CircleCI [d272f4fd]
     + Remove two five-year-old compatibility wrappers [1e94845b]
@@ -75,7 +89,7 @@ New in 2021.04:
       [0156f521][2d615fcc][4a9098ae][082800c4]
     + Re-organize Unicode related files [2d5e81b1][9f73552a][009d90b8][069c0b20]
       [9d7279d5][2251b70c][dc74f081][496f986e][b88e1ca3][f2f1cda6][dcf1c506]
-      [5fd7d068]
+      [5fd7d068][ee3fa379]
     + Introduce a new private method `!lazy` on `List` [d99bd6b8]
     + Introduce `throw-iterator-cannot-be-lazy` and `fail-iterator-cannot-be-lazy`
       internal helper methods [8e56c8c8][6e5d742e][e592277f][d3c4ff30][057620c9]
@@ -88,11 +102,13 @@ New in 2021.04:
     + Use a better approach to finding leap second days [5070ae3f]
     + Make `CLIENT::` work for code invoked from NQP world [73638877][a6639356][f0a36d89]
     + Re-organize `Nil` implementation code [5c6a80c2][32110eed][47a12a5e]
+    + Make `Cool` methods consistently use `.Str` coercion rather than a mix
+      with `Stringy` [a68d2579][8cad7d79]
     + Various internal fixes and improvements, most notably making various
       subroutines multi for the consistency
       [f0a345df][2a972b24][6d03c78b][8668474d][e191266f][b0910d5b][bc8a0997]
       [7dd80bb4][b988e763][30263075][e1c2d792][84eac183][e6823863][85e7e63d]
-      [bd900c9d][df324f1b][d9fcb759][da80b57c]
+      [bd900c9d][df324f1b][d9fcb759][da80b57c][57ffaf96][ad81b980][1c4577ae]
 
       
       
@@ -100,7 +116,7 @@ New in 2021.04:
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
     + Other: [fc359927][932685f5]
-    + Minor: [b20d4d88][2562d574]
-    + Bumps: [580ee974][195e4461][fe0c2daa][80d2034e][9c3f68b0][a9490436][5a76b7ed]
-    + Merge Commits: [76022f6f][2c7acb74][bccb2ce2][b21a0c37][11ba67d4][e8b9e040][6d27bf65][776f1a62][71d31a61][06658515][8fc4cb56][353334fd][ff6dc2a7][b0de0ff0][bebc82f3][333c7e2b][84b68677]
-    + Reverts: [23b0bed8][ea102883][dfae7601]
+    + Minor: [b20d4d88][2562d574][600bb6b0]
+    + Bumps: [580ee974][195e4461][fe0c2daa][80d2034e][9c3f68b0][a9490436][5a76b7ed][6fdc2b69][4e4c4856]
+    + Merge Commits: [76022f6f][2c7acb74][bccb2ce2][b21a0c37][11ba67d4][e8b9e040][6d27bf65][776f1a62][71d31a61][06658515][8fc4cb56][353334fd][ff6dc2a7][b0de0ff0][bebc82f3][333c7e2b][84b68677][f8724131]
+    + Reverts: [23b0bed8][ea102883][dfae7601][46483b84][c64dc573][dee861be][95d61d68][b93e7c57]
