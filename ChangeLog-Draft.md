@@ -6,6 +6,7 @@ New in 2021.04:
     + Make methods `keys`, `values`, `kv`, `pairs`, `antipairs`, `invert` work on `Enum`
       [3a112938][615030d2]
     + Add the `user` and `group` methods to `IO::Path` [2fa6413b]
+    + Add new methods `day-fraction`, `modified-julian-date` and `julian-date` to `DataTime` [6841ed5e]
   + Deprecations:
     + The NQP operators `time_i` and `time_n` were deprecated in favor of `time` which
       returns integer nanoseconds since the epoch [b6448c7e][acaef290][c1f341cc]
@@ -27,6 +28,10 @@ New in 2021.04:
     + Make `my %h is QuantHash = ...`  about 5x as fast [ec73d6c9]
     + Make `Int.unival` about 30% faster [fb19daa7]
     + Make `Str.unival` a few percent faster [bcfa5489]
+    + Make `Str.ords` up to 2x as fast [74e449ec]
+    + Make `List.sum` faster [18c4c5d4][8f4db8b6]
+    + Make `Any.sum` about 40% faster and check for laziness [07aa4aea]
+    + Micro-optimization of a for loop construct [23036f1d]
     + Micro-optimization of startup [9ec3a128]
   + Fixes:
     + Fix and edge case of sub-signature handling, making `say :([]) eqv :(@);`
@@ -42,11 +47,19 @@ New in 2021.04:
     * Disable superseded CIs: Travis, AppVeyor and CircleCI [d272f4fd]
     + Remove two five-year-old compatibility wrappers [1e94845b]
     + Relax lots of Cool subs access checks [c993e33b]
-    + Split history src/core.c/Cool.pm6 to src/core.c/unicodey.pm6
+    + Split history `src/core.c/Cool.pm6` to `src/core.c/unicodey.pm6`
       [0156f521][2d615fcc][4a9098ae][082800c4]
     + Re-organize Unicode related files [2d5e81b1][9f73552a][009d90b8] [069c0b20]
       [9d7279d5][2251b70c][dc74f081]
-    + Various smaller fixes and improvements [f0a345df][2a972b24]
+    + Introduce a new private method `!lazy` on `List` [d99bd6b8]
+    + Introduce `throw-iterator-cannot-be-lazy` and `fail-iterator-cannot-be-lazy`
+      internal helper methods [8e56c8c8][6e5d742e][e592277f][d3c4ff30][057620c9]
+      [2cd963de][ec3c7bba][190dc553][28b2a953][3c178036][b1880263][b7b6230d]
+      [db778174][fe133c2b][9d1b4821][71960b16]
+    + Introduce `throw-iterator-cannot-be-empty` and `fail-iterator-cannot-be-empty`
+      internal helper methods [ac9f40d8]
+    + Various smaller fixes and improvements [f0a345df][2a972b24][6d03c78b]
+      [8668474d][e191266f][b0910d5b]
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
