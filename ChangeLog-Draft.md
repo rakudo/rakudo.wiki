@@ -65,7 +65,7 @@ New in 2021.04:
     + Fix `Int.uniname` to handle big negative and big positive integers [af6662a3]
     + Fix handling of holes in `raku` method for native str arrays [2d1510a9]
     + Fix resource leak when iterating files using `dir` method on `IO::Path` [62c976a4]
-    + Fix an exception when `grab` was called on an empty `SetHash` [e9e3b5fb]
+    + Fix an exception when `grab` was called on an empty `SetHash` that had contained entries before [e9e3b5fb]
     + Fix `DateTime` equivalence check with `eqv` relying on `raku` representation [01a0c934]
     + Fix methods `substr`, `substr-rw`, `chop`, `chomp`, `pred`, succ`, `comb`,
      `lines`, `words`, `wordcase`, `trans`, `indent`, `uc`, `lc`, `tc`, `fc`,
