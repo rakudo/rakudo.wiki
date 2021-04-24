@@ -7,7 +7,7 @@ New in 2021.04:
       [3a112938][615030d2][b1556cba]
     + Make `uniname` method work on all `Cool` values such as `Num` or `Match` [31331a28]
     + Add the `user` and `group` methods to `IO::Path` [2fa6413b]
-    + Add new methods `day-fraction`, `modified-julian-date` and `julian-date` to `DataTime`
+    + Add new methods `day-fraction`, `modified-julian-date` and `julian-date` to `DateTime`
       [6841ed5e][457925e9][39260262][2689eac1]
     + Allow `uniparse` to be called on `Cool` [075d6921]
     + Add warnings on improper use of `contains` and `index` methods [39a3862b]
