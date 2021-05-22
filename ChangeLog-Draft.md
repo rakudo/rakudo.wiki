@@ -1,6 +1,6 @@
 **⚠ Feel free to edit this page.**
 
-New in 2021.05:
+New in 2021.06:
 
   + Additions:
   + Deprecations:
