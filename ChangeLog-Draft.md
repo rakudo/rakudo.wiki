@@ -7,6 +7,7 @@ New in 2021.06:
   + Build System:
   + Changes:
   + Efficiency:
+   Micro-optimize levenshtein sub used to suggest alternatives in error messages [da0f561c]
   + Fixes:
   + Internal:
       
@@ -18,4 +19,5 @@ New in 2021.06:
     + Minor: 
     + Bumps: 
     + Merge Commits: 
+       919fe7b8
     + Reverts: 
