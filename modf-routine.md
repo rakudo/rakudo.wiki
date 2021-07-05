@@ -31,7 +31,7 @@ Input | Integral Part | Fractional Part
 
 where
 + $x - input number
-+ $places - number of decimal places to show (pad with zeroes on the 
++ $places - (> 0) number of decimal places to show (pad with zeroes on the 
             end if needed, or round to the desired precision)
 + :$trim - shape the fractional output by removing any sign and removing
            a decimal point and all following zeroes for zero values
