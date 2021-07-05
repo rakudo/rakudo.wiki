@@ -1,10 +1,10 @@
 # Introduction
 
-I recently proposed adding a 'modf' routine to the Raku core and made an elementary start at it, but soon realized it is not a trivial task due to numerical issues (see closed PR #4432). A proper implementation in Raku would use the power inherent in the language to handle very large numbers. In the rest of this article I will present my view on implementing the routine.
+I recently proposed adding a 'modf' routine to the Raku core and made an elementary start at it, but soon realized it is not a trivial task due to numerical issues (see closed PR #4432). A proper implementation in Raku would use the power inherent in the language to handle very large numbers. In the rest of this article I will present my current view on implementing the routine from the user's view.
 
 ## General definition of 'modf'
 
-1. Given a number, return a two-element list of the integral and fractional parts of the number. 
+1. Given a number, return a two-element list of the integral and fractional parts of the number (both parts as base 10 values).
 
 2. If the number is an integer, return zero as the fractional part.
 
@@ -16,12 +16,24 @@ I recently proposed adding a 'modf' routine to the Raku core and made an element
 
 2. There will be one or more optional parameters to allow the caller shape the return values.
 
-The following table shows various input formats and what is expected to be returned. Although not evident in the table, the allomorph output values will be bracketed by the approptiate quoting style to retain the string appearance as shown.
+The following table shows various input formats and what is expected to be returned. Although not evident in the table, the allomorph output values will be bracketed by the appropriate quoting style to retain the string appearance as shown.
 
 Input | Integral Part | Fractional Part
 |:---   |:---           |:---
 1.2     | 1             | 0.2
 -1      | -1            | -0.0
 1e-10   | 0             | 0.0000000001
-0x10.1  | 16            | 0.625
+0x10.1  | 16            | 0.0625
 12      | 12            | 0.0
+
+# Signature
+    sub modf($x, $places?, :$trim --> List) {...}
+
+where
++ $x - input number
++ $places - number of decimal places to show (pad with zeroes on the 
+            end if needed, or round to the desired precision)
++ :$trim - shape the fractional output by removing any sign and removing
+           a decimal point and all following zeroes for zero values
+
+
