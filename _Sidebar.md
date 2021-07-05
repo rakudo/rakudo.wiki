@@ -6,7 +6,7 @@
 
 ### [Rakudo Users](dev-introduction)
 
-### [Modf proposal](modf routine)
+### [Modf proposal](modf-routine)
 
 ### [Raku POD](pod6-specs)
 
