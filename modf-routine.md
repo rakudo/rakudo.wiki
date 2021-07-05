@@ -15,3 +15,10 @@ I recently proposed adding a 'modf' routine to the Raku core and made an element
 1. The returned values will be allomorphs.
 
 2. There will be one or more optional parameters to allow the caller shape the return values.
+
+The following table shows various input formats and what is expected to be returned. Although not evident in the table, the allomorph output values will be bracketed by the approptiate quoting style to retain the string appearance as shown.
+
+Input | Integral Part | Fractional Part
+|     |               |
+1.234 |               |
+-1.2
