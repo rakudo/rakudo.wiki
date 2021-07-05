@@ -1,6 +1,6 @@
 # Introduction
 
-I recently proposed adding a 'modf' routine to the Raku core and made an elementary start at it, but soon realized it is not a trivial task due to numerical issues (see closed PR #4432). A proper implementation in Raku would use the power inherent in the language to handle very large numbers. In the rest of this article I will present my current view on implementing the routine from the user's view.
+I recently proposed adding a 'modf' routine to the Raku core and made an elementarym start at it, but soon realized it is not a trivial task due to numerical issues (see closed PR #4432). A proper implementation in Raku would use the power inherent in the language to handle very large numbers. In the rest of this article I will present my current view on implementing the routine from the user's view.
 
 ## General definition of 'modf'
 
@@ -29,11 +29,11 @@ Input | Integral Part | Fractional Part
 12      | 12            | 0.0
 
 ## Signature
-    sub modf($x, $places?, :$trim --> List) {...}
+    sub modf($x, Int $places? where { $x > 0 }, :$trim = 0 --> List) {...}
 
 where
 + $x - input number
-+ $places - (> 0) number of decimal places to show (pad with zeroes on the 
++ $places - number of decimal places to show (pad with zeroes on the 
             end if needed, or round to the desired precision)
 + :$trim - shape the fractional output by removing any sign and removing
            a decimal point and all following zeroes for zero values
