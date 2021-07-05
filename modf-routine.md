@@ -1,6 +1,8 @@
 # Introduction
 
-I recently proposed adding a 'modf' routine to the Raku core and made an elementarym start at it, but soon realized it is not a trivial task due to numerical issues (see closed PR #4432). A proper implementation in Raku would use the power inherent in the language to handle very large numbers. In the rest of this article I will present my current view on implementing the routine from the user's view.
+I recently proposed adding a 'modf' routine to the Raku core and made an elementary start at it, but soon realized it is not a trivial task due to numerical issues (see closed PR #4432). A proper implementation in Raku would use the power inherent in the language to handle very large numbers, and the returned parts should be correct for those numbers as imput to modf.
+
+In the rest of this article I will present my current view on implementing the routine from the user's view.
 
 ## General definition of 'modf'
 
