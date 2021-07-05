@@ -14,9 +14,9 @@ In the rest of this article I will present my current view on implementing the r
 
 ## Additional features in Raku
 
-1. The returned values will be allomorphs.
+1. The returned values will be in a `List` of two allomorphs.
 
-2. There will be one or more optional parameters to allow the caller to shape the return values.
+2. There will be two optional parameters to allow the caller to shape the return values.
 
 ## Signature
     sub modf($x, Int $places? where { $x > 0 }, :$trim = 0 --> List) {...}
