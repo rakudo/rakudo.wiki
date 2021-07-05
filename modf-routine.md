@@ -22,7 +22,7 @@ In the rest of this article I will present my current view on implementing the r
     sub modf($x, Int $places? where { $x > 0 }, :$trim = 0 --> List) {...}
 
 where
-+ $x - input number
++ $x - input number (as a number, allomorph, or string)
 + $places - number of decimal places to show (pad with zeroes on the 
             end if needed, or round to the desired precision)
 + :$trim - shape the fractional output by removing any sign and removing
