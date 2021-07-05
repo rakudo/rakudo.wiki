@@ -1,6 +1,8 @@
-I have proposed adding a 'modf' routine to the Raku core and made an elementary start at it, but soon realized it is not a trivial task due to numerical issues (see closed PR #4432). A proper implementation in Raku would use the power inherent in the language to handle very large numbers. In the rest of this article I will present my view on implementing the routine.
+# Introduction
 
-# General definition of 'modf'
+I recently proposed adding a 'modf' routine to the Raku core and made an elementary start at it, but soon realized it is not a trivial task due to numerical issues (see closed PR #4432). A proper implementation in Raku would use the power inherent in the language to handle very large numbers. In the rest of this article I will present my view on implementing the routine.
+
+## General definition of 'modf'
 
 1. Given a number, return a two-element list of the integral and fractional parts of the number. 
 
@@ -8,8 +10,8 @@ I have proposed adding a 'modf' routine to the Raku core and made an elementary 
 
 3. Both parts will have the sign of the input.
 
-# Additional
+### Additional features in Raku
 
 1. The returned values will be allomorphs.
 
-2. There will be one or more parameters to shape the return values.
+2. There will be one or more optional parameters to allow the caller shape the return values.
