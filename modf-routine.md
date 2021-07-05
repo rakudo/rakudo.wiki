@@ -10,11 +10,13 @@ I recently proposed adding a 'modf' routine to the Raku core and made an element
 
 3. Both parts will have the sign of the input.
 
-### Additional features in Raku
+## Additional features in Raku
 
 1. The returned values will be allomorphs.
 
 2. There will be one or more optional parameters to allow the caller to shape the return values.
+
+## Examples
 
 The following table shows various input formats and what is expected to be returned. Although not evident in the table, the allomorph output values will be bracketed by the appropriate quoting style to retain the string appearance as shown.
 
@@ -26,7 +28,7 @@ Input | Integral Part | Fractional Part
 -0x10.1 | -16           | -0.0625
 12      | 12            | 0.0
 
-# Signature
+## Signature
     sub modf($x, $places?, :$trim --> List) {...}
 
 where
