@@ -34,13 +34,13 @@ where
 
 The following table shows various input formats and what is expected to be returned. Although not evident in the table, the allomorph output values will be bracketed by the appropriate quoting style to retain the string appearance as shown.
 
-Input   | Integral Part | Fractional Part | Trimmed Fractional Part
-|:---   |:---           |:---             | :---
-1.2     | 1             | 0.2             | (no change)
--1      | -1            | -0.0            | 0
-1e-10   | 0             | 0.0000000001    | (no change)
--0x10.1 | -16           | -0.0625         | 0.0625
-12      | 12            | 0.0             | 0
+Input   | Integral Part | Fractional Part | Digits    | Trimmed Fractional Part
+|:---   |:---           |:---             |:--        | :---
+1.2     | 1             | 0.2             | (default) | (no change)
+-1      | -1            | -0.0            | (default) | 0
+1e-10   | 0             | 0.0000000001    | 10        | (no change)
+-0x10.1 | -16           | -0.0625         | (default) | 0.0625
+12      | 12            | 0.0             | (default) | 0
 
 
 
