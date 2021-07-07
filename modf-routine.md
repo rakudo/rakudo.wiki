@@ -34,7 +34,7 @@ where
 
 The following table shows various input formats and what is expected to be returned. Although not evident in the table, the allomorph output values will be bracketed by the appropriate quoting style to retain the string appearance as shown.
 
-Input   | Integral Part | Fractional Part | Digits    | Trimmed Fractional Part
+Input   | Integral Part | Fractional Part | Digits    | Shaped Fractional Part
 |:---   |:---           |:---             |:--        | :---
 1.2     | 1             | 0.2             | (default) | (no change)
 -1      | -1            | -0.0            | (default) | 0
