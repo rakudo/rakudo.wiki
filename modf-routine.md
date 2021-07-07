@@ -20,14 +20,14 @@ In the rest of this article I will present my current view on implementing the r
 
 ## Signature
 
-    sub modf($x, $places?, :$trim = 0 --> List) {...}
+    sub modf($x, $places?, :$shape = 0 --> List) {...}
 
 where
 
 + $x - input number (as a number, allomorph, or string)
 + $digits - number of decimal places to show (pad with zeroes on the 
             end if needed, or round to the desired precision)
-+ :$trim - shape the fractional output by removing any sign and removing
++ :$shape - shape the fractional output by removing any sign and removing
            a decimal point and all following zeroes for zero values
 
 ## Examples
