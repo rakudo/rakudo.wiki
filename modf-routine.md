@@ -20,7 +20,7 @@ In the rest of this article I will present my current view on implementing the r
 
 ## Signature
 
-    sub modf($x, $digits?, :$shape = 0 --> List) {...}
+    sub modf($x, $digits?, :$shape --> List) {...}
 
 where
 
