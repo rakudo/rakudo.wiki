@@ -5,8 +5,10 @@ New in 2021.07:
   + Additions:
     + Make `cmp` routine work properly on `Iterator`, `Seq`, `Uni`, native arrays and empty `List`s
       [efb3116a][f3ff0621][76714ca4][39ba8884]
+    + Add the `ACCEPTS(Uni)` method on `Uni` candidate [6b6459f3]
     + Implement `last` and `next` with a value for `6.e` language revision
-      [402ea056][2542a0ac][a5d81353][0761d4b2]
+      [402ea056][2542a0ac][a5d81353][0761d4b2][47ebc86c][a2faac4b]
+      [e777fc4f][4f190875][21576423]
     + Properly support nearly all HTML5 entities in Pod `E<>` formatting code [910179d7]
     + Allow `Ctrl-C` to stop entry in REPL  [cf7b4f18]
     + Add `⩶` and `⩵` as Unicode synonyms for `===` and `==` [eab780f3]
@@ -14,7 +16,9 @@ New in 2021.07:
     + Deprecate the `status` method on `Proc` in place of `exitcode` and `signal` methods
       [249fdba2][2fd458cc]
   + Build System:
+    + Tidy and improve cleanup rules [e771bd8a]
   + Changes:
+    + Allow `add` method on `IO::Path` to take multiple values (e.g. `"foo".IO.add(<bar baz>)`) [b4d33982]
   + Efficiency:
     + Optimize calls to `map` [a8f144cc][38626c68]
     + Optimize loops without phasers for one and two arguments case [265888ce]
@@ -30,7 +34,6 @@ New in 2021.07:
       [8eae05b9][2d396ae7][6e66c2e5][24b0df8a]
     + Fix `unimatch` for non-base properties [0a1256af]
   + Internal:
-    + Build: Tidy and improve cleanup rules [e771bd8a]
     + Implement support for `moar::hllincludes` config variable [a96bfdc2][552f2810]
     + Fix binary release `set-env.*` scripts with space in path [a4a46e3c]
     + `Rakudo::Iterator::UnendingValue` no longer a `PredictiveIterator` [917d674b]
@@ -38,12 +41,12 @@ New in 2021.07:
     + `PredictiveIterator` provides own `push-until-lazy` [7cf3927d]
     + Various internal fixes and improvements
       [5976e30e][bdc5092f][1bd0411c][f2959ad5][ddc7c9ff][9c69b7d5]
-      [941349d0][eae82f09][2efe4302][7f5f60e8]
+      [941349d0][eae82f09][2efe4302][7f5f60e8][22f78f4e][9bf1e1c2]
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
     + Other: [1f0122ef][d6dc3e0e][f7e9b92d][944fc149][96a1c494][14f2f05f][afab892d]
-    + Minor: 
-    + Bumps: [853dc393][8f6e41ea][2bf59702]
-    + Merge Commits: [cd017062][eab5fcd0][37dd25f6][772711ad][ad94ef1d][27929357][6b186020][2a13c31b][3f5271bc][1e6d93c2][68b08a35][798878cd][6eea2621]
-    + Reverts: [06ae4cf4][af50f628][dba9f56a][6928d208][a124df83][a3b79397][1ed28638][6dbe45ee][d8281722][271b64f0]
+    + Minor: [64b38ba3]
+    + Bumps: [853dc393][8f6e41ea][2bf59702][f4b4bc1d][ac92caa8]
+    + Merge Commits: [cd017062][eab5fcd0][37dd25f6][772711ad][ad94ef1d][27929357][6b186020][2a13c31b][3f5271bc][1e6d93c2][68b08a35][798878cd][6eea2621][f1959972]
+    + Reverts: [06ae4cf4][af50f628][dba9f56a][6928d208][a124df83][a3b79397][1ed28638][6dbe45ee][d8281722][271b64f0][b0caab5b]
