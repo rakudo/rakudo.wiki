@@ -17,6 +17,7 @@ New in 2021.07:
       [249fdba2][2fd458cc]
   + Build System:
     + Tidy and improve cleanup rules [e771bd8a]
+    + Support creating an MSI installer [4e93b84e]
   + Changes:
     + Allow `add` method on `IO::Path` to take multiple values (e.g. `"foo".IO.add(<bar baz>)`) [b4d33982]
   + Efficiency:
@@ -48,5 +49,5 @@ New in 2021.07:
     + Other: [1f0122ef][d6dc3e0e][f7e9b92d][944fc149][96a1c494][14f2f05f][afab892d]
     + Minor: [64b38ba3]
     + Bumps: [853dc393][8f6e41ea][2bf59702][f4b4bc1d][ac92caa8]
-    + Merge Commits: [cd017062][eab5fcd0][37dd25f6][772711ad][ad94ef1d][27929357][6b186020][2a13c31b][3f5271bc][1e6d93c2][68b08a35][798878cd][6eea2621][f1959972]
+    + Merge Commits: [cd017062][eab5fcd0][37dd25f6][772711ad][ad94ef1d][27929357][6b186020][2a13c31b][3f5271bc][1e6d93c2][68b08a35][798878cd][6eea2621][f1959972][694a36ec]
     + Reverts: [06ae4cf4][af50f628][dba9f56a][6928d208][a124df83][a3b79397][1ed28638][6dbe45ee][d8281722][271b64f0][b0caab5b]
