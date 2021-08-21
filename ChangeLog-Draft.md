@@ -5,8 +5,9 @@ New in 2021.08:
   + Additions:
     + Enable rendering of nested blocks in the `Pod::To::Text` module [07517164][27f7924e][36de39f6]
   + Changes:
-    + Raise priority of `let` and `temp` operators compared to `.=`, `.` and auto-increment, making `let $foo .= &{ Nil }` work
-      more intuitively compared to `(let $foo) .= &{ Nil }` as was necessary before [ca40fca0]
+    + Raise priority of `let` and `temp` operators compared to `.=`, `.` and
+      auto-increment, making `let $foo .= &{ Nil }` work more intuitively compared to
+      `(let $foo) .= &{ Nil }` as was necessary before [ca40fca0][723e7488]
     + Change the `Scalar.WHICH` method implementation, fixing the semantics to reflect
       that `Scalar` is not a value object [56fce9e7]
   + Efficiency:
