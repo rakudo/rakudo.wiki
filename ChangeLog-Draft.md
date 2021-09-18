@@ -1,6 +1,6 @@
 **⚠ Feel free to edit this page.**
 
-New in 2021.08:
+New in 2021.09:
 
   + Additions:
     + Introduce the `safe-snapper` module. It is a shorthand
