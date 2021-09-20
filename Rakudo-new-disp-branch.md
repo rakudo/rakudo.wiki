@@ -1,8 +1,12 @@
 # Blockers
 As of Sep-20 the following items are considered blockers to merging the new-disp branch to main.
 
+* Programs involving continuations (`gather`/`take`, `await`) cannot be profiled
+
 # Other issues
 
 These issues should not block the merge, but need to be addressed before the next release
 
+* 2 spectest failures under `BLOCKING`+`NODELAY`
 * On windows, running 'make test' with TEST_JOBS > 1 causes sporadic failures in nativecall tests. Different tests fail each time; running the tests one at a time do not fail.
+* JIT of `sp_bindcomplete` blocks JIT of quite a lot of routines
