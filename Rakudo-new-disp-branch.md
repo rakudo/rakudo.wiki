@@ -9,4 +9,4 @@ These issues should not block the merge, but need to be addressed before the nex
 
 * 2 spectest failures under `BLOCKING`+`NODELAY`
 * On windows, running 'make test' with TEST_JOBS > 1 causes sporadic failures in nativecall tests. Different tests fail each time; running the tests one at a time do not fail.
-* JIT of `sp_bindcomplete` blocks JIT of quite a lot of routines
+* ~JIT of `sp_bindcomplete` blocks JIT of quite a lot of routines~
