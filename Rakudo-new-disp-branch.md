@@ -2,6 +2,7 @@
 As of Sep-20 the following items are considered blockers to merging the new-disp branch to main.
 
 * ~Programs involving continuations (`gather`/`take`, `await`) cannot be profiled~
+* There is a problem with the expr jit, some templates(s) is causing `JIT ERROR: Negative offset for dynamic label 185` if you set `MVM_JIT_DEBUG=1`.
 
 # Other issues
 
