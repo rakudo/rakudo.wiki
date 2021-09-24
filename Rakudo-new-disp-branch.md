@@ -2,7 +2,6 @@
 As of Sep-24 the following items are considered blockers to merging the new-disp branch to main.
 
 * ~Programs involving continuations (`gather`/`take`, `await`) cannot be profiled~
-* Need another blin run to check current status
 
 Blin results from Fri 24 Sep 17:31:14:
 
