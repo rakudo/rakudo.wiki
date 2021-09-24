@@ -1,7 +1,7 @@
 # Merge Blockers
 As of Sep-24 the following items are considered blockers to merging the new-disp branch to main.
 
-- [ ] Programs involving continuations (`gather`/`take`, `await`) cannot be profiled
+- [X] Programs involving continuations (`gather`/`take`, `await`) cannot be profiled
 
 Blin results from Fri 24 Sep 17:31:14:
 
