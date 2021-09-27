@@ -5,7 +5,7 @@ As of Sep-24 the following items are considered blockers to merging the new-disp
 
 Blin results from Fri 24 Sep 17:31:14:
 
-- [ ] Spit (Parameterizer callback must be a code handle)
+- [X] Spit (Parameterizer callback must be a code handle) ([pull request sent](https://github.com/spitsh/spitsh/pull/11))
 - [ ] Slang::SQL (No such method 'ACCEPTS' for invocant of type 'VMNull')
 - [ ] Services::PortMapping (Oversize callstack)
 - [ ] CSS::Properties CSS::Module CSS::TagSet (This type cannot unbox to a native string: P6opaque, Scalar)
