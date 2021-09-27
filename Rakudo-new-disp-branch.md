@@ -10,6 +10,7 @@ Blin results from Fri 24 Sep 17:31:14:
 - [X] Services::PortMapping (Oversize callstack) (fixed in MoarVM 09d4d26)
 - [X] CSS::Properties CSS::Module CSS::TagSet (This type cannot unbox to a native string: P6opaque, Scalar) (fixed in Rakudo 9a6c46c)
 - [X] hide-methods
+- [ ] HTML::Canvas (`Type check failed in assignment to @*SEEN[0]; expected Mu but got Int (1)`(
 
 # Release blockers
 
