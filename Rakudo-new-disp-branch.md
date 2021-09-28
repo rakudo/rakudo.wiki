@@ -6,11 +6,11 @@ As of Sep-24 the following items are considered blockers to merging the new-disp
 Blin results from Fri 24 Sep 17:31:14:
 
 - [X] Spit (Parameterizer callback must be a code handle) ([pull request sent](https://github.com/spitsh/spitsh/pull/11))
-- [X] Slang::SQL (No such method 'ACCEPTS' for invocant of type 'VMNull') (fixed in [rakudo 8e7e2e3](https://github.com/rakudo/rakudo/commit/8e7e2e3))
-- [X] Services::PortMapping (Oversize callstack) (fixed in https://github.com/MoarVM/MoarVM/commit/09d4d26)
-- [X] CSS::Properties CSS::Module CSS::TagSet (This type cannot unbox to a native string: P6opaque, Scalar) (fixed in https://github.com/rakudo/rakudo/commit/9a6c46c)
+- [X] Slang::SQL (No such method 'ACCEPTS' for invocant of type 'VMNull') (fixed in rakudo [8e7e2e3](https://github.com/rakudo/rakudo/commit/8e7e2e3))
+- [X] Services::PortMapping (Oversize callstack) (fixed in MoarVM [09d4d26](https://github.com/MoarVM/MoarVM/commit/09d4d26))
+- [X] CSS::Properties CSS::Module CSS::TagSet (This type cannot unbox to a native string: P6opaque, Scalar) (fixed in rakudo [9a6c46c](https://github.com/rakudo/rakudo/commit/9a6c46c))
 - [X] hide-methods
-- [X] [HTML::Canvas](https://raku.land/cpan:WARRINGD/HTML::Canvas) (`Type check failed in assignment to @*SEEN[0]; expected Mu but got Int (1)`) (fixed in Rakudo 9053738d5)
+- [X] [HTML::Canvas](https://raku.land/cpan:WARRINGD/HTML::Canvas) (`Type check failed in assignment to @*SEEN[0]; expected Mu but got Int (1)`) (fixed in rakudo [9053738d5](https://githu.com/rakudo/rakudo/9053738d5))
 
 # Release blockers
 
