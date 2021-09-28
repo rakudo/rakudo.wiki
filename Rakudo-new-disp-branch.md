@@ -15,7 +15,7 @@ Blin results from Fri 24 Sep 17:31:14:
 # Release blockers
 
 These issues should not block the merge, but need to be addressed before the next release
-- [ ] `nmake install` currently failing on windows (build completes, but the install step using rakudo itself fails). - @coke investigating; not a blocker since this was working until very recently and we should be able to find the commit and address it. (appears to be in nqp/moarvm)
+- [ ] `nmake install` currently failing on windows (build completes, but the install step using rakudo itself fails). - @coke investigating; not a blocker since this was working until very recently and we should be able to find the commit and address it. (works with MVM_JIT_DISABLE=1)
 - [X] JIT of `sp_bindcomplete` blocks JIT of quite a lot of routines
 - [X] There is a problem with some template in the expr jit, you can see errors such as `JIT ERROR: Negative offset for dynamic label 185` if you set `MVM_JIT_DEBUG=1`.
 - [ ] 1 spectest failure under `BLOCKING`+`NODELAY`
