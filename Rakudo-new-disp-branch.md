@@ -6,7 +6,7 @@ As of Sep-24 the following items are considered blockers to merging the new-disp
 Blin results from Fri 24 Sep 17:31:14:
 
 - [X] Spit (Parameterizer callback must be a code handle) ([pull request sent](https://github.com/spitsh/spitsh/pull/11))
-- [X] Slang::SQL (No such method 'ACCEPTS' for invocant of type 'VMNull') (fixed in Rakudo 8e7e2e3)
+- [X] Slang::SQL (No such method 'ACCEPTS' for invocant of type 'VMNull') (fixed in Rakudo/8e7e2e3)
 - [X] Services::PortMapping (Oversize callstack) (fixed in MoarVM 09d4d26)
 - [X] CSS::Properties CSS::Module CSS::TagSet (This type cannot unbox to a native string: P6opaque, Scalar) (fixed in Rakudo 9a6c46c)
 - [X] hide-methods
