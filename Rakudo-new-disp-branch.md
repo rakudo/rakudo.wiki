@@ -1,13 +1,11 @@
 # Merge Blockers
 As of Sep-29 the following items are considered blockers to merging the new-disp branch to main.
 
-- [X] Programs involving continuations (`gather`/`take`, `await`) cannot be profiled
+_N/A_
 
 # Release blockers
 
 These issues should not block the merge, but need to be addressed before the next release
-- [X] JIT of `sp_bindcomplete` blocks JIT of quite a lot of routines
-- [X] There is a problem with some template in the expr jit, you can see errors such as `JIT ERROR: Negative offset for dynamic label 185` if you set `MVM_JIT_DEBUG=1`.
 - [ ] 1 spectest failure under `BLOCKING`+`NODELAY`
 - [ ] `callwith` arg changes might not stick between different kinds of dispatcher; needs investigating and fixing
 
