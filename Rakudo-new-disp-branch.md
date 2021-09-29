@@ -3,11 +3,6 @@ As of Sep-29 the following items are considered blockers to merging the new-disp
 
 - [X] Programs involving continuations (`gather`/`take`, `await`) cannot be profiled
 
-Blin results from Wed 29 Sep 13:33:21:
-
-- [ ] BioPerl6, HTTP::Request::FormData, SupplyTimeWindow (`Unexpected multi dispatch step VMNull`)
-- [ ] Grammar::Profile::Simple (a potential regression)
-
 # Release blockers
 
 These issues should not block the merge, but need to be addressed before the next release
