@@ -1,7 +1,3 @@
-# Merge Blockers
-As of Sep-29 the following items are considered blockers to merging the new-disp branch to main.
-
-_N/A_
 
 # Release blockers
 
