@@ -22,6 +22,7 @@ New in 2021.09:
     + Don't lose concurrent modifications to `%!conc_table` [72bc5623]
     + Fix potential race in `Metamodel::Concretization` [d666dfe8]
     + Make the default scheduler properly see `RAKUDO_MAX_THREADS` env variable [b14d404a]
+    + Properly handle heredocs extending past a block []
   + Internal:
     + Support `ROAST_TIMING_SCALE` in telemetry tests [9681a093]
     + Fix false positive in basic telemetry test [c0a6823b]
