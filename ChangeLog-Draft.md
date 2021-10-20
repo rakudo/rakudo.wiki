@@ -14,6 +14,7 @@ New in 2021.10:
   + Fixes:
     + Fix displaying a warning when using `is` routine from the `Test` module
       when comparing objects where calling `.Str` is impossible [69aaa424]
+    + Prevent heredocs from improperly using block variables when continuing after the block [308d685](https://github.com/rakudo/rakudo/pull/4567)
   + Internal:
 
 
