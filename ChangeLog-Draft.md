@@ -82,6 +82,6 @@ New in 2021.10:
   + IGNORE&DELETE:
     + Other: [1e25f4fc][4bca3e65]
     + Minor: [c99ffc51][d6be10ed][59debb4e]
-    + Bumps: [ef95fe2e][6d45da84][bcd3ae06]b1200b65][b1200b65][bcd3ae06][ef95fe2e][6d45da84]
+    + Bumps: [ef95fe2e][6d45da84][bcd3ae06][b1200b65][b1200b65][bcd3ae06][ef95fe2e][6d45da84]
     + Merge Commits: [28303d0c][b2bfa4de][1d8bf66a][308d6856][067bef4d][1ddd6e7f][59d12ec8][57997147][9e6b1cc7][ec65ffc8]
     + Reverts: 
