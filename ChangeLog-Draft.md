@@ -30,25 +30,58 @@ New in 2021.10:
       [25d2f634][5d07d600][1f172ecb][5dedf062][20a3ed03][79e5919b]
       [605cd8e5][61f6984b][96e15cf5][439fc5bd][7583f21e][fa4efbf1]
       [52338a0c][b8183107][84b1820c][f496be1d][edf17b3d][9d7d164c]
-      
+      [c1a89bc0][1253f4bd][c0098e3f][ebd03058][3e5e217f][cee2053c]
+      [9e7499ed][a267025f][33a6655e][fd383374][1220a3ec][a638cf61]
+      [c1a89bc0][1253f4bd][c0098e3f][ebd03058][3e5e217f][cee2053c]
+      [9e7499ed][a267025f][33a6655e][fd383374][1220a3ec][a638cf61]
+      [c61d91a6][65b5b4a9][e7fee3ac][b63ff146][0400253c][6d05ce36]
+      [90e650cf][73b82cf2][02d4e74f][336d488b][34df830a][558dccc0]
+      [d2d21236][6d395816][72d9a0de][e8910a4e][e19bcbf2][d4062aa0]
+      [69fb2d79][9441ef4a][8668ebf0][a04fe6c0][fab8e646][39b60a2c]
+      [383a2fb2][36664650][2afbf2a2][7ff1a8a2][0805986b][a0c5c20e]
+      [009f4d39][1bc136ac][0d4ba023][4d25d5d9][4c2be058][2051e7e6]
+      [d9d30744][0da1bec2][41d478e8][45d642f6][0f323688][36738fac]
+      [2ee73dbf][dc2efba6][b8e55656][8504a9a9][dfb8446b][080f772c]
+      [19e0c985][4830a042][f488a6e8][305afb75][9a277af2][77a186f2]
+      [3513296b][3ad1a93f][ebe6682d][32f1e20e][0b6f3b33][c412cd76]
+      [de5ee1e8][0259d451][d2c88868][bfd8a36b][583a6da5][133807ca]
+      [9ea760d8][dd2b274f][38f6f873][21271aa5][cddcdb71][191fbba9]
+      [ff92bac5][aa728ef7][40bf3f3e][8d1f24f9][ca3355a8][d6d90f41]
+      [02c13fad][8fc643ec][b34ae24a]
+  + Deprecations:
+   + The `$*PERL` variable usage will warn starting from `6.e` language release,
+     using `$*RAKU` is preferred now [11fd2d70][3dc4aca2]
   + Additions:
-      
+    + Add Cool.Version coercer [dab7404c]
   + Changes:
     + De-unicodify `Raku` and `Rakudo` in the welcome message [ba15173f]
-  + Efficiency:
-
   + Fixes:
+    + Fix a bug where using a signature constraint with a named callable parameter did not work
+      [e9a0b18c][9c2cc9c2][ffb587f2][51968148][d47185eb]
+    + Make sure name suggestions shown in the `X::Method::NotFound` exception are properly sorted
+      [0152e3c3][569f90ea]
+    + Fix a bug in module loading preventing the `Inline::Python` module to be loaded twice
+      from different locations [88862a9f]
+    + Ensure symbols installed into `GLOBAL` during loading of a compunit are not lost [0cb2cb50][bb607b6b]
+    + Fix loading wrong version of a module among ones with the same name happening in some cases [33296d40]
+    + Fix overwriting of the `.repo-id` file in some cases [fbb5228e][bc2cac13]
+    + Fix `require` of a package with globally existing class names [d4f7d174]
     + Fix displaying a warning when using `is` routine from the `Test` module
       when comparing objects where calling `.Str` is impossible [69aaa424]
     + Prevent heredocs from improperly using block variables when continuing after the block [a78c9f0d]
+    + Fix a bug where calling `substr` method on a `Str` object without arguments led to infinite loop [93f0d86f]
   + Internal:
-
-
+    + Log event of exhausting system threads when `RAKUDO_SCHEDULER_DEBUG` env var is enabled [ffaf453d]
+    + Pass `lib` in `RAKULIB` instead of `-I` in the `harness6` script [e09df02c]
+    + Rewrite `INDIRECT_NAME_LOOKUP` [431c3d6b]
+    + Use `$*RAKU` instead of `$*PERL` in more places [ff6951f5]
+    + Add `:override` parameter to `Rakudo::Internals.REGISTER-DYNAMIC` [4b8b566a]
+    + Consistently use a number for value in name suggestions hash [c99ffc51]
 
 <br><br><br><br><br><br>
   + IGNORE&DELETE:
-    + Other: 
-    + Minor: [c99ffc51fe897bd6943f4dfd89b8d53476c87625]
-    + Bumps: 
-    + Merge Commits: [28303d0c][b2bfa4de]
+    + Other: [1e25f4fc][4bca3e65]
+    + Minor: [c99ffc51][d6be10ed][59debb4e]
+    + Bumps: [ef95fe2e][6d45da84][bcd3ae06]b1200b65]
+    + Merge Commits: [28303d0c][b2bfa4de][1d8bf66a][308d6856][067bef4d][1ddd6e7f][59d12ec8][57997147][9e6b1cc7]
     + Reverts: 
