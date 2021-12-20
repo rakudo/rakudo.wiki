@@ -1,87 +1,114 @@
 **⚠ Feel free to edit this page.**
 
-New in 2021.10:
+New in 2021.12:
 
-  + SPECIAL NOTES:
-    + Introduce a new dispatch mechanism, including more general
-      and efficient handling of various language constructs.
-      For more info see  [The new MoarVM dispatch mechanism is here!](https://6guts.wordpress.com/2021/09/29/the-new-moarvm-dispatch-mechanism-is-here/)
-      [d557f72b][3e086599][1f359956][959eaeab][dc456a1a][a114255c]
-      [055ca78b][4e5e5329][41de71cf][4ecb1995][83f66c59][482f2561]
-      [5c72c7b0][1023c381][8bd88c2e][d9b75e82][7d5f251c][10e5e32b]
-      [54c085e9][e20ee30f][54f2d5ec][34d48682][69d8d938][734ecd2f]
-      [b6359402][68aaeb1e][75a9cb65][52587136][38407083][d28a8aff]
-      [3c5193d1][db03d022][e598691a][39cc4ee7][2b189a51][074c5fc7]
-      [03b524dc][a42047fe][42b52ec9][997af70f][66dc358b][4302f94d]
-      [f146f705][306a9e02][b4bb83c2][0d2db69c][b42f34e9][8ba49228]
-      [868c05ff][90410697][753d269a][4f9ac059][8cc60acc][8845d57a]
-      [71086d4f][c58d69eb][1360ffe1][3dd4314d][4956784e][db543fc6]
-      [3aeb8e31][1ca8b728][417d17c5][8fc8a7f8][fba37c5b][85d4aaee]
-      [dda0ea03][2baa490b][50fcef71][419d21a6][6e4a5420][21680e1f]
-      [ccf7fa59][ca4d3f76][5973a1c6][5b4ee2e5][533978d0][192821f8]
-      [c34964b3][7f15f505][39eb6778][049d1300][6bd5a86b][7055e93c]
-      [df9c3939][26ee39e1][258610e8][fd9d62be][cff8e98f][9b39ae14]
-      [269d9394][610a6c81][5d93c2ea][8b52034d][7e9aa39b][ce7e94e6]
-      [29973253][13cae29b][b21bf9a8][7816de91][1c2b7149][c6342f8d]
-      [de24aac1][ddcaf413][67501437][1355f036][3ebee705][1ab7674b]
-      [8e760be0][4c14af68][25f0ef88][fa5b82af][dafb08cf][daa954fa]
-      [652079e7][7afa7bf6][dc070055][11e73132][4e0ceea0][cf46a3c6]
-      [8e20ea60][d17f00b5][5ba7cf0a][885f4ab5][84da856a][f8fa8844]
-      [25d2f634][5d07d600][1f172ecb][5dedf062][20a3ed03][79e5919b]
-      [605cd8e5][61f6984b][96e15cf5][439fc5bd][7583f21e][fa4efbf1]
-      [52338a0c][b8183107][84b1820c][f496be1d][edf17b3d][9d7d164c]
-      [c1a89bc0][1253f4bd][c0098e3f][ebd03058][3e5e217f][cee2053c]
-      [9e7499ed][a267025f][33a6655e][fd383374][1220a3ec][a638cf61]
-      [c1a89bc0][1253f4bd][c0098e3f][ebd03058][3e5e217f][cee2053c]
-      [9e7499ed][a267025f][33a6655e][fd383374][1220a3ec][a638cf61]
-      [c61d91a6][65b5b4a9][e7fee3ac][b63ff146][0400253c][6d05ce36]
-      [90e650cf][73b82cf2][02d4e74f][336d488b][34df830a][558dccc0]
-      [d2d21236][6d395816][72d9a0de][e8910a4e][e19bcbf2][d4062aa0]
-      [69fb2d79][9441ef4a][8668ebf0][a04fe6c0][fab8e646][39b60a2c]
-      [383a2fb2][36664650][2afbf2a2][7ff1a8a2][0805986b][a0c5c20e]
-      [009f4d39][1bc136ac][0d4ba023][4d25d5d9][4c2be058][2051e7e6]
-      [d9d30744][0da1bec2][41d478e8][45d642f6][0f323688][36738fac]
-      [2ee73dbf][dc2efba6][b8e55656][8504a9a9][dfb8446b][080f772c]
-      [19e0c985][4830a042][f488a6e8][305afb75][9a277af2][77a186f2]
-      [3513296b][3ad1a93f][ebe6682d][32f1e20e][0b6f3b33][c412cd76]
-      [de5ee1e8][0259d451][d2c88868][bfd8a36b][583a6da5][133807ca]
-      [9ea760d8][dd2b274f][38f6f873][21271aa5][cddcdb71][191fbba9]
-      [ff92bac5][aa728ef7][40bf3f3e][8d1f24f9][ca3355a8][d6d90f41]
-      [02c13fad][8fc643ec][b34ae24a]
-  + Deprecations:
-   + The `$*PERL` variable usage will warn starting from `6.e` language release,
-     using `$*RAKU` is preferred now [11fd2d70][3dc4aca2]
-  + Additions:
-    + Add Cool.Version coercer [dab7404c]
-  + Changes:
-    + De-unicodify `Raku` and `Rakudo` in the welcome message [ba15173f]
-  + Fixes:
-    + Fix a bug where using a signature constraint with a named callable parameter did not work
-      [e9a0b18c][9c2cc9c2][ffb587f2][51968148][d47185eb]
-    + Make sure name suggestions shown in the `X::Method::NotFound` exception are properly sorted
-      [0152e3c3][569f90ea]
-    + Fix a bug in module loading preventing the `Inline::Python` module to be loaded twice
-      from different locations [88862a9f]
-    + Ensure symbols installed into `GLOBAL` during loading of a compunit are not lost [0cb2cb50][bb607b6b]
-    + Fix loading wrong version of a module among ones with the same name happening in some cases [33296d40]
-    + Fix overwriting of the `.repo-id` file in some cases [fbb5228e][bc2cac13]
-    + Fix `require` of a package with globally existing class names [d4f7d174]
-    + Fix displaying a warning when using `is` routine from the `Test` module
-      when comparing objects where calling `.Str` is impossible [69aaa424]
-    + Prevent heredocs from improperly using block variables when continuing after the block [a78c9f0d]
-    + Fix a bug where calling `substr` method on a `Str` object without arguments led to infinite loop [93f0d86f]
-  + Internal:
-    + Log event of exhausting system threads when `RAKUDO_SCHEDULER_DEBUG` env var is enabled [ffaf453d]
-    + Pass `lib` in `RAKULIB` instead of `-I` in the `harness6` script [e09df02c]
-    + Rewrite `INDIRECT_NAME_LOOKUP` [431c3d6b]
-    + Use `$*RAKU` instead of `$*PERL` in more places [ff6951f5]
-    + Add `:override` parameter to `Rakudo::Internals.REGISTER-DYNAMIC` [4b8b566a]
-    + Consistently use a number for value in name suggestions hash [c99ffc51]
++ Deprecations:
+
++ Additions:
+    + [99bc766e2] Add is-wrapped method to Routine (#4579)
+    + [d88d1cc0e] Introducing RAKUDO_PRECOMPILATION_PROGRESS
+    + [dba8dbb04] Add In Memoriam stub for David H. Adler
+    + [ad145b4c5] Add a IterationBuffer.new(iterable) candidate (#4599)
+    + [259d29b36] Add IterationBuffer.unshift/prepend methods (#4641)
+    + [1fc8cce31] Add knowledge about MacOS Monterey
+
++ Changes:
+    + [a8c579b6f] Remove tai-offset-nanos from CORE::.keys
+    + [d619e026f] Make .subst-mutate faster by simplifying proto
+    + [2204c7cbc] Make .match faster by simplifying proto
+    + [0dae67a60] Make .subst upto 1.9x as fast
+    + [8fd65670f] Remove redundant multi method list(QuantHash:U:)
+    + [82a9ca4fe] Replace some empty TWEAKs by "is built"s
+    + [85df0ba1a][3229ef12f][2df1d01a6][091005f35][9ad99eb93][441e103f8]
+      [0d84699c3][5de7faf40][e4b0ddf97][1fbeb4c6b][f9aa1d656] Better cope with
+      megamorphic callsites after new-disp
+    + [5db6a3441][138aca105][694f648b8][7b1887952][15a13ffc8] Support
+      Terminal::LineEditor in the Raku REPL
+    + [659874602] Change SetHash.values() from `is rw` to `is raw`
+    + [57387455d] Very simple ACCEPTS for Int:D vs Int:D (#4625)
+    + [641a86d54][832a84768][bf2a07fbd][856f1af0b] Get either parametric or
+      concrete roles in MRO when requested
+    + [8cb674ac1] Create checksums for release files
+    + [a31db709c] Clean up list of people to ask for rakudo.org access
+    + [92c490ee4] Micro-optiize IterationBuffer.append(IterationBuffer:D)
+    + [eb837deef] Remove support for use experimental :collation (#4616)
+    + [f67fb4ab2][30a7e94ed][889754d57][d46a826fe][ad5cc86f8][f20d448ea]
+      [452781f38][624f3a7ab][02539e962][3e3b5ca85][01470de88][a66332425]
+      [d5b98cf7f] New disp nativecall (#4629)
+    + [b3b4ca218] Update Release Guide to have actual information (#4639)
+    + [74c8c861f] Make Date.new(year,month,day) about 40% faster
+    + [ad1fddbb3] Make Telemetry::snap(:head) return the filename
+    + [afc564293] Make the max number of threads depend on number of cores
+      (#4652)
+    + [4e23452c0] Make Inline::Perl5 installation suggestion complete
+    + [4985f8a6d][8642808e5] Speedup Instant.Num by manual inlining
+    + [57adbb1ef] Add "ceiling" as a suggestion for "ceil"
+    + [c7e456d35] Reduce number of nqp::cpucores calls (#4659)
+
++ Fixes:
+    + [427381870] Make enums and Bool throw on .new
+    + [7ab396a02] Use distribution specific comp unit ids in CURFS
+    + [1ea47322a][15ed1566a] Fix X::Assignment::RO message when assignment to
+      Nil is attempted
+    + [1d0a903a8] Make sure return value of Str.match is threadsafe
+    + [62c046465] Fix gisting Buf or Blob parameterized with an unsized type
+    + [e99e27426] Use better default for nativesize in Buf/Blob gist
+    + [1fec0ef26] Clarify let and temp operators
+    + [3ef09a72e] Make StrDistance.ACCEPTS also a multi
+    + [ce0d31fb9] Make sure IO::Path.slurp returns failures
+    + [e98e17da7] Make sure ParallelSequence is included in shas
+    + [4329a995f][c6e24ebaa][034768dee][e6a68a94a][088e0c4e2] Fix handling of
+      constrained Mu parameters in signature smartmatching
+    + [ea42b3dfb][5e1f25d92][32e307b6f][903070358][aeaf6f5ec] Prevent rebinding
+      for readonly parameters [PR #4536]
+    + [db136bc52] Fix segfaults when multiple threads initialize dynamics
+    + [4c238bdc9] Make concurrent access to an enum by value safe (#4634)
+    + [b994c6bbb] Fix CATCH blocks setting $! leading to serialization errors
+      with BEGIN time exceptions
+    + [57801d595] Fix stupid copy-pasto, fixes #4660
+    + [f029ac833] Minimal change for fix on MacOS Monterey
+    + [27082897b][58c3d9508][d4914edd8][af0153df8][545f8d0e1] Don't suggest
+      method of the same name as "not found"
+    + [1ef7019be] [JVM] Don't let signal(SIGINT) break the REPL
+    + [d301860e5] [JVM] Skip or todo failing tests for JVM
+    + [7772b737b] Restore larger limit for using string_to_int on 64bit systems
+
++ Internal:
+    + [560ff8c68] Lift $!do reading out of `for` loop body
+    + [6bd955e6e] Fix unnecessary boxing by routines with native return types
+    + [3127861cb] Prepare extops for a MoarVM internals change
+    + [380c77588] Reduce visibility of Str internal classes
+    + [c50bc9985] Only simplify protos on the MoarVM backend
+    + [ab02205ed] Add a missing MVMROOT in extops
+    + [24333b112] Remove an unnecessary decont on a hot path
 
 <br><br><br><br><br><br>
-  + IGNORE&DELETE:
-    + Other: [1e25f4fc][4bca3e65]
-    + Minor: [c99ffc51][d6be10ed][59debb4e]
-    + Bumps: [ef95fe2e][6d45da84][bcd3ae06][b1200b65]
-    + Merge Commits: [28303d0c][b2bfa4de][1d8bf66a][308d6856][067bef4d][1ddd6e7f][59d12ec8][57997147][9e6b1cc7][ec65ffc8]
-    + Reverts: 
++ IGNORE&DELETE:
+    + [f2e772938] Bump NQP to get all of the MoarVM fixes
+    + [665adc06c] Merge pull request #4591 from rakudo/megamorphic-handlers
+    + [0412a81f8] Fix typos
+    + [a8329f6fd] Bump NQP to get the latest MoarVM fixes
+    + [6e5c17f1a] Remove Exception class that was needed for a PR
+    + [b258de0bf] Bump Rakudo to get the latest MoarVM fixes
+    + [ee67f07b7] Bump NQP to get latst MoarVM fixes
+    + [0a411e1fd] Bump NQP to get latest NQP fixes
+    + [006390995] Merge branch 'master' into dispatcher-replace-arg-syscall
+    + [5e68d56a6] Merge pull request #4604 from
+      rakudo/dispatcher-replace-arg-syscall
+    + [f32032074] Revert "Bump NQP to get latest NQP fixes"
+    + [82bf10d6f] use dispatcher-replace-arg in some dispatchers
+    + [a507f7c04] Bring dispatchers into their previous state
+    + [fca63e6c0] Bump NQP to get MoarVM's simplified return handling
+    + [3d80bec7c] Bump NQP to get latest alloca MoarVM fixes
+    + [b9611b632] Bump NQP to get the latest MoarVM fixes
+    + [5c81e9fcc] Bump NQP to JVM decoder fixes
+    + [95164a768] Bump NQP to het MoarVM's JITted return fix
+    + [505ffbfa1] Bump NQP to get all of the NativeCall support
+    + [0aba016ce] Revert "Disallow cmp with a Junction (#4618)"
+    + [5f8441024] Disallow cmp with a Junction (#4618)
+    + [5a6d1ee3a] Bump NQP with a properly merged nativecall branch
+    + [a1002b198] Revert "New disp nativecall (#4629)"
+    + [6fce35ba8] Bump NQP to get two of nine's MoarVM fixes
+    + [974a381dc] Update next release date
+    + [d1bda7b56] Bump NQP for various MoarVM and NQP fixes
+    + [106769efa] Update next release date again
