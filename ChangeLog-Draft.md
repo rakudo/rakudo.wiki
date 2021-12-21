@@ -112,3 +112,78 @@ New in 2021.12:
     + Update next release date [974a381d]
     + Bump NQP for various MoarVM and NQP fixes [d1bda7b5]
     + Update next release date again [106769ef]
+    + Update changelog + announcement [ea0f8067]
+    + Revert "[release] Bump NQP revision to 2021.10" [6faaf389]
+    + Revert "[release] Bump VERSION to 2021.10" [4a4481f4]
+    + [release] Bump NQP revision to 2021.10 [d623d332]
+    + [release] Bump VERSION to 2021.10 [b7d5acec]
+    + Merge pull request #4585 from rakudo/release-2021.10 [6dc3a470]
+    + Merge pull request #4584 from rakudo/no-tai-offset-nanos [736ffd22]
+    + Merge pull request #4589 from rakudo/fix-native-result-dispatch
+      [a3c68bdf]
+    + Merge pull request #4580 from vrurg/disable-enum-instantiation [d37b1118]
+    + Merge pull request #4597 from rakudo/fix-unneeded-reprecompilation
+      [165a883d]
+    + Merge pull request #4594 from vrurg/immutable-nil-error [4fece613]
+    + Merge pull request #4600 from dumarchie/master [6278c4f7]
+    + Merge pull request #4605 from
+      MasterDuke17/fix_trying_to_gist_a_buf_parameterized_with_unsized_type
+      [58f53663]
+    + Merge pull request #4607 from
+      MasterDuke17/use_better_default_for_nativesize_in_buf_gist [580b3ba7]
+    + Merge pull request #4602 from vrurg/rakudo_1433 [8986875e]
+    + Merge pull request #4573 from Kaiepi/subsignature-accepts [dc182f5d]
+    + Prevent rebinding for readonly parameters [PR #4536] [e8a48286]
+    + Merge pull request #4623 from japhb/support-terminal-lineeditor
+      [49022999]
+    + Merge pull request #4627 from MasterDuke17/consistently_use_is-raw_for
+      (Mix|Bag|Set)Hash_.values [4ea2ca2d]
+    + Merge pull request #4622 from rakudo/fix_stash_threading_issues
+      [09f5069c]
+    + Merge pull request #4635 from vrurg/rework-mro-roles [d3885262]
+    + Add a hook for custom dispatchers on callables [6bea03b4]
+    + API for asking whether the compiler supports a certain nqp op [f5c624cf]
+    + Fix NativeCall performance regression on new-disp [1e746759]
+    + Replace generic and specialized NativeCall code with boot-foreign-code
+      dispatcher [988a1902]
+    + Handle explicitly managed strings getting passed to native functions
+      [4a7e83cd]
+    + Support passing Proxy to native routines [10d86ff9]
+    + Unbox Ints passed to native routines during dispatch [240fdb4c]
+    + Ignore fallback methods when looking for CUSTOM-DISPATCHER in dispatch
+      [246872cc]
+    + Unbox CPointer objects when passed to native routines [100f63f2]
+    + Unbox strings passed to native routines [f632575d]
+    + Unbox nums for native calls [54803e82]
+    + Remove obsolete runtime compilation of native function bodies [7199ea6b]
+    + Merge pull request #4455 from patrickbkr/release-announcements [9794ca44]
+    + Merge pull request #4640 from patrickbkr/update-people-to-ask-for-access
+      [b0b97172]
+    + Load raku-nativecall dispatcher code at BEGIN time [6093c054]
+    + New disp nativecall (#4629) [ae8fec57]
+    + Revert "New disp nativecall (#4629)" [1cf360db]
+    + Merge pull request #4645 from rakudo/new-disp-nativecall [254a9cb3]
+    + Merge branch 'master' of https://github.com/rakudo/rakudo [cca98704]
+    + Merge branch 'master' of https://github.com/rakudo/rakudo [54649dd2]
+    + Merge branch 'master' of https://github.com/rakudo/rakudo [61ebf9a5]
+    + Merge branch 'master' of https://github.com/rakudo/rakudo [b06eae3c]
+    + Merge branch 'master' of https://github.com/rakudo/rakudo [c39660de]
+    + Merge branch 'master' of https://github.com/rakudo/rakudo [8ef34ad8]
+    + Merge branch 'master' of https://github.com/rakudo/rakudo [2b905605]
+    + Merge branch 'master' of https://github.com/rakudo/rakudo [d3a95f89]
+    + Merge branch 'master' of https://github.com/rakudo/rakudo [6380be95]
+    + Merge branch 'master' of https://github.com/rakudo/rakudo [8a48c140]
+    + Merge branch 'master' of https://github.com/rakudo/rakudo [925d0bef]
+    + Merge pull request #4650 from
+      MasterDuke17/do_not_suggest_method_of_same_name [3e050a86]
+    + Merge pull request #4651 from MasterDuke17/speedup_Instant.Num [b405d417]
+    + Merge branch 'master' of https://github.com/rakudo/rakudo [559b2b31]
+    + Merge branch 'master' of https://github.com/rakudo/rakudo [b25b5840]
+    + Merge branch 'master' of https://github.com/rakudo/rakudo [19ce5806]
+    + Merge branch 'master' of https://github.com/rakudo/rakudo [343a7861]
+    + Merge branch 'master' of https://github.com/rakudo/rakudo [f4ba6187]
+    + Merge pull request #4670 from
+      MasterDuke17/restore_larger_limit_for_using_string_to_int_on_64bit_systems
+      [0851a253]
+    + Merge branch 'master' of https://github.com/rakudo/rakudo [5873a8c5]
+    + Merge branch 'master' of https://github.com/rakudo/rakudo [efbf8ea4]
