@@ -197,3 +197,6 @@ New in 2021.12:
       [f4d7c4f3]
     + Merge pull request #4676 from rakudo/fix_removing_proxies_in_native_calls
       [26dd2f48]
+    + Merge branch 'master' of https://github.com/rakudo/rakudo [2e544092]
+    + Merge branch 'master' of https://github.com/rakudo/rakudo [d34d4025]
+    + Merge branch 'master' of https://github.com/rakudo/rakudo [0cb621ea]
