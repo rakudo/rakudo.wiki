@@ -11,6 +11,8 @@ New in 2021.12:
     + Add a IterationBuffer.new(iterable) candidate (#4599) [ad145b4c]
     + Add IterationBuffer.unshift/prepend methods (#4641) [259d29b3]
     + Add knowledge about MacOS Monterey [1fc8cce3]
+    + Add the ability to display any default values in sub MAIN to the default
+      USAGE message [0b286ed2]
 
 + Changes:
     + Remove tai-offset-nanos from CORE::.keys [a8c579b6]
@@ -72,6 +74,9 @@ New in 2021.12:
     + [JVM] Don't let signal(SIGINT) break the REPL [1ef7019b]
     + [JVM] Skip or todo failing tests for JVM [d301860e]
     + Restore larger limit for using string_to_int on 64bit systems [7772b737]
+    + Fix segfaults due to concurrent hash access in parallel module loading
+      [835d0f12]
+    + Fix removing proxies in native calls [f0713c42][a6fad879]
 
 + Internal:
     + Lift $!do reading out of `for` loop body [560ff8c6]
@@ -187,3 +192,8 @@ New in 2021.12:
       [0851a253]
     + Merge branch 'master' of https://github.com/rakudo/rakudo [5873a8c5]
     + Merge branch 'master' of https://github.com/rakudo/rakudo [efbf8ea4]
+    + Bump NQP to get nine++'s MoarVM fixes [96919e52]
+    + Merge pull request #4679 from rakudo/fix_concurrent_module_loading
+      [f4d7c4f3]
+    + Merge pull request #4676 from rakudo/fix_removing_proxies_in_native_calls
+      [26dd2f48]
