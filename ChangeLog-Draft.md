@@ -135,6 +135,7 @@ New in 2022.02:
     + Allow for using uint and int as indexes in native array slice assignment
       [a35a7791]
     + Fix precomp file rename race condition [006a920c]
+    + Fix X::Method::NotFound on my-classes [8edc6d88]
 
 + Internal:
     + Replace nqp::attrinited with a descriptor-based approach [425913dc]
