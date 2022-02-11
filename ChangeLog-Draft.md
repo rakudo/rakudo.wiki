@@ -30,7 +30,6 @@ New in 2022.02:
       [421dd982][969ae326]
 
 + Changes:
-    + Warn on potential problem with ternaries and infixes [71c62e7c]
     + Relax cross-language revision role-class boundaries [d493a051]
     + Get rid of trailing ] and } when dd-ing typed arrays/hashes [49608021]
     + Adapt to nqp::radix(_I)? now returning # chars converted [4a3753fb]
@@ -199,3 +198,12 @@ New in 2022.02:
     + Merge pull request #4751 from vrurg/rakudo-4748 [a1e6bf77]
     + Merge pull request #4733 from nwc10/extops-cleanup [1aa05bec]
     + Merge pull request #4761 from vrurg/enable-proto-wrap [fa1f4a74]
+    + Merge pull request #4774 from vrurg/method-not-found-on-my-class
+      [9b63f41c]
+    + Warn on potential problem with ternaries and infixes [71c62e7c]
+    + Revert "Warn on potential problem with ternaries and infixes" (#4775)
+      [a1a7168d]
+    + Defuse a Failure [65738a21]
+    + Merge pull request #4777 from vrurg/method-not-found-on-my-class
+      [74e1dcc6]
+    + Don't take the long road to defusing a Failure [05447137]
