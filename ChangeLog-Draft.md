@@ -70,3 +70,38 @@ New in 2022.03:
     + Bump NQP to get NQP's try fixes [83b2417a]
     + Optimize simple ^42 loops with uint rather than int [ce07254a]
     + Revert "Optimize simple ^42 loops with uint rather than int" [b5f49ace]
+    + Fix typo [a2cf0ea5]
+    + Merge pull request #4769 from vrurg/problem-solving-311 [b67d38c4]
+    + Merge pull request #4770 from vrurg/problem-solving-312 [fafcca31]
+    + Merge pull request #4792 from
+      MasterDuke17/decrement_count_of_calls_in_a_block_if_any_are_optimized_away
+      [fbe73152]
+    + Merge pull request #4795 from patrickbkr/fix-io-path-parent [2de6d63d]
+    + Bump NQP to get nqp::coerce_ns op, bartolin++ [ad85660c]
+    + Make sure tools/install-dist.p6 is also available as .raku [6ddf7529]
+    + Bump NQP to get libuv bump [451ad0ea]
+    + Bump NQP to get mimalloc 2.0.5 [0dead3c6]
+    + Bump NQP to get dependency fixes [d53b3ee8]
+    + Merge pull request #4802 from vrurg/fix-multi-method-regression
+      [68a43f9d]
+    + Merge pull request #4800 from patrickbkr/fix-parent-to-be-stupid
+      [8fb0a66d]
+    + Bumped NQP to get latest MoarVM fixes [1d733cbf]
+    + Bump NQP to get more JITted ops on MoarVM [1cd72f1b]
+    + Bump NQP to fix dependency issues on rebuild [1823cdad]
+    + Bump NQP to get latest MoarVM unsigned int fixes [5d1056a0]
+    + Bump NQP to get MoarVM multi-level inlining fix [be86adba]
+    + Bump NQP to get some MoarVM fixes [66a67dee]
+    + Bump NQP to get MoarVM unsigned int spesh fixes [54f98fd7]
+    + Bump NQP to get returned unsigned int fix [0831a3b5]
+    + Merge pull request #4810 from vrurg/workaround-non-hll-ACCEPTS-return
+      [26e77d98]
+    + Bump NQP for more unsigned fixes [430d3dd4]
+    + Note mimalloc issue in windows config [f1eccb39]
+    + fix typo [3bde138c]
+    + Bump NQP to get spesh fixes on MoarVM [90724381]
+    + Merge pull request #4786 from codesections-forks/x-trait [0e9b2b7c]
+    + Merge pull request #4787 from codesections-forks/trait-checks [6e6ef03c]
+    + Fix indentation to match actual code structure [a14b92e2]
+    + Merge pull request #4814 from
+      MasterDuke17/restore_optimization_for_given_with_Numeric_whens [cd02552c]
