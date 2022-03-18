@@ -17,6 +17,7 @@ New in 2022.03:
     + Make error on `Date.later(:hour|minute|second)` more awesome [7f00f798]
     + Give `.chomp` the possibility to specify a needle (#4739) [cccc3e8c]
     + Improve error message for invalid arguments passed to traits [eb151d53]
+    + Test should work with any default version of the language [9425d0fa]
 
 + Fixes:
     + Un =my= `X::Comp::Group` [74cca333]
@@ -34,6 +35,7 @@ New in 2022.03:
     + Make `DateTime.new(Allomorph:D)` work [60603bac]
     + Restore `given` / `when` optimization for `Numeric` cases [986b1df4]
     + Fix/test `Pod::To::Text` rendering of `=defn` elements (#4803) [ca2d1d6c]
+    + Remove erroneous early exit from install-dist.raku [edb8a200]
 
 + Internal:
     + Optimize more cases of p6decontrv ops (#4793) [2ed88523]
@@ -57,6 +59,7 @@ New in 2022.03:
     + Enable num->str coercion in native.repeated/unique [979cc607]
     + Remove unneeded/confusing can('prec') checks [232a55b9]
     + Remove some unnecessary `try`s (#4773) [0949d67c]
+    + Stop telling users to avoid mimalloc [200579f7]
 
 <br><br><br><br><br><br>
 + IGNORE&DELETE:
@@ -98,3 +101,8 @@ New in 2022.03:
     + Fix indentation to match actual code structure [a14b92e2]
     + Merge pull request #4814 from
       MasterDuke17/restore_optimization_for_given_with_Numeric_whens [cd02552c]
+    + Correct usage instructions of precompiled release archives [29fc6507]
+    + Merge pull request #4817 from patrickbkr/correct-bin-rel-instructions
+      [599e33ef]
+    + Same as edb8a200fd for the old script [6e383c20]
+    + Bump NQP for a NativeCall+mimalloc fix [8d284d8c]
