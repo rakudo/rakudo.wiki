@@ -36,6 +36,7 @@ New in 2022.03:
     + Restore `given` / `when` optimization for `Numeric` cases [986b1df4]
     + Fix/test `Pod::To::Text` rendering of `=defn` elements (#4803) [ca2d1d6c]
     + Remove erroneous early exit from install-dist.raku [edb8a200]
+    + Fix resources of the parent repo not found when using Staging [07d580bc]
 
 + Internal:
     + Optimize more cases of p6decontrv ops (#4793) [2ed88523]
@@ -60,6 +61,7 @@ New in 2022.03:
     + Remove unneeded/confusing can('prec') checks [232a55b9]
     + Remove some unnecessary `try`s (#4773) [0949d67c]
     + Stop telling users to avoid mimalloc [200579f7]
+    + CURS simplifications (use TWEAK over BUILD, remove .name) [3f10f7da]
 
 <br><br><br><br><br><br>
 + IGNORE&DELETE:
@@ -106,3 +108,4 @@ New in 2022.03:
       [599e33ef]
     + Same as edb8a200fd for the old script [6e383c20]
     + Bump NQP for a NativeCall+mimalloc fix [8d284d8c]
+    + Remove obvious debugging leftover [46ec1ce7]
