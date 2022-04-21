@@ -4,82 +4,61 @@ New in 2022.04:
 
 + Deprecations:
 
-+ Additions:
-    + Make previous values in REPL accessible with `$*N` (#4796) [190e303d]
-    + Add INSIDE_EMACS environment variable (#4842) [76035de0]
-    + Add an IO::Path.dir-with-entries method [8a1e7788]
-    + Implement will complain trait [a203a5af][2c2c5306][beeb9ffc][2baf8bc6]
-
-+ Removals:
-    + Remove the $?COMPILATION-ID constant [b2a8bfc9]
-
 + Changes:
     + Improve error when `make` encounters non-Match $/ (#4834) [2da9eb22]
-    + module loading optimization work and related [c081f328][fb749d99]
-      [ca09e6fc][970f1828][ce0d8d64][aa6b13cd][f196efd3][d369fd1e][592ea6b8]
-      [67ec879a][07ef2db3][d7e08fa2][d01d597c][4a759f5d][983186d4][e2c87ec6]
-      [17d4256d][357b1a1b][642d84da][9447fb96][40531129][2e61925b][c1a93ba4]
-      [d378be89][193cb539][1f345399][71edcf28][0a0dc588][e42457ad][66db85bd]
-      [f1e54f3a][aff3f1ba][9086a713][ca56ffc7][b9d9afd8][2505d932][636c2b05]
-      [48a95881][49688835][4ffbac61][67139243][868a081f][f855b1e7][7d08ead9]
-      [e7eac369][a1336e1f][c243e0e7][a10b538f][87fa475a][a5dd140a][b937b64f]
-      [ac2bdfb9][92eda324][fc6cf935][5fd6ce45][c917b041][8003a471][75370b74]
-      [77ca7a4b][15abaf41][f66b5981][fde422c6][430214ba][e82e1147][530e1784]
-      [975d5866][f19d36b3][da54063c][dbee70ad][2511c219][ee071539][c08d2ee9]
-      [c917f32c][687b702d][bb9d7497][16bac0c6][1b75e3fa][d24dd0ab][59c9d80b]
-      [d9b24c9d][953d4fae][94576f09][b578d15f][e3ab5309][32b7d330][fe829e07]
-      [43521e36][ca61b565][1b3d39f4][7c72a303][c4e4e5c8][d258957e][d3cc4e91]
-      [ef68d4ad][ffc06bb9][d059eaff][86927cba][2cadc4d8][4b8f6741][93402f18]
-      [88abddca][a7231344][e42044c7][458df44d][f66bcf6e][b249a56f][0f7c0422]
-      [93ebde2d][596a7c3b][3f9cd02e][1bdebbba][02c59dc7][f41d5c5a][6b50a940]
-      [cbc0db73][77b6a84a][167588f9][dad8ea02][9b4c2864][27f10a62][3fcabde8]
-      [47c6c597][1b0eccc4][64328d4b][f4fe38bf][2799ba38][980bfe16][2ad2a94a]
-      [504b1512][bb4bd35d]
+      [540c7365]
+
++ Additions:
+    + Make previous values in REPL accessible with `$*N` [190e303d][1292357d]
+    + Add `INSIDE_EMACS` environment variable for better embedding of the REPL
+      inside Emacs [76035de0]
+    + Add an `IO::Path.dir-with-entries` method, returning a `Bool` indicating
+      if the directory has any entries (without danger of resource leaking)
+      [8a1e7788]
+    + Implement `will complain` trait [a203a5af][2c2c5306][beeb9ffc][2baf8bc6]
+
++ Removals:
+    + Remove the $?COMPILATION-ID constant as it was not documented and not
+      tested [b2a8bfc9]
+
++ Efficiency:
+    + Make IO::Path.mkdir 2x as fast if dir already exists [57a65562]
+    + Shortcut many methods on `Empty` (returning `Empty` without needing
+      to set up an iterator and a `Seq` [1b4977c6][8f5a07d0][943c443c]
+      [1afc3f4f][78ca49eb]
+    + Some optimizations for regex substitution [79cd9d97][55c833ad]
+      [72f2f400][4503faac]
+    + Several micro-optimizations to make compilation of Raku code faster
+      [3b692b1b][9a860ca8][9b07b66c][f6d9e90f][6736bd74][2555660b][f00fa82a]
+      [a0303b18][0cb12fee][c74b1275][7c1e80c6][3187922b]
+    + Micro-optimize creation of `IO::Special` objects a bit (3x at each
+      Raku startup) [3e217a0d]
 
 + Fixes:
     + Add mention of 'sub' potentially missing [a56d239d]
-    + Revert "An object will never work if native is expected" (#4829)
-      [94d4820a]
-    + Only assign to caller's $/ during a regex subsititution if it's writable
-      (#4830) [aed27864]
+    + Revert "An object will never work if native is expected" compile-time
+      error [94d4820a]
+    + Only assign to caller's `$/` during a regex substitution if it's
+      writable [aed27864]
     + Make sure we serialize exports [f4cba21c]
     + Ignore any dot files in "dist" directory [07b4422b]
-    + Make *CWD initialization non-lazy [e9575349]
+    + Make `*CWD` initialization non-lazy, it is almost always needed and
+      making it non-lazy prevents a race-condition [e9575349]
     + Don't initialize PROCESS:: variables more than once [e7143e00]
     + Protect setting loading with a lock [5dd82a62][07d3030a][d53d2da9]
-    + Treat <<!=>> special (#4839) [f3b1e95d]
-    + Quick hack to fix diff between 3 != 3 and 3 !=3 [12dd09e1]
+    + Don't treat `!=` as a meta-op of `==` [f3b1e95d][12dd09e1]
     + Fix race condition in Rakudo::Supply::BlockState [5658f4da]
     + Fix for a lexical being localized while used in a nested scope [19c6c52f]
     + Fix typed named argument arrays not reporting type correctly [dcb0ac09]
-    + Restore original REPL.repl-eval method [1292357d]
-    + Make uniprop/uniprops thread safe [2bd2ca0f]
+    + Make `uniprop`/`uniprops` thread safe [2bd2ca0f]
+    + Correctly check for writeable containers [90d876a3]
 
 + Internal:
-    + Some optimizations for regex substitution [79cd9d97][55c833ad][72f2f400]
-      [4503faac]
-    + Fix incorrect use of nqp::iscont [90d876a3]
-    + Relax `make`'s type check on `$/` [540c7365]
-    + Make IO::Path.mkdir 2x as fast if dir already exists [57a65562]
-    + Shortcut many methods on Empty [1b4977c6][8f5a07d0][943c443c][1afc3f4f]
-      [78ca49eb]
-    + Add World.find_single_symbol_in_setting method [3b692b1b][9a860ca8]
-      [9b07b66c]
-    + Reduce number of dynamic var lookups [f6d9e90f]
-    + Simplify quick-return in wanted/unwanted [6736bd74]
-    + Streamline Actions::can-use-p6forstmt [2555660b]
-    + Simplify the Actions::is_yada check [f00fa82a]
-    + Streamline Action.onlystar [a0303b18]
-    + Streamline Actions::find_var_decl [0cb12fee]
-    + Simplify Actions.wrap_return_type_check [c74b1275]
 
 
 
 <br><br><br><br><br><br>
 + IGNORE&DELETE:
-    + Remove unnnecessary copying from Block.add_phaser [7c1e80c6]
-    + Some more natification in Block [3187922b]
-    + Streamline IO::Special a bit [3e217a0d]
     + Bump NQP to get libuv bump on MoarVM [ac31c594]
     + One less Stash lookup for processes that use modules [f281aaa4]
     + Revert "One less Stash lookup for processes that use modules" [63bc6403]
