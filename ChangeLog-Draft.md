@@ -105,7 +105,14 @@ New in 2022.04:
     + Streamline Distribution::Hash a bit [fc5ee2b0]
     + Streamline World.install_lexical_magical a bit [0fe48931]
     + Give 2 helper modules the proper extension for modules [b67300a0]
-
+    + Merge pull request #4824 from rakudo/release-2022.03 [aec3d8a6]
+    + Merge pull request #4807 from MasterDuke17/some_optimizations_for_regex_substitutions [f71ada59]
+    + s/artefacts/artifacts [6e81f342]
+    + Bump NQP to get some MoarVM C-compiler fixes [2182d530]
+    + Merge pull request #4858 from rakudo/yet-another-broken-master [138ac465]
+    + Merge pull request #4860 from vrurg/rakudo-4850 [43a87245]
+    + Merge pull request #4861 from vrurg/will-complain-handling [43d57cf2]
+    + Merge pull request #4886 from vrurg/threadsafe-uniprop [522c5fc8]
 
 
 <br><br><br><br><br><br>
@@ -223,6 +230,7 @@ New in 2022.04:
     + Remove CURS writeability check caching for now [1bdebbba]
     + Make script stubs and used extensions constants [02c59dc7]
     + Bump nqp to get faster sorted_keys logic [f41d5c5a]
+    + Lose the original wrapper initializations [42457734]
     + Make sure $*REPO gets restored on exception [6b50a940]
     + Streamline CUR::Locally role [cbc0db73]
     + Make sure $!prefix is set before TWEAK is called [77b6a84a]
