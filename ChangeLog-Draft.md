@@ -42,6 +42,7 @@ New in 2022.05:
       [cef53ac1][2e17ca3d][8940d688][95fb9260][3b4061f6][c2f495b0][18c19fc9]
       [6b117a36][2c6bccb4][ddef6461][a5cf1227]
     + Make "make test" clean on newer MacOSes [a6a856a4]
+    + Fix my %h is (Set|Bag|Mix|)Hash = foo [62b6792a][51fd091a]
 
 + Internal:
     + Update BUILDPLAN helper module to uint renumbering [bea59762][9fd893f7]
@@ -67,3 +68,6 @@ New in 2022.05:
     + Merge pull request #4934 from vrurg/problem-solving-323-back-to-lock [1c468054]
     + Merge pull request #4937 from vrurg/dynamic-var-deprecation [214366a1]
     + Some tweaks with Hyper [d09bde66]
+    + Update release_guide.pod [b15394b6](
+    + Defer release again.  This time by only two days. [ab8ef0bf]
+    + Merge pull request #4941 from rakudo/vrurg-unlimited-threads [77bc0304]
