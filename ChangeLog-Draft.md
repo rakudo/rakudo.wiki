@@ -68,6 +68,6 @@ New in 2022.05:
     + Merge pull request #4934 from vrurg/problem-solving-323-back-to-lock [1c468054]
     + Merge pull request #4937 from vrurg/dynamic-var-deprecation [214366a1]
     + Some tweaks with Hyper [d09bde66]
-    + Update release_guide.pod [b15394b6](
+    + Update release_guide.pod [b15394b6]
     + Defer release again.  This time by only two days. [ab8ef0bf]
     + Merge pull request #4941 from rakudo/vrurg-unlimited-threads [77bc0304]
