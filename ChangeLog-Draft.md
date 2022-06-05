@@ -9,6 +9,8 @@ New in 2022.05:
     + Allow openbsd to locate shared libraries by version [5abd57a8]
     + Allow :from<Raku> in identities [3051eefa]
     + Reconsider the way `$*PERL` is deprecated [10d73ada]
+    + Allow setting ThreadPoolScheduler's max_threads to semi-infinite
+      value [4e56f241] [b0ebb5e6] [febff8fb]
 
 + Additions:
     + Categorize exceptions thrown by role appliers [7a2f3b19][9155b92b]
@@ -39,6 +41,7 @@ New in 2022.05:
       [6fc2e6c6][0293ae58][ad2fdca4][d1b58910][f5dbd15a][082c7122][466a21d3]
       [cef53ac1][2e17ca3d][8940d688][95fb9260][3b4061f6][c2f495b0][18c19fc9]
       [6b117a36][2c6bccb4][ddef6461][a5cf1227]
+    + Make "make test" clean on newer MacOSes [a6a856a4]
 
 + Internal:
     + Update BUILDPLAN helper module to uint renumbering [bea59762][9fd893f7]
@@ -63,3 +66,4 @@ New in 2022.05:
     + Merge pull request #4929 from vrurg/problem-solving-323-finalize-fix [f93aed0b]
     + Merge pull request #4934 from vrurg/problem-solving-323-back-to-lock [1c468054]
     + Merge pull request #4937 from vrurg/dynamic-var-deprecation [214366a1]
+    + Some tweaks with Hyper [d09bde66]
