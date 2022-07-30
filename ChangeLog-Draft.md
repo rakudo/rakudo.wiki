@@ -13,7 +13,7 @@ New in 2022.07:
 
 + Additions:
     + Implement fallback support for MRO [1128d5cf][83197e34][9710a85e]
-    + Add IO::Path inode, dev, and devtype methods [5c4970c5][599a6362
+    + Add IO::Path inode, dev, and devtype methods [5c4970c5][599a6362]
       [6dc2f92c]
     + Add sub version of .head / .skip / .tail [af31b1df]
     + Add native sub versions for .elems and .end [4fedb6f0]
@@ -59,6 +59,7 @@ New in 2022.07:
 
 <br><br><br><br><br><br>
 + IGNORE&DELETE:
+    + Merge pull request #4943 from rakudo/release-2022.06 [5d46c27f]
     + Merge pull request #4944 from vrurg/fix-optimizer-over-bootcode
       [d4e8b671]
     + Merge pull request #4951 from vrurg/rakudo-4864-1 [b5a82d28]
@@ -82,5 +83,6 @@ New in 2022.07:
     + Merge pull request #4994 from vrurg/rakudo-4983 [af114429]
     + Merge pull request #4997 from vrurg/rakudo-4983-fix-order [a7e9b193]
     + Revert "Add CUR::Staging.candidates method" [4fc3d455]
+    + Merge pull request #5003 from vrurg/rakudo-5002 [aa5e6800]
     + Merge pull request #5007 from vrurg/rakudo-5006-handles [99bafe65]
     + Revert "Revert "Add CUR::Staging.candidates method"" [75fa35e4]
