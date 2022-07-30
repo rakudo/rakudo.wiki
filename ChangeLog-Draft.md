@@ -16,12 +16,12 @@ New in 2022.07:
     + Add IO::Path inode, dev, and devtype methods [5c4970c5][599a6362]
       [6dc2f92c]
     + Add sub version of .head / .skip / .tail [af31b1df]
-    + Add native sub versions for .elems and .end [4fedb6f0]
     + Implement Haskell's "span" as "snip" in 6.e [16ccb573]
 
 + Removals:
 
 + Efficiency:
+    + Add native sub versions for .elems and .end (up to 4x speedup) [4fedb6f0]
     + Make coercions up to 1.6x as fast [5a8aa66b]
     + Add candidates for sub substr(str,int,int) for up to 2.8x speedup
       [09ead96e]
@@ -42,10 +42,9 @@ New in 2022.07:
     + Implement lazy 'handles' trait application for methods [6430d41d]
     + Get around a problem where a module duplicates method objects [324adc5a]
     + Fix lone "-" in MAIN handling with :named-anywhere [3d3966b0]
-    + Add ACCEPTS method for DateTime [31779f47]
+    + Add ACCEPTS method for DateTime [31779f47][621d69e0]
     + Fix some cases of coercion over containerized values [fbe3acd0]
       [02f32d51]
-    + Make DateTime.ACCEPTS a multi, as it should be [621d69e0]
     + Make code object based delegation 6.e feature [c6c8dfee]
 
 + Internal:
