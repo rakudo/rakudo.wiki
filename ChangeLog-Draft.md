@@ -85,3 +85,4 @@ New in 2022.07:
     + Merge pull request #5003 from vrurg/rakudo-5002 [aa5e6800]
     + Merge pull request #5007 from vrurg/rakudo-5006-handles [99bafe65]
     + Revert "Revert "Add CUR::Staging.candidates method"" [75fa35e4]
+    + Bump NQP to get the latest MoarVM fixes [b9c90bc7]
