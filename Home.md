@@ -8,6 +8,7 @@ See also: [NQP wiki](https://github.com/perl6/nqp/wiki)
 
 * [[ChangeLog Draft]]
 * [🐞🔨 Bug Squash Day (a.k.a. Community Bug SQUASHathon)](https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-Day)
+* [[FAQs]]
 
 # Users
 
