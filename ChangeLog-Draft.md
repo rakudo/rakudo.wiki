@@ -110,3 +110,4 @@ New in 2022.12:
     + Merge pull request #5092 from salortiz/patch-1 [c704d977]
     + Merge pull request #5101 from vrurg/fix-sm-EVAL-regression [5e1f092f]
     + Merge pull request #5113 from salortiz/patch-1 [a9d9c136]
+    + Merge pull request #5103 from vrurg/remove-lang-rev-ops [17062c32]
