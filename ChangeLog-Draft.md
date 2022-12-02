@@ -4,14 +4,13 @@ New in 2022.12:
 
 + Changes:
     + Improve flow of calling set-env.sh from a script [57337212]
-    + Make the "needle (elem) list" message more clear [cafc5e41]
+    + Make the "needle (elem) list" message more clear [958537b1]
     + Make List:D.iterator a multi [5ad2c0c6]
-    + Make X::TypeCheck::Assignment message better [e3ca177c]
 
 + Additions:
     + Allow for --no-foo as alternative to --/foo [61617b12]
     + Allow for .skip(produce,skip,produce,skip,...) in 6.e [2a1ace84]
-    + Introduce "nano" term [10feda11][d2cb3da6]
+    + Introduce "nano" term [10feda11][feb97323]
     + Add IO::Path.created returning the Instant a path was created [dbf035d8]
     + Introduce // as a definedness prefix operator in 6.e [d05f7eed]
     + Add method Any.snitch in 6.e [10066021]
@@ -55,7 +54,8 @@ New in 2022.12:
     + Make sure .elems don't mention the class [3859d6cb]
     + Fix smartmatch in EVAL regression [0a9e2014][2702b001]
     + Avoid loss in precision on FatRat .Str conversion [441e71a5]
-    + Simplify X::TypeCheck::Assignment for containers [e802999f]
+    + Make X::TypeCheck::Assignment message better [05d60e21]
+    + Simplify X::TypeCheck::Assignment for containers [1e30b43c]
     + Make two WhateverCodes non-equivalent if different [6cded78e]
 
 + Internal:
@@ -92,3 +92,21 @@ New in 2022.12:
     + Bump NQP to get chown and JV backend fixes [bfc6f6db]
     + Bump NQP to get chown uint fix [f264784c]
     + Bump NQP to get the latest MoarVM fixes [83ffeca0]
+    + Merge pull request #5010 from rakudo/release-2022.07 [556bf98d]
+    + Merge pull request #4993 from vrurg/make-generics-better [9b13a55a]
+    + Merge pull request #5013 from patrickbkr/set-env-quiet [dc180bd9]
+    + Merge pull request #5030 from vrurg/rakudo-5027 [2c1e1bfd]
+    + Merge pull request #5020 from rakudo/lizmat-v-check [6c948e00]
+    + Bump NQP to get uniprop race condition fix [4f519c2e]
+    + Merge pull request #5045 from vrurg/bump-CI-macos-version [f66d576c]
+    + Merge pull request #5044 from vrurg/generic-parameterization-lookup [0432dbdd]
+    + Merge pull request #5046 from vrurg/subset-over-coercion [5a6344fc]
+    + Merge pull request #5048 from vrurg/generics-in-return [71f5c50b]
+    + Bump NQP to get the latest MoarVM fixes [7342d9dc]
+    + Merge pull request #5016 from Kaiepi/jvm-necromancy [30a9d3a4]
+    + Merge pull request #5075 from usev6/CurriedRoleHow_small_fix [3b36d554]
+    + Merge pull request #5084 from rakudo/lizmat-days-in-year [8cd57685]
+    + Merge pull request #5083 from vrurg/fix-definite-parameterization [f403fef5]
+    + Merge pull request #5092 from salortiz/patch-1 [c704d977]
+    + Merge pull request #5101 from vrurg/fix-sm-EVAL-regression [5e1f092f]
+    + Merge pull request #5113 from salortiz/patch-1 [a9d9c136]
