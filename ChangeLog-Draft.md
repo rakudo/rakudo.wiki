@@ -54,7 +54,6 @@ New in 2022.12:
     + Make sure .elems don't mention the class [3859d6cb]
     + Fix smartmatch in EVAL regression [0a9e2014][2702b001]
     + Avoid loss in precision on FatRat .Str conversion [441e71a5]
-    + Make two WhateverCodes non-equivalent if different [6cded78e]
     + Revert "Simplify setting up standard handles" to fix seemingly
       unrelated issue with IO::Notifications not working [64f552f3]
 
@@ -113,3 +112,5 @@ New in 2022.12:
     + Merge pull request #5101 from vrurg/fix-sm-EVAL-regression [5e1f092f]
     + Merge pull request #5113 from salortiz/patch-1 [a9d9c136]
     + Merge pull request #5103 from vrurg/remove-lang-rev-ops [17062c32]
+    + Make two WhateverCodes non-equivalent if different [6cded78e]
+    + Revert "Make two WhateverCodes non-equivalent if different" [15ce612c]
