@@ -17,7 +17,7 @@ New in 2023.02:
     + Introduce `$*EXIT` / `$*EXCEPTION` dynamic vars [50050866]
     + Add In Memoriam for Ben Davies [ccbf9a09][3d2f8bd9]
     + Add Complex.sign to v6.e [34cf82aa]
-    + Add Unicode class to 6.c [db7ca2dd]
+    + Add Unicode class to v6.c [db7ca2dd]
     + Make log and sqrt handle negative values mathematically correct
       in v6.e [760e21c1]
     + Make RakuAST:: classes available with `use experimental :rakuast`
