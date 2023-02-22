@@ -14,7 +14,7 @@ New in 2023.02:
       [0d49c2e7]
     + Implement numeric coercers for Date/DateTime [72856df9]
     + Allow * to be used as identity on classify|categorize [4b264b80]
-    + Introduce $*EXIT / $*EXCEPTION dynamic vars [50050866]
+    + Introduce `$*EXIT` / `$*EXCEPTION` dynamic vars [50050866]
     + Add In Memoriam for Ben Davies [ccbf9a09][3d2f8bd9]
     + Add Complex.sign to v6.e [34cf82aa]
     + Add Unicode class to 6.c [db7ca2dd]
