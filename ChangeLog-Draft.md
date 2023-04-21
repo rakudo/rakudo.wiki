@@ -3,43 +3,39 @@
 New in 2023.04:
 
 + Improvements:
-    + Make Mu.WHY a bit smarter [faff9091]
-    + Give IO::Path.chown more "unlink" like semantics [dde366ee]
+    + Make `Mu.WHY` a bit smarter, also handling CORE subroutines [faff9091]
+    + Give `IO::Path.chown` more `unlink` like semantics [dde366ee]
+    + `snip` now can also handle infinite lists [ec8cdd54]
     + Some exception message tweaking [331fd237]
 
 + Additions:
-    + use v6.e.PREVIEW or v6.* implies use experimental :rakuast [fcdb78ce]
-    + Add rotor capabilities to sub comb in 6.e [28a32766]
-
-+ Efficiency:
-    + Make Rat.Str up to 5% faster [66f7afed]
+    + use v6.e.PREVIEW or v6.* implies `use experimental :rakuast` [fcdb78ce]
+    + Add rotor capabilities to sub `comb` in 6.e [28a32766]
 
 + Fixes:
-    + Fix Range.Bool for empty and infinite ranges in 6.e [83caae8e][188beb55]
+    + Fix `Range.Bool` for empty and infinite ranges in 6.e [83caae8e][188beb55]
       [53135c8d][f31a6d56]
-    + Make sure snitch caches Seqs [61b8bee3]
-    + Make prefix // working again [efb59f78]
-    + Make snip produce the last List without reification [ec8cdd54]
-    + Make Cool.uninames actually work [500ad5f6]
-    + Make Cool.uniname actually match the documentation [af0c88cc]
-    + Make List.Set work again without hanging [5a0e7a76]
-    + Make Distr.desc correct for MacOS 11 and higher [eae02e8e]
+    + Make sure `snitch` caches Seqs [61b8bee3]
+    + Make prefix `//` working again [efb59f78]
+    + Make `Cool.uninames` actually work [500ad5f6]
+    + Make `Cool.uniname` actually match the documentation [af0c88cc]
+    + Make `List.Set` work again without hanging [5a0e7a76]
+    + Make `Distr.desc` correct for MacOS 11 and higher [eae02e8e]
     + Fix the git clone cmd in install docs [f79ae571]
-    + Fix IO::Path::Parts.raku to handle type objects correctly [16924b41]
+    + Fix `IO::Path::Parts.raku` to handle type objects correctly [16924b41]
     + Fix "Unexpected named argument 'no_fallback' passed" on some meta types
       [b01d996d]
     + Warn about missing perl5 mods (Configure.pl) instead of crashing
       [6f86699f]
+    + Make Supply.zip handle some potential deadlock situations better
+      [6e2a46f6][2225e207]
 
 + Removals:
     + Remove support for PERL6_EXCEPTIONS_HANDLER [5d7e3857]
 
 + Internal:
     + Use HLL comparison for floating point noise check [3bd73896]
-    + Undo another set of optimizations [7dac0a7c]
-    + Switch Supply.zip to a watermark approach (rework) [6e2a46f6][2225e207]
     + Remove some unnecessary BUILD methods [1a86348a]
-    + Streamline Pod::Block classes a bit [cd3c5857]
     + Add Str.leading/trailing-whitespace implemementation-detail [5feb7f7f]
 
 + RakuAST:
@@ -400,4 +396,5 @@ New in 2023.04:
     + Merge pull request #5235 from komainu8/fix-build-procedure [df17465f]
     + Bump NQP [8826b839]
     + Introduce Pod::Declarator class [ef05ef1e]
-    + Revert "Introduce Pod::Declarator class" [53104967]
+    + Revert "Introduce Pod::Declarator class" [cd3c5857][53104967]
+    + Undo another set of Rat stringification optimizations [7dac0a7c][66f7afed]
