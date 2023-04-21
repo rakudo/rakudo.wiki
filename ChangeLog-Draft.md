@@ -10,7 +10,6 @@ New in 2023.04:
 + Additions:
     + use v6.e.PREVIEW or v6.* implies use experimental :rakuast [fcdb78ce]
     + Add rotor capabilities to sub comb in 6.e [28a32766]
-    + Introduce Pod::Declarator class [ef05ef1e]
 
 + Efficiency:
     + Make Rat.Str up to 5% faster [66f7afed]
@@ -386,6 +385,8 @@ New in 2023.04:
       [5d1d02d9]
     + RakuAST: deparse/.raku/test for RakuAST::Statement::Import [7b4b680e]
     + RakuAST: fixup some deparsing / tests for Doc::Formatted [3b838eaf]
+    + RakuAST: throw an error when trying to redeclare an our scoped package
+      [62d263fc]
 
 <br><br><br><br><br><br>
 + IGNORE&DELETE:
@@ -398,3 +399,5 @@ New in 2023.04:
       [97e8523a]
     + Merge pull request #5235 from komainu8/fix-build-procedure [df17465f]
     + Bump NQP [8826b839]
+    + Introduce Pod::Declarator class [ef05ef1e]
+    + Revert "Introduce Pod::Declarator class" [53104967]
