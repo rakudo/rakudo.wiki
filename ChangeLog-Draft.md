@@ -5,16 +5,13 @@ New in 2023.05:
 + Improvements:
     + Allow Nil as payload to X::AdHoc [45b3a050]
     + Separate =input/=output from =code [6f482ca0]
-    + Make Str.naive-word-wrapper aware of ANSI escape sequences [bb4514c9]
     + Handle uncontainerized type objects as invocant to AT-POS better
       [3139b6c0]
-    + Attempt #2 at introducing Iterator.is-monotonically-increasing [149dd880]
+    + Introduce Iterator.is-monotonically-increasing [149dd880][2edcaa35][e702f0e6]
+    + Give subsets their .^mro method [7e785883]
 
 + Additions:
-    + Introduce Str.is-whitespace implementation detail method [fa2b9e34]
-    + Give subsets their .^mro method [7e785883]
-    + Make Int.Str take a :superscript named argument [01e82224]
-    + Add Int.Str(:subscript) for completeness sake [0248cc3e]
+    + Make Int.Str take a :superscript/:subscript named argument [01e82224][0248cc3e]
 
 + Fixes:
     + Nil.Int should coerce to 0, not to "" [70dc3c8a]
@@ -22,13 +19,15 @@ New in 2023.05:
 + Removals:
 
 + Internal:
+    + Introduce Str.is-whitespace implementation detail method [fa2b9e34]
+    + Make Str.naive-word-wrapper aware of ANSI escape sequences [bb4514c9]
     + Streamline X::Syntax::Number::LiteralType a bit [bc51ff46][6e20165a]
     + Generalize -0123456789 to ⁻⁰¹²³⁴⁵⁶⁷⁸⁹ mapping [5d6ab03c][c33c5538]
 
 + RakuAST Development:
 
     + A lot of work was done on RakuAST development (over 120 commits), raising
-      the number of passing spectest files from 787 to ??? (out of ?1355?).
+      the number of passing spectest files from 787 to 825 (out of 1355).
 
       [7ca567b4][f8ac118c][7a442c6d][9cd11f75][7ac66112][2d656cd2][f12c8598]
       [7267e7f1][6235256a][13e96284][812ed5f6][1f010bd8][14fed334][a7571cb4]
@@ -51,8 +50,6 @@ New in 2023.05:
 
 <br><br><br><br><br><br>
 + IGNORE&DELETE:
-    + Add `is-monotonically-increasing` method to Iterators [2edcaa35]
-    + Revert "Add `is-monotonically-increasing` method to Iterators" [e702f0e6]
     + Bump NQP to get latest libuv version [fac61c28]
     + Bump NQP to get libuv update (now for real) [401b77a8]
     + Bump NQP to get timo++'s latest MoarVM updates [13b9a6bc]
