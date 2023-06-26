@@ -16,7 +16,7 @@ New in 2023.06:
       implementing asynchronous Unix socket support (moarvm only for
       now) [6f9bc5b1][c452fdbf]
     + Introduce the `Format` class in 6.e [ebe0e0b2][f3bb7a2c][5a7a2e5f]
-    + Add .fmt(Format:D) candidates where appropriate [eceaeeae]
+    + Add `.fmt(Format:D)` candidates where appropriate [eceaeeae]
 
 + Fixes:
     + Fix role typechecking over its parent class [a4201c28]
