@@ -26,7 +26,7 @@ New in 2023.06:
     + Fix copy-pasto in `Capture.Bool` [a2f71d80]
 
 + Removals:
-    + Remove largely unknown / undocumented flags from installed rakui
+    + Remove largely unknown / undocumented flags from installed raku
       script shims [73888f45]
 
 + Internal:
