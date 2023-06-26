@@ -4,30 +4,30 @@ New in 2023.06:
 
 + Improvements:
     + Make unknown method calls on strings mention the string [563addbb]
-    + Make sure format is reported with Formatter errors [10cc908d]
-    + Provide better error message for my %h = Callable [65febb98]
+    + Make sure format is reported with `Formatter` errors [10cc908d]
+    + Provide better error message for `my %h = Callable` [65febb98]
     + Make extensions for CURFS configurable [924386f5]
-    + Make .fmt a multi everywhere [69d570d2][a2d616a0]
+    + Make `.fmt` a multi everywhere [69d570d2][a2d616a0]
 
 + Additions:
-    + Implement Uni.encode [e3a74746]
-    + Add X::Temporal::OutOfRange [83cc6e71]
-    + Add connect-path and listen-path to IO::Socket::Async (moarvm only for
+    + Implement `Uni.encode` [e3a74746]
+    + Add `X::Temporal::OutOfRange` [83cc6e71]
+    + Add `connect-path` and `listen-path` to IO::Socket::Async thereby
+      implementing asynchronous Unix socket support (moarvm only for
       now) [6f9bc5b1][c452fdbf]
-    + Introduce the Format class in 6.e [ebe0e0b2]
-    + Add Format.count method [f3bb7a2c]
+    + Introduce the `Format` class in 6.e [ebe0e0b2][f3bb7a2c][5a7a2e5f]
     + Add .fmt(Format:D) candidates where appropriate [eceaeeae]
-    + Add Format.raku method, to distinguish from Str.raku [5a7a2e5f]
 
 + Fixes:
     + Fix role typechecking over its parent class [a4201c28]
     + Add one more level of dirs to check for .t fudging [1dc496ad]
     + Precomp Pipeline: Fix building on CentOS 7 [c0a95290]
     + Consider META6.json contents when calculating CURFS id [5ec81cad]
-    + Fix copy-pasto in Capture.Bool [a2f71d80]
+    + Fix copy-pasto in `Capture.Bool` [a2f71d80]
 
 + Removals:
-    + Remove largely unknown flags from installed raku script shims [73888f45]
+    + Remove largely unknown / undocumented flags from installed rakui
+      script shims [73888f45]
 
 + Internal:
     + Re-commenced work on Formatter class [a54b99b6][67d8dc76][c3df563b]
@@ -42,9 +42,8 @@ New in 2023.06:
     + Make CURFS extensions more idiomatic [6e8339a6][4d077623]
 
 + RakuAST Development:
-
     + A lot of work was done on RakuAST development (over 100 commits), raising
-      the number of passing spectest files from ? to ? (out of ?).
+      the number of passing spectest files from 825 to 884 (out of 1356).
 
       [c88291e2][d320deed][4a46ee17][6eafacd0][5da5c605][566f878e][b76e2bc0]
       [1028ceb6][1ab2e3e7][dd475ed0][9b207ab7][4df49e66][790b6b05][d3372c8d]
