@@ -13,7 +13,7 @@ New in 2023.06:
     + Implement `Uni.encode` [e3a74746]
     + Add `X::Temporal::OutOfRange` [83cc6e71]
     + Add `connect-path` and `listen-path` to IO::Socket::Async thereby
-      implementing asynchronous Unix socket support (moarvm only for
+      implementing asynchronous Unix socket support (MoarVM only for
       now) [6f9bc5b1][c452fdbf]
     + Introduce the `Format` class in 6.e [ebe0e0b2][f3bb7a2c][5a7a2e5f]
     + Add `.fmt(Format:D)` candidates where appropriate [eceaeeae]
