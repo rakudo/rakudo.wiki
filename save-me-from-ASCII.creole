@@ -32,7 +32,7 @@ This section has things that we might want to add (… maybe!).
 
 These are more or less obvious and a lot of people have wondered why Raku does not support them yet.
 
-See also: https://irclog.perlgeek.de/perl6/2016-01-09#i_11859391
+See also: https://irclogs.raku.org/perl6/2016-01-09.html#11:44
 
 === → { }
 Why not allow {{{→}}} in pointy blocks?
