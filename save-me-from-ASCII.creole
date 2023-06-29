@@ -140,7 +140,7 @@ Other possible candidates: ◿, ◥, etc. (which one represents it the most?)
 === ⌁
 {{{U+2301 ELECTRIC ARROW ⌁}}} for the {{{~~}}} operator.
 
-By the way, we can't use {{{≈}}} for anything because it brings a confusion about whether it is an approximation or a smartmatch. In that sense {{{≅}}} (already supported by Perl 6) and {{{⌁}}} will play well together.
+By the way, we can't use {{{≈}}} for anything because it brings a confusion about whether it is an approximation or a smartmatch. In that sense {{{≅}}} (already supported by Raku) and {{{⌁}}} will play well together.
 
 === ≔ ⩴ 
 {{{≔}}} as a non-ASCII version of {{{:=}}}. Pretty obvious.
