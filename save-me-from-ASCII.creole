@@ -7,16 +7,16 @@ Perhaps rakudo wiki is not the best place for this page to live. It will be move
 👍 **You** can edit this page 👍
 ----
 
-Perl 6 has support for various unicode characters (½ ¹ ∞ × ÷, see [[this link|https://doc.perl6.org/language/unicode_ascii]] for a full list), but there are other things we can add. Here is a list of things to think about.
+Raku has support for various unicode characters (½ ¹ ∞ × ÷, see [[this link|https://doc.raku.org/language/unicode_ascii]] for a full list), but there are other things we can add. Here is a list of things to think about.
 
 The idea behind this page is to store **all** ideas. In other words, this page is not a TODO list, but a blackboard for brainstorming.
 
 == Before we start
 To keep us all on the same page, here are some things to note. **Good** reasons to add a Unicode operator are:
 
-# When an established math/compsci notation exists for a Perl 6 feature (and is represented in Unicode).\\
+# When an established math/compsci notation exists for a Raku feature (and is represented in Unicode).\\
 Example: {{{×}}} for multiplication, {{{∞}}} for {{{Inf}}}, etc.
-# When a Perl 6 operator or syntax is basically ASCII art trying to paint a larger “glyph”, and there's a Unicode character for that exact glyph (not just //resembling// it, but specifically intended for it).\\
+# When a Raku operator or syntax is basically ASCII art trying to paint a larger “glyph”, and there's a Unicode character for that exact glyph (not just //resembling// it, but specifically intended for it).\\
 Example: {{{→}}} for {{{->}}} ({{{->}}} is trying to paint a rightwards arrow, which is exactly what the Unicode char U+2192 RIGHTWARDS ARROW is for)
 # When it is too hard to implement it in a module (e.g. it is so deep in the parser that trying to reimplement it in a module is completely unreasonable)\\
 Example: You can define your own {{{≤}}} {{{≥}}} {{{≠}}} ops but you cannot get them chain correctly (at least you couldn't at the time)
@@ -30,7 +30,7 @@ This section has things that we might want to add (… maybe!).
 === ≤ ≥ ≠ (DONE)
 **✓ in [[https://github.com/rakudo/rakudo/pull/1032]]**
 
-These are more or less obvious and a lot of people have wondered why Perl 6 does not support them yet.
+These are more or less obvious and a lot of people have wondered why Raku does not support them yet.
 
 See also: https://irclog.perlgeek.de/perl6/2016-01-09#i_11859391
 
@@ -126,7 +126,7 @@ Note that {{{U+2044 FRACTION SLASH [Sm] (⁄)}}} is also listed on this page bel
 
 === 3⅐
 
-Perl 6 already supports Unicode fractions, like ½ and ⅝.  A logical extension would be to also support literals like 1½.
+Raku already supports Unicode fractions, like ½ and ⅝.  A logical extension would be to also support literals like 1½.
 
 === ◺
 Triangular reduce can have its own unicode character too.
