@@ -68,7 +68,7 @@ New in 2023.08:
 
 + RakuAST Development:
     + A lot of work was done on RakuAST development (over 150 commits), raising
-      the number of passing spectest files from ?? to ?? (out of ??).
+      the number of passing spectest files from 884 to 938 (out of 1358).
 
       [dd55ffe2][0550ae76][3c2af237][fed1515d][93dd19f8][fcf1c3ff][101d3ca5]
       [90aa9c66][2c2c4d4e][c7e6e5af][d72c562d][15f9685b][1beeb166][1b68eb7d]
