@@ -1,30 +1,18 @@
 **⚠ Feel free to edit this page.**
-
 New in 2023.10:
 
 + Improvements:
     + Produce fewer of LTA messages, especially when coercing [8c94fa43]
       [0dfb9959][7a43c125][04a31275]
-    + Update DE L10N [03592fc6]
     + Don't link to docs.raku.org for non-CORE types [6050735e]
-
-+ Additions:
-    + Add a sigilless-variable token [7dc21fcf]
-    + Add L10N translation for Italian [7b822bd1][ad3b55d6][7a4d0839][be282712]
-      [644f5030][b599b57a][92567220][91d07f59][483ff06c][b47da0d9]
 
 + Fixes:
     + Make sure Rational.raku is correct [54c5682f]
-
-+ Removals:
-
-+ Internal:
-    + Copy (with git history): operators.rakutest to postfix.rakutest
-      [fa812743][ee062e9d][ca1f20c9][ea1ea2d1]
-    + Sort input file list (for reproducible builds) [34eda66c]
+    + Sort input file list for reproducible builds [34eda66c]
 
 + RakuAST Development:
-    + A lot of work was done on RakuAST development (over 110 commits), raising
+    + Add a sigilless-variable token to the Raku grammar [7dc21fcf]
+    + A lot of work was done on RakuAST development (over 120 commits), raising
       the number of passing spectest files from 953 to 975 (out of 1358).
 
       [0307ea9a][dfaa8c28][a6ec8dfe][05ba0ef0][89755eb0][75c615c4][e8ac6e03]
@@ -43,7 +31,9 @@ New in 2023.10:
       [29e29e90][70362cf4][5fb5480c][301533bb][70b8165c][7626e1ff][d76eb961]
       [0ae02edf][fef0c629][48068a03][bb9496e5][7e66cd2f][495bec9f][1e86903a]
       [b1c2f151][4e0c8ce1][b8b323a1][f452fc3f][babd7a47][59ebf8ce][aa58383e]
-      [7660d369][8defd108][55952f67]
+      [7660d369][8defd108][55952f67][03592fc6][7b822bd1][ad3b55d6][7a4d0839]
+      [be282712][644f5030][b599b57a][92567220][91d07f59][483ff06c][b47da0d9]
+      [fa812743][ee062e9d][ca1f20c9][ea1ea2d1]
 
 <br><br><br><br><br><br>
 + IGNORE&DELETE:
