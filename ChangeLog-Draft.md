@@ -1,86 +1,52 @@
 **⚠ Feel free to edit this page.**
 
-New in 2023.09:
+New in 2023.10:
 
 + Improvements:
-    * Work on 6.e PseudoStash clarification [6f6951c0][5d1198e7][4b9679a9]
-      [7d1e8b8b][1b9a434a][f3d97602][9e298840]
-    + Make .combinations about 32% faster [f09fa022][695b9dc4]
-    + Make .permutations about 20% faster [e41e823c]
+    + Produce fewer of LTA messages, especially when coercing [8c94fa43]
+      [0dfb9959][7a43c125][04a31275]
+    + Update DE L10N [03592fc6]
+    + Don't link to docs.raku.org for non-CORE types [6050735e]
 
 + Additions:
-    + Introduce Operator class, subclass of Sub [fc8bf7c0][73d02cc0][70944f73]
-    + Introduce X::QuoteWords::Missing::Closer class [b245dcbb][1eb3db77]
+    + Add a sigilless-variable token [7dc21fcf]
+    + Add L10N translation for Italian [7b822bd1][ad3b55d6][7a4d0839][be282712]
+      [644f5030][b599b57a][92567220][91d07f59][483ff06c][b47da0d9]
 
 + Fixes:
-    + Fix setting operator properties on some operators («>» and «<» and
-      friends) [7f6f2512]
-    + Provide a workaround for macOS Security Integrity Protection [402bcb8e]
-    + Fix JVM build [1227b407]
+    + Make sure Rational.raku is correct [54c5682f]
 
 + Removals:
-    + Remove Test.is_approx [e958040c]
 
 + Internal:
-    + Use new stat syscalls [e258c2cf][64eb3e17][79784420][56294538][57e658c4]
-      [4597e20d][a7f368c8]
-    + Remove superfluous "is equiv" [92758cc5]
-    + Remove "is equiv", it isn't necessary with OperatorProperties [50a4f690]
-    + Move operator related trait_mods to much later in the setting [3937c862]
-    + Handle operator traits with string better [16595e84]
-    + Make sure OperatorProperties are set on new 6.e operators [c9eb5953]
-    + Remove unused attribute in Iterator [ec207675]
-    + Rename all .pm6 files to .rakumod [81d2aa6f]
-    + Make X::Worry::P5::LeadingZero exception more readable [a369b57f]
-    + Streamline Routine.gist [5ed482e0]
+    + Copy (with git history): operators.rakutest to postfix.rakutest
+      [fa812743][ee062e9d][ca1f20c9][ea1ea2d1]
+    + Sort input file list (for reproducible builds) [34eda66c]
 
 + RakuAST Development:
-    + A lot of work was done on RakuAST development (over 230 commits), raising
-      the number of passing spectest files from 938 to 953 (out of 1358).
+    + A lot of work was done on RakuAST development (over 110 commits), raising
+      the number of passing spectest files from 953 to 975 (out of 1358).
 
-      [8be7bfe2][e6bc6878][81446212][4a4be8de][76308eb5][c509e758][ce29ccda]
-      [042e1e4d][be6428ba][eec42c77][5aeeb39d][e0b7e831][1380fa3b][ba9f4050]
-      [e6fdb853][168a67ff][cefa085c][ad4c580d][66414c04][b248ae12][e7df63a4]
-      [4b2c4072][48838af4][ea40e4c6][def3a4ad][d3b53807][fc9debac][c4674f70]
-      [c21f4b6b][ceb3d407][978e2d78][61097bd1][74cd925b][3777e2db][4c3d0ede]
-      [c08ebbee][960a40dd][abc13a3c][f723f72c][d86cc550][6574c0e4][cc19095e]
-      [1c47bb26][056bf03f][3ed02c34][1a33df17][646d548e][a0936a7e][37283cd6]
-      [4db885c4][491b8469][b1560d3a][5b8f98b9][bda2be54][bc9a7123][e0975a5a]
-      [743c4252][6605c0a8][238fa003][066d1d95][a6cbf201][b5e9f6fe][57b92f07]
-      [f3da4c1f][89912801][66506c79][0395c7bb][29f3826a][c82791b0][1d785551]
-      [5d43ff5b][8797bf95][fac51f9a][cb0f4ec2][ab613324][008b73de][f3215d05]
-      [d33af758][c0667de0][ea12dec9][98312dcb][2a331f1f][c38af03b][24c05ee0]
-      [4fd34508][eb3f30f4][48ae9919][562926fc][137ff2b9][32cddc56][abbbdd01]
-      [f5e3bc94][e08eadf6][8dc2e53e][2b36f85f][c7338f96][e8076ae4][c035db23]
-      [95dbd6cd][310e40da][51b0afc4][5fe1bd82][ee170b9f][5841afb2][1626cbfb]
-      [76ad99d4][6da14def][e337c823][e026c1b0][65789659][6fa642c6][c19e7a1c]
-      [4b09c649][c821ffeb][5e10f295][b60812ea][68070835][84419efb][c978bf21]
-      [8ec9ae8b][e0864b19][5667eaa7][700e5248][8ed9f681][ec4d75ca][628c71bd]
-      [44ba0636][5881f0b9][577498bc][8631e3ab][3a70184a][be944af2][94eb0c34]
-      [3a0b05d6][9fe819e7][fc5d02ad][d192c18c][6817b10b][7779b565][c5d36f2f]
-      [6b331d9c][ca05e9fb][fe9ff1c6][73737c5b][f4c9f606][5ad51ca5][3e652d5f]
-      [8938e551][b5fcda9f][daec7797][9311a720][cacefa6a][e41ffda4][4f13da10]
-      [8832f11c][c4cd9af1][f4c228dc][f67797db][eb8fea81][9d711ea5][863373a6]
-      [3a91b495][636c8789][42c2f5a7][50c2f86e][8d82622a][7004c563][2671792a]
-      [ebd4c00e][a39765a6][1504fc2f][04ec9234][cfcf9fb3][f950ca13][97fac492]
-      [66b6f788][bc16a7ac][cd32d6a3][381cf921][ae833884][7ebd9bb3][42a92611]
-      [5d784a9c][1b6f5791][4c0ffe67][f05f7746][770ac47b][866e4310][ded9b37c]
-      [6f73a9c2][0079b03b][6d3904d0][60ec27c6][40a94e23][97683f98][ef0aa2b6]
-      [3e81831a][8c2062c2][cbfdaeec][f9de8160][b7a59287][d08c2f98][4d1ff732]
-      [d6b2a465][cdc7c1d5][714f2f6d][783c7900][bc3cc07a][c716de92][e3f23896]
-      [9da6db8f][1e797d64][cdcd9c58][c776e55a][19bd3089][35bdbbc6][44659105]
-      [f4fc256b][d6fd0f60][65cc4b66][150488c1][65d84a4d][1702a8e2][b70ca769]
-      [a1a658ab][c4511e4c][ebe8322a][6771c4ae][e46425c5][8e375870][f1c6261c]
-      [9866e7a1][dba3b448]
+      [0307ea9a][dfaa8c28][a6ec8dfe][05ba0ef0][89755eb0][75c615c4][e8ac6e03]
+      [b58c3203][9b29fdca][92485d66][fbacec38][a9d8b783][d9f2767c][f4ceaf95]
+      [95dce3cd][c52d55b3][ffbb53fd][c06027d0][4701845c][86991e14][9be9c24d]
+      [c8144167][70885883][21720d90][f261b1ea][6a2e895a][96b35253][c7ffcbe9]
+      [76535824][e462889f][6a198f08][bfb8ff77][c90b0393][c5adff6f][adfdef88]
+      [66be950f][1f03312c][4ba8870c][5a8ad916][d6695687][2be8be9f][42dc0854]
+      [c9dcfe3e][e330d6f1][4d700c5d][f8a2b984][549f03db][6209be81][80b47da5]
+      [fb62e729][fad55ca9][d6fc50d6][5d12c329][1eaaded1][daee3985][f63749b8]
+      [a4fae404][b13df056][3a98902d][f9fbde70][0d1c4d3a][67816a58][9ee5023c]
+      [934f8063][dd24f978][a5d947d9][8bc5bdd5][aa5f512b][dacdebeb][1e5de123]
+      [0c5f5ddb][d1952b9e][97c8e4e0][4e1a869a][0c2db5bf][51d80fde][9180ad77]
+      [668913d9][d7cb3070][6b598859][bbb57adb][80557f3a][f45297d5][09d87ecb]
+      [95d3c30e][e419d930][65b1dbd6][401c11b5][10bf44de][bb43068d][1beee9b7]
+      [29e29e90][70362cf4][5fb5480c][301533bb][70b8165c][7626e1ff][d76eb961]
+      [0ae02edf][fef0c629][48068a03][bb9496e5][7e66cd2f][495bec9f][1e86903a]
+      [b1c2f151][4e0c8ce1][b8b323a1][f452fc3f][babd7a47][59ebf8ce][aa58383e]
+      [7660d369][8defd108][55952f67]
 
 <br><br><br><br><br><br>
 + IGNORE&DELETE:
-    + Bump NQP for new stat repr and syscalls [ba15dc31]
-    + Merge pull request #5352 from MasterDuke17/use_new_stat_syscall_in_DirRecurse_v2 [e0851ab6]
-    + Merge pull request #5350 from vrurg/workaround-macos-dyld-security [64a175ad]
-    + Merge pull request #4495 from vrurg/problem-solving-294 [9ed1995d]
-    + Merge pull request #5363 from ab5tract/add-role-inheritence [0572d441]
-    + Merge pull request #5365 from rakudo/ugexe/bartolin-fix-jvm-maybe [c12f478a]
-    + Make tests adhere to the TAP protocol [8b26f4a5]
-    + Revert "Make tests adhere to the TAP protocol" [aad7e731]
-    + Bump NQP in prep for release [6175970e]
+    + Merge pull request #5395 from vrurg/less-LTA-messages [d9172dbc]
+    + Bump NQP in prep for release [feb8702d]
+
