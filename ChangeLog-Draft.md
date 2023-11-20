@@ -1,42 +1,67 @@
 **⚠ Feel free to edit this page.**
-New in 2023.10:
+
+New in 2023.11:
 
 + Improvements:
-    + Produce fewer of LTA messages, especially when coercing [8c94fa43]
-      [0dfb9959][7a43c125][04a31275]
-    + Don't link to docs.raku.org for non-CORE types [6050735e]
+    + Don't open handles when calling Distribution.content [9db25993]
+    + Use new stat-time-nanos syscall (in IO::Path) [cc15340f]
+
++ Additions:
+    + Add :slang argument to Cool.AST [4707dc5a]
+    + Add L10N::PT [d1812ff1]
+    + Add "Sonoma" as known MacOS description (for v14 in Distro) [08b35312]
+    + Add Raku.legacy implementation-detail class method [a9da976e]
 
 + Fixes:
-    + Make sure Rational.raku is correct [54c5682f]
-    + Sort input file list for reproducible builds [34eda66c]
+    + Check if requested backtrace is null (fixes jvm bug) [76bfebf5]
+    + (Re-)align backtraces on JVM with MoarVM [53a79941]
+    + Fix handling of dynamic containers on 6.e PseudoStash [0479e2fd]
+    + Make sure that "no actions" really means it (in grammars) [bd2c719e]
+    + Replace incorrect CoC report link [2846ea59]
+    + Fix some aspects of using "is default" [8b800e02][c0b19bec][4b7a9bf6]
+      [d32b729a][c34d60b6]
+    + Fix X::Hash::Store::OddNumber message with undefined last element [f29cecfa]
+    + Fix a regression where exception is thrown for a generic type [49ddf5fe]
+
++ Removals:
+    + Remove largely unknown flags from installed raku script shims [bdd77290]
+
++ Internal:
+    + Make sure t/13-localization tests are actually run [f3a7c045]
+    + Add test for Unicode 15.1 [bd53ad25]
 
 + RakuAST Development:
-    + Add a sigilless-variable token to the Raku grammar [7dc21fcf]
-    + A lot of work was done on RakuAST development (over 120 commits), raising
-      the number of passing spectest files from 953 to 975 (out of 1358).
+    + A lot of work was done on RakuAST development (over 100 commits), raising
+      the number of passing spectest files from 975 to 981 (out of 1358).
 
-      [0307ea9a][dfaa8c28][a6ec8dfe][05ba0ef0][89755eb0][75c615c4][e8ac6e03]
-      [b58c3203][9b29fdca][92485d66][fbacec38][a9d8b783][d9f2767c][f4ceaf95]
-      [95dce3cd][c52d55b3][ffbb53fd][c06027d0][4701845c][86991e14][9be9c24d]
-      [c8144167][70885883][21720d90][f261b1ea][6a2e895a][96b35253][c7ffcbe9]
-      [76535824][e462889f][6a198f08][bfb8ff77][c90b0393][c5adff6f][adfdef88]
-      [66be950f][1f03312c][4ba8870c][5a8ad916][d6695687][2be8be9f][42dc0854]
-      [c9dcfe3e][e330d6f1][4d700c5d][f8a2b984][549f03db][6209be81][80b47da5]
-      [fb62e729][fad55ca9][d6fc50d6][5d12c329][1eaaded1][daee3985][f63749b8]
-      [a4fae404][b13df056][3a98902d][f9fbde70][0d1c4d3a][67816a58][9ee5023c]
-      [934f8063][dd24f978][a5d947d9][8bc5bdd5][aa5f512b][dacdebeb][1e5de123]
-      [0c5f5ddb][d1952b9e][97c8e4e0][4e1a869a][0c2db5bf][51d80fde][9180ad77]
-      [668913d9][d7cb3070][6b598859][bbb57adb][80557f3a][f45297d5][09d87ecb]
-      [95d3c30e][e419d930][65b1dbd6][401c11b5][10bf44de][bb43068d][1beee9b7]
-      [29e29e90][70362cf4][5fb5480c][301533bb][70b8165c][7626e1ff][d76eb961]
-      [0ae02edf][fef0c629][48068a03][bb9496e5][7e66cd2f][495bec9f][1e86903a]
-      [b1c2f151][4e0c8ce1][b8b323a1][f452fc3f][babd7a47][59ebf8ce][aa58383e]
-      [7660d369][8defd108][55952f67][03592fc6][7b822bd1][ad3b55d6][7a4d0839]
-      [be282712][644f5030][b599b57a][92567220][91d07f59][483ff06c][b47da0d9]
-      [fa812743][ee062e9d][ca1f20c9][ea1ea2d1]
+       [86458273][ed97a478][5567dd45][8b659b55][47585807][711032b0][9b6c660d]
+       [b5c9c9b3][fe8123d0][92ed414c][f712bdf8][c0eb6b6f][45b1a26b][bd5a28c9]
+       [05a2c26e][d8d79a32][36844606][2b365ac9][9a115ba4][7fcbfd65][60f4b8b9]
+       [f1de73e9][790c7ac9][7a3b2bec][3a44581f][090e6f51][6a991a02][06d9773e]
+       [f6e7475b][efe05847][63fd90ac][fcde2745][ec8628c5][5e3f8f33][4ef932fd]
+       [57ea28d1][e008984a][30b944e7][d6b33aef][a992d305][94caf95a][464ffab3]
+       [98f71865][7049370f][f6c41fcc][42f402c9][70b477ba][4b5333bf][33a6bccf]
+       [3fea4738][18551ef9][a186dd05][a3baa9df][688b625a][c727c2ae][4a5e0181]
+       [9ca11986][0fb3d809][1623e67e][1d626078][6d64ee39][95973945][974c48bb]
+       [24fdf40c][d6de1390][89f58733][b689ae07][4d4e2a8a][8e096c24][721906f6]
+       [ec57a59f][aff290da][cf3feb58][3d91a34c][b468d243][30697fea][fd99f6dc]
+       [12a13c48][92522e89][50b8e191][dc85a994][37fbee11][f53c6505][e8b49542]
+       [2f59eeeb][37e8d29f][9438ef1a][ad87284a][d7c64bdb][349ee9c2][d47c8feb]
+       [98da5961][d15cec91][356faf99][f2c39412][a3bbb380][b224a091][f20f7eee]
+       [41b4a971][16526185][50bd91f0]
 
 <br><br><br><br><br><br>
 + IGNORE&DELETE:
-    + Merge pull request #5395 from vrurg/less-LTA-messages [d9172dbc]
-    + Bump NQP in prep for release [feb8702d]
-
+    + Merge pull request #5431 from rakudo/ugexe-patch-1 [e40266f2]
+    + Merge pull request #5434 from rakudo/ugexe-patch-1 [7efb6219]
+    + Merge pull request #5439 from vrurg/fix-pseudostash-container-handling [663da63a]
+    + Bump NQP to get new nano-based stat times [8eee6c39]
+    + Merge pull request #5467 from rakudo/fix-CoC-link [6d90c923]
+    + Bump NQP for libuv update [c5622ff9]
+    + Bump NQP for minimum Windows support bump [af4d0b8e]
+    + Update SIL.rakumod (because consistency) [d9be3a2a]
+    + Merge pull request #5465 from vrurg/some-about-is-default [5e53e029]
+    + Merge pull request #5474 from vrurg/rakudo-5472 [a2b6e34e]
+    + Pretty big refactor of Match class internals [b64e683c][7eafdc04]
+    + Bump MoarVM for msvc toolchain c11 atomics preps [5c5a037e]
+    + Revert step 1 of Match refactor [7a8ffa9d]
