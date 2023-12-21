@@ -64,3 +64,5 @@ New in 2023.12:
     + Merge pull request #5499 from vrurg/rakudo-5497-2 [bd9e0be0]
     + Make sure help message fits in 80 columns [ccd375b3]
     + Merge pull request #5501 from vrurg/complete-generic-instantiation-5 (HEAD -> main, origin/main, origin/HEAD) [f562e6b1]
+    + Merge pull request #5475 from rakudo/release-2023.11 [2e21b9d7]
+    + Merge pull request #5481 from rakudo/revert-5477-complete-generic-instantiation [73470580]
