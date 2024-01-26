@@ -1,68 +1,63 @@
 **⚠ Feel free to edit this page.**
 
-New in 2023.12:
+New in 2024.01:
 
 + Improvements:
-    + Don't set callers $/ with Grammar.parse in 6.e [8542ad21]
-    + Move close to complete generic instantiation [fc2a5f64][97e6a436]
-      [7739c0d0][aa83d509][2df1be5d][4076476f][eabc07c3][d8a063ae][056f9c33]
-      [3d05492c][b4fd57bf][0b544d6d][5190dcc6][9614026d][5f9f094a][63f24857]
-      [2e453b9c][eef5734b][aa8fbd5b][4218796a][f8a17994][67194314][f4cad695]
-      [b9c09832][21d35888][44f529da][fcd787c1][7e73023b][510c3156][c22439e5]
-      [5f8cf56f][fe40b8e8][09429104][c6890b40][c032e2f8][18d626bd][3c88689b]
-      [c6f4a09c][6c0b54e5][15a787cb][4d38d698][69dd7d66][52aec48c]
+    + Make dd show types better [57bda882]
 
 + Additions:
-    + Make the Format class a Callable [bd43800b]
 
 + Fixes:
-    + Fix rare deadlocks during supply setup [d31e4f62][6fe16327]
-    + Make sure :chomp is honoured on $*ARGFILES.lines [8dca71e8]
-    + Make sure if 1..0 { } does NOT fire in 6.e [4e75ae14]
-    + Make Match.print more aware of its surroundings [5606fb65]
+    + Handle .extension("foo") on IOs without extension differently [8cda0bc6]
 
 + Removals:
+    + Deprecate Distribution::Resource.Str [c83eccfa]
+    + Deprecate more Distribution::Resource methods [cd231798][4d797bbb]
+      [7ac9aeab]
+    + Deprecate the use of PERL6LIB [47fdc20d]
 
 + Internal:
-    + Microoptimize Promise.then(:synchronous) [ecea4878]
-    + Streamline Grammar, largely de-nqpify [ca1fd753]
-    + Simplify internal QX sub [e22987f4]
+    + Show :auth:ver:api of module loaded (for RAKUDO_MODULE_DEBUG) [91a062d2]
+      [fcf22b4f]
+    + Prevent possible recursion in archetypes dispatcher [6b61de2c]
+    + Move backend tests from runtime to system build time [69b8a24a]
+    + Use new nqp::syscall/register/delegate ops [becb682e]
+    + nqp::syscall is Moar specific, so protect it [b8aaffd6]
+    + Use new nqp::track / nqp::guard ops [13439539]
+    + Ensure that nqp::track/guard also have their args unboxed [5d377a12]
+    + Use nqp::track/guard in NativeCall dispatchers [6008a00e]
+    + Document and/or streamline dispatchers and related [9b179a55][690c6c01]
+      [93f2a8aa][bafa5ad4][f0673003][2aa796fd][ac5c89bb][6ba5ee53][1721f00b]
+      [5394496a][5dd90860][e0952486][9a07a6c8][87bcbe6a][0e2e20a4][b356bbfd]
+      [fa4cc823][1ef51856][70d53fb6][79728078][f651e9d6][2e9c0cc1][26ab5c21]
+      [4dc737c3][62a67452][93c31ce9][e002a7a8][7456e6dc][b94e98fc][6819b9de]
+      [bb384c41][fd5e4da6][f2b09f7e][6f75ed00][808885d7][fc670bb8][8bf824a5]
+      [2cfa0768][d6d7d154][45b1025a][6b6548d8][d327d14a][120a06c7][95770d31]
+      [f13ba1d0][12db03a5][11734d4f]
 
 + RakuAST Development:
     + some work was done on RakuAST development, but the number of passing
       spectest files did not increase this round.
 
-      [eb032f03][3827870b][7584bd1c][1604909b][4f17fb52][b06e170b][17e3d0e6]
-      [b0c03083][cc57b408][50df535c][1a18183a][1410e712][5a51c6f2][68927535]
-      [d62f7780][2d1ce780][497899ee][af27c2f6]
+      [1ecff5c5][3b9de763][35484381][54ee127b][5268106d][000ac084][94e58e05]
+      [3c7057c0][c389de26][e1fef673][4bfde24c][91c157d2][3f6fff74][bef0a9bf]
+      [3c1ad110][4b6f77f4][f5e9b2dc][bdfea0b0][d992bf6a][7ea760a0]
 
 <br><br><br><br><br><br>
 + IGNORE&DELETE:
-    + Update link to IRC chat logs [4e0bd4f9]
-    + Merge pull request #5202 from patrickbkr/supply-whenever-no-bawa [9b65e880]
-    + Merge pull request #5477 from vrurg/complete-generic-instantiation [c3e68caa]
-    + Initial draft of near complete generics instantiation [b5455721]
-    + Fix JVM backend compatibility [0a62cd70]
-    + Fix all methods cache not beign updated timely [ffd7b14a]
-    + Strip off all debug prints [621709b3]
-    + Remove some more debugging leftovers [a01033db]
-    + Cover overlooked %-sigil [e1a86f11]
-    + Support for instantiation protocol for QuantHash'es [f9586cea]
-    + Optimize archetypes method [3434e54d]
-    + Fix instantiation of concrete parameterized hashes [3151bca6]
-    + Take care of special cases when instantiating [7a92c6f5]
-    + The default semantics of INSTANTIATE-GENERIC is clone [a6c36008]
-    + Support parameterizations with `is` trait [dd239016]
-    + Instantiate attribute `is default` value [20c0c5e0]
-    + Revert "Move closer to complete generics instantiation" (origin/revert-5477-complete-generic-instantiation) [1b73d18d]
-    + Merge pull request #5484 from vrurg/complete-generic-instantiation [d2f8bb6f]
-    + Merge pull request #5491 from vrurg/complete-generic-instantiation-3 [28ebb7ac]
-    + Remove unnecessary "done-testing" [ce46b15c]
-    + Fix typo [7f97bdd4]
-    + Merge pull request #5493 from vrurg/complete-generic-instantiation-4 [69d61680]
-    + Merge pull request #5498 from vrurg/rakudo-5497 [e305eb59]
-    + Merge pull request #5499 from vrurg/rakudo-5497-2 [bd9e0be0]
-    + Make sure help message fits in 80 columns [ccd375b3]
-    + Merge pull request #5501 from vrurg/complete-generic-instantiation-5 (HEAD -> main, origin/main, origin/HEAD) [f562e6b1]
-    + Merge pull request #5475 from rakudo/release-2023.11 [2e21b9d7]
-    + Merge pull request #5481 from rakudo/revert-5477-complete-generic-instantiation [73470580]
+    + Update deprecation message for from-json/to-json [f72c3c01]
+    + Merge pull request #5505 from opoku/main [93009efc]
+    + Merge pull request #5506 from vrurg/arch-disp-recursion-fix [4e68b538]
+    + Bump NQP to get MasterDuke++ native uint fixes [c0340fc7]
+    + Merge pull request #5507 from rakudo/ugexe/deprecate-more-resources-stuff [225533d6]
+    + Remove defaults from attributes in IO::Handle [eaf40096]
+    + Revert "Remove defaults from attributes in IO::Handle" [77d657ee]
+    + Install workaround for R#5444 [b7def4aa]
+    + Revert "Install workaround for R#5444" [61a87f07]
+    + Bump NQP to get new nqp::syscall/register/delegate ops [a3645497]
+    + Bump NQP to get nqp::track/guard ops [2d8839e1]
+    + Use subs for handlers in raku-rv-decont dispatcher [8797d512]
+    + Revert "Use subs for handlers in raku-rv-decont dispatcher" [7559290b]
+    + Fix test failure to allow for â°/â‚€ representation [a4734de2]
+    + Revert "Fix test failure to allow for â°/â‚€ representation" [77cddc45]
+    + Bump NQP to keep in sync [e06c9069]
