@@ -10,7 +10,8 @@ New in 2024.01:
       [fa4cc823][1ef51856][70d53fb6][79728078]
 
 + Additions:
-    + New nqp::syscall/register/delegate/track/guard ops to [a3645497][2d8839e1]
+    + New nqp::syscall/register/delegate/track/guard ops as shortcuts
+      to otherwise very verbose nqp::dispatch arguments [a3645497][2d8839e1]
     + Document dispatchers [9b179a55][690c6c01][93f2a8aa][bafa5ad4]
       [f0673003][2aa796fd][ac5c89bb][6ba5ee53][1721f00b][5394496a][5dd90860]
       [e0952486][9a07a6c8][87bcbe6a][b356bbfd][f651e9d6][2e9c0cc1][26ab5c21]
