@@ -1,73 +1,72 @@
 **⚠ Feel free to edit this page.**
 
-New in 2024.01:
+New in 2024.02:
 
 + Improvements:
-    + Make dd show types better [57bda882]
-    + Make use of native unsigned integers better performant [c0340fc7]
-    + Add dispatchers for handling unassigned elements in hashes and arrays
-      resulting in better performance in some specific idioms [0e2e20a4]
-      [fa4cc823][1ef51856][70d53fb6][79728078]
+    + Better errors for common array parameter mistakes [47fb8c35]
 
 + Additions:
-    + New nqp::syscall/register/delegate/track/guard ops as shortcuts
-      to otherwise very verbose nqp::dispatch arguments [a3645497][2d8839e1]
-    + Document dispatchers [9b179a55][690c6c01][93f2a8aa][bafa5ad4]
-      [f0673003][2aa796fd][ac5c89bb][6ba5ee53][1721f00b][5394496a][5dd90860]
-      [e0952486][9a07a6c8][87bcbe6a][b356bbfd][f651e9d6][2e9c0cc1][26ab5c21]
-      [4dc737c3][62a67452][93c31ce9][e002a7a8][7456e6dc][b94e98fc][6819b9de]
-      [bb384c41][fd5e4da6][f2b09f7e][6f75ed00][808885d7][fc670bb8][8bf824a5]
-      [2cfa0768][d6d7d154][45b1025a][6b6548d8][d327d14a][120a06c7][95770d31]
-      [f13ba1d0][12db03a5][11734d4f]
+    + Add Int/Real coercing versions of `infix:<div|mod>` [71c0151a]
+    + Implement sub form of &trans, mainly to support feed operators [b238fad8]
+    + Provide native int coercers to Int/Cool [a67842ac][1eaa9d71][dc5414d6]
 
 + Fixes:
-    + Handle .extension("foo") on IOs without extension as if :parts(0) is
-      specified [8cda0bc6]
+    + Avoid leaking repo.lock handle [155818f4][e6207699][7ca96bbd][a723c387]
 
 + Deprecations:
-    + Deprecate many Distribution::Resource methods [c83eccfa][cd231798][4d797bbb]
-      [7ac9aeab]
-    + Deprecate the use of PERL6LIB [47fdc20d]
 
 + Internal:
-    + Show :auth:ver:api of module loaded (for RAKUDO_MODULE_DEBUG) [91a062d2]
-      [fcf22b4f]
-    + Prevent possible recursion in archetypes dispatcher [6b61de2c]
-    + Move backend tests from runtime to system build time [69b8a24a]
-    + Use new nqp::syscall/register/delegate ops [becb682e]
-    + nqp::syscall is Moar specific, so protect it [b8aaffd6]
-    + Use new nqp::track / nqp::guard ops [13439539]
-    + Ensure that nqp::track/guard also have their args unboxed [5d377a12]
-    + Use nqp::track/guard in NativeCall dispatchers [6008a00e]
-    + Document and/or streamline dispatchers and related [9b179a55][690c6c01]
-      [93f2a8aa][bafa5ad4][f0673003][2aa796fd][ac5c89bb][6ba5ee53][1721f00b]
-      [5394496a][5dd90860][e0952486][9a07a6c8][87bcbe6a][0e2e20a4][b356bbfd]
-      [fa4cc823][1ef51856][70d53fb6][79728078][f651e9d6][2e9c0cc1][26ab5c21]
-      [4dc737c3][62a67452][93c31ce9][e002a7a8][7456e6dc][b94e98fc][6819b9de]
-      [bb384c41][fd5e4da6][f2b09f7e][6f75ed00][808885d7][fc670bb8][8bf824a5]
-      [2cfa0768][d6d7d154][45b1025a][6b6548d8][d327d14a][120a06c7][95770d31]
-      [f13ba1d0][12db03a5][11734d4f]
+    + Ensure `%!mro` is not modified concurrently [761153bc][5c289878]
+    * Document and/or streamline dispatchers and related [d176728c][78d4fbc0]
+      [344f7978][e6fd943f][02bc10c2][ccbe370a][07049e7f][b151e2d7][35760ceb]
+    * Streamline "core" (bootstrap, core, metamodel) [51297879][bae06a2c]
+      [6117df24][e93208ce][b0dd4ef4][6b231533][024212cd][8e840a51][19da50e3]
+      [88151678][975b6634][1dfd7b4b][9f0d361b][80ac4336][760e7a72][eef53371]
+      [02aaf9e9][0b759a7a][614571d2][67153138][4c86ef77][dab2c235][c944dae4]
+      [2e4113c5][69877047][d49cd4e0][9a828454][de923f1b][1ce9b4c6][3c9f07a8]
+      [24a1e67c][4181d461][2c64cbc7][4f64b487][5585454f][cf773dc2][68cd850f]
+      [fd936efe][04229899][3c218265][192d7d0a][3271329c][71dcfd42][52dfda3f]
+      [b720babd]
 
 + RakuAST Development:
-    + some work was done on RakuAST development, but the number of passing
-      spectest files did not increase this round.
-
-      [1ecff5c5][3b9de763][35484381][54ee127b][5268106d][000ac084][94e58e05]
-      [3c7057c0][c389de26][e1fef673][4bfde24c][91c157d2][3f6fff74][bef0a9bf]
-      [3c1ad110][4b6f77f4][f5e9b2dc][bdfea0b0][d992bf6a][7ea760a0]
+    + RakuAST: some nano optimizations [9478d5c7]
 
 <br><br><br><br><br><br>
 + IGNORE&DELETE:
-    + Update deprecation message for from-json/to-json [f72c3c01]
-    + Merge pull request #5505 from opoku/main [93009efc]
-    + Merge pull request #5506 from vrurg/arch-disp-recursion-fix [4e68b538]
-    + Merge pull request #5507 from rakudo/ugexe/deprecate-more-resources-stuff [225533d6]
-    + Remove defaults from attributes in IO::Handle [eaf40096]
-    + Revert "Remove defaults from attributes in IO::Handle" [77d657ee]
-    + Install workaround for R#5444 [b7def4aa]
-    + Revert "Install workaround for R#5444" [61a87f07]
-    + Use subs for handlers in raku-rv-decont dispatcher [8797d512]
-    + Revert "Use subs for handlers in raku-rv-decont dispatcher" [7559290b]
-    + Fix test failure to allow for â°/â‚€ representation [a4734de2]
-    + Revert "Fix test failure to allow for â°/â‚€ representation" [77cddc45]
-    + Bump NQP to keep in sync [e06c9069]
+    + Bump NQP for latest NQP optimizations [4277c699]
+    + Merge pull request #5519 from vrurg/mro-concurrency-safety [8bd55e11]
+    + Bump NQP to get the latest ModuleLoader opts [d4468a41]
+    + Bump NQP to get latest NQP micro optimizations [78497ad0]
+    + Bump NQP to get cursor micro opts tweaks [382750f3]
+    + Bump NQP to get nano-optimizations [c03f42a1]
+    + Merge pull request #5519 from vrurg/mro-concurrency-safety [8bd55e11]
+    + Merge pull request #4946 from MasterDuke17/add_multis_for_div_and_mod_that_coerce_to_Int_and_Real_respectively [3eba92f5]
+    + Bump NQP to get the new nqp::const::SIG_ELEMxxx constants [9afcfd1b]
+    + Merge pull request #5525 from rakudo/ugexe-patch-2 [5be1824c]
+    + Bump NQP to get latest MoarVM tweaks [5c9156e2]
+    + Bump NQP to get latest NQPClassHOW tweaks [93f0d696]
+    + Bump NQP to get support for TWEAK in NQP [febe8ee8]
+    + Bump NQP to get the latest NQP tweaks [9ff0d34d]
+    + Bump NQP to get locking on potential races [9a801dfe]
+    + Bump NQP to get latest compose check tweaks [2fa69e87]
+    + Bump NQP for the latest tweaks [87791051]
+    + Bump NQP to get latest libuv version on MoarVM [cd7fb5cf]
+    + Bump NQP to get NQPCapture streamlining [70efd5f3]
+    + Merge pull request #5527 from MasterDuke17/improve_error_message_for_common_array_parameter_mistakes [2fc98d18]
+    + Bump NQP to get various tweaks [3d1820f7]
+    + Bump NQP for NQPMatch streamlining [492c1828]
+    + Bump NQP to get a lot of streamlining tweaks [9d193ced]
+    + Bump NQP to get cache changes [2a76a524]
+    + Bump NQP to get nqp::const::MVM_reg constants [47f2b131]
+    + Bump NQP to get multiple TWEAK functionality [b3300ba2]
+    + Bump NQP to get proper collision handling for TWEAKs [c456ba18]
+    + HOW.archetypes is an instance method [adc30f39]
+    + HOW.archetypes is an instance method [11e5ced2]
+    + HOW.archetypes is an instance method [6f42c897]
+    + HOW.archetypes is an instance method [3267834f]
+    + HOW.archetypes is an instance method [b168277b]
+    + HOW.archetypes is an instance method [a3bb8444]
+    + HOW.archetypes is an instance method [8ca1c482]
+    + Revert all "HOW.archetypes is an instance method" commits [ad9fe2eb]
+    + Bump NQP for JVM build fix [cf4babd2]
+    + Bump NQP to get various fixes [a4d3396e]
