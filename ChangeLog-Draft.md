@@ -4,6 +4,7 @@ New in 2024.02:
 
 + Improvements:
     + Better errors for common array parameter mistakes [47fb8c35]
+    + Improve stability in heavy async situations [761153bc][5c289878]
 
 + Additions:
     + Add Int/Real coercing versions of `infix:<div|mod>` [71c0151a]
@@ -16,7 +17,6 @@ New in 2024.02:
 + Deprecations:
 
 + Internal:
-    + Ensure `%!mro` is not modified concurrently [761153bc][5c289878]
     * Document and/or streamline dispatchers and related [d176728c][78d4fbc0]
       [344f7978][e6fd943f][02bc10c2][ccbe370a][07049e7f][b151e2d7][35760ceb]
     * Streamline "core" (bootstrap, core, metamodel) [51297879][bae06a2c]
