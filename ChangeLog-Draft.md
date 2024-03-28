@@ -46,6 +46,7 @@ New in 2024.03:
 
 <br><br><br><br><br><br>
 + IGNORE&DELETE:
+    + Merge pull request #5535 from rakudo/release-2024.02 [bbc1c948]
     + Bum NQP to get new nqp::const values [2f674328]
     + Bump NQP for nqp::const::DEFCON_(DEFINED|UNDEFINED|MASK) [193b3b0b]
     + Bump NQP for nqp::const::TYPE_NATIVE_(INT|NUM|STR|UINT|MASK) [769705ac]
