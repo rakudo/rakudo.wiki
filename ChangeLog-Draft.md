@@ -19,6 +19,8 @@ New in 2024.04:
     + Fix naming of anonymous classes [ad12f2a9]
     + Increase JVM max heap [2d76783a]
     + Fix reporting of X::Role::Initialization errors [0eb99b8a]
+    + Fix race condition in lazy deserialization on MoarVM backend [d6320eaf]
+    + Fix obscure pattern bug in regex engine on MoarVM backend [f56a3973]
 
 + Deprecations:
 
@@ -77,9 +79,7 @@ New in 2024.04:
     + Revert "Eradicate .publish_method_cache from MoarVM backend" [b88d1d0f]
     + Eradicate .publish_method_cache from MoarVM backend [67ed16b3]
     + Bump NQP for latest NQP tweaks [e415c080]
-    + Bump NQP to get laze deserialization fix [d6320eaf]
     + Fix syntax errors in tests obscuring the errors we're interested in [11e81cd8]
-    + Bump NQP to get weird pattern bug fix [f56a3973]
     + Remove unintended m: prefix from a test case [34cb94e0]
     + Revert "Make Metamodel::CurriedRoleHOW a client of ::Composing" [4e7e154a]
     + Make Metamodel::CurriedRoleHOW a client of ::Composing [46bcdc4d]
