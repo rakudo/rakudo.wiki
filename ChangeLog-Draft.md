@@ -1,14 +1,5 @@
 **⚠ Feel free to edit this page.**
 
-
-
-lizmat:
-    the entry "+ Also handle type.Int(type) in 6.e [c021e688]"
-    looks like its for 6.c, not 6.e, to me.  Please fixup if
-    necessary and integrate it below.
-
-
-
 New in 2024.05:
 
 + Improvements:
@@ -21,7 +12,7 @@ New in 2024.05:
     + Add rakudo flavor [6e55b118][c888a116][f253d68b][69a33564]
     + Add worry for WhateverCode on LHS of smartmatch [d9863e9a]
     + Add Cool.nomark in 6.e [5eb1da8c]
-    + Introduce Any.are(type --> Bool:D) [23b94de6]
+    + Introduce Any.are(type --> Bool:D) in 6.e [23b94de6]
     + Add :invocant option to Parameter.new [f17cd58f]
 
 + Fixes:
@@ -40,6 +31,9 @@ New in 2024.05:
       [06e45d89][f233458e]
     + Z<> is a comment - do not render it as text. [c1cc007f]
     + Allow reduce to return containers as generated [ecd75809]
+    + Make dd handle Failures better [0a0435d7]
+    + Make dd be more verbose about hash/array elements [e1bd3ffd][2b2e896b]
+      [184c2ec2]
 
 + Deprecations:
 
@@ -57,9 +51,6 @@ New in 2024.05:
     + Streamline NativeCall::Compiler::MSVC [cb6e5080][92113fe4][7766fbbd]
       [ca4bd66c]
     + Use HLL::SysConfig to obtain path-sep [c8855956]
-    + Make dd be more verbose about hash/array elements [e1bd3ffd][2b2e896b]
-      [184c2ec2]
-    + Make dd handle Failures better [0a0435d7]
     + Refactor t/packages to follow idiomatic distribution file structure
       [d25af712]
     + Use NQP for open mode detection in IO::Handle.lock [cf87ccf9]
