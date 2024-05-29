@@ -1,86 +1,97 @@
 **⚠ Feel free to edit this page.**
 
-New in 2024.04:
+
+
+lizmat:
+    the entry "+ Also handle type.Int(type) in 6.e [c021e688]"
+    looks like its for 6.c, not 6.e, to me.  Please fixup if
+    necessary and integrate it below.
+
+
+
+New in 2024.05:
 
 + Improvements:
-    + Make X::Syntax::Number::LiteralType a subclass of
-      X::TypeCheck::Assignment [5b7cf94c]
-    + Make Rakudo up to 2x as fast on the JVM backend by using fastutil [05aae712][23a9fdbe]
-      [955bc856]
+    + Provide the host:port that compose the address in use [ecd2dd46]
+    + Improve .IO.open.lock failure messages [774cc864]
+    + Make (^Inf).reverse fail rather than infiniloop [26f1c494]
+    + Provide deeper context into `run` failures [aca5e4c1]
 
 + Additions:
-    + Add Allomorph.narrow [e6a28e1c]
-    + Add dispatch disambiguation via 'is item' parameter trait [70f16f63]
-      [3b42de18][36901bb0][0ce55752][c02bd131]
+    + Add rakudo flavor [6e55b118][c888a116][f253d68b][69a33564]
+    + Add worry for WhateverCode on LHS of smartmatch [d9863e9a]
+    + Add Cool.nomark in 6.e [5eb1da8c]
+    + Introduce Any.are(type --> Bool:D) [23b94de6]
+    + Add :invocant option to Parameter.new [f17cd58f]
 
 + Fixes:
-    + Fix "No exception handler located for catch" trying to report
-      method-not-found [b61de7a9]
-    + Fix naming of anonymous classes [ad12f2a9]
-    + Increase JVM max heap [2d76783a]
-    + Fix reporting of X::Role::Initialization errors [0eb99b8a]
-    + Fix race condition in lazy deserialization on MoarVM backend [d6320eaf]
-    + Fix obscure pattern bug in regex engine on MoarVM backend [f56a3973]
+    + Return '' instead of 0 when a uniprop is not found [aee3d259][05dcd081]
+    * Fix various unicode property bugs [22492982]
+    + Provide conditional exit status for USAGE [a4c7d5d1]
+    + Supply an Any.match method candidate for Any:D [d6dc3610][51b0ef25]
+      [881c1e87]
+    + Fix mysterious failures when class construction process order changes
+      [2cba37f5]
+    + Make sure type objects without MRO don't break .are [e227a4f2]
+    + Fix memory leaking in infinity-bound ... [99bfab8c]
+    + Allow the use of enum values in MAIN that shadow core types [e3ad75a6]
+      [f5218834][5fbda71d][45966a8c]
+    + Clarify Range.rand failure cases, fix infinite loop, and optimize
+      [06e45d89][f233458e]
+    + Z<> is a comment - do not render it as text. [c1cc007f]
+    + Allow reduce to return containers as generated [ecd75809]
 
 + Deprecations:
 
 + Internal:
-    * Streamline "core" (bootstrap, core, metamodel) [169b28f3][b37302cb]
-      [010d6fe5][b5f3b474][67f662a4][8a628aa2][9c71fae0][73e1c716][fd6ffe33]
-      [aa02c8b8][b411252a][d1a5b479][3b736e56][c7d24b3d][d1fbc0d7][ef942c5c]
-      [00256ffb][189ce4f7][6c663f78][dc243d12][dab45fa3][1af29151][5ed668d4]
-      [1b5c0820][039dbe49][c48fc1e3][9ecfb483][54a4c8cf][4d33d371][45dfb1bd]
-      [ab1784b8][5cd846b2][758500f4][802e8140][e35ac0b4][555f4b00][406ad16b]
-      [392213dd][037fab6c][502a6a15][a4423566][9f0b8689][5256102d][a153c729]
-      [87feb40a][4cec36b7][56970893][b8330182][8753b0d9][b1167851][57498126]
-      [df5fc0e3][e57d8233][ece58501][d442a5ba][4fa4ca52][5c27242b][f4943c9b]
-      [c6adc333][cee9f572][0f3c775f][8159ed44][c751668b][d29d3c11][0f8c0d7e]
-      [35b87f36][48e87465][5cbd82d3][7235b599][f329c52d][2a233d52][e7d72619]
-      [309686a8][f73683f7][0c2c8cf9][9fb5674a][4e79d6b7][5211345d][a15f9f41]
-      [75e63ce6][b1aaf338][f6cc5d95][45491ef5][5b80043a][5287d7ea][22795931]
-      [25573f0c][1ee6bc46]
-    + Convert uses of `if nqp::getcomp('Raku').backend.name eq <...>` to
-      `#?if <...>` [f43128bd]
+    + Streamline NativeCall [40c7b77f][30410664][bf81c62f][4a64b3af][d5eb39f7]
+      [0c9e990d][4de8e84a][d374dbb2][89407558][14bde025][9ef2df5b][586c7832]
+      [73776552][8dd91896][3ec47540][9d297a3d][335a0b0c][46a8f324][967d1a5a]
+    + Streamline NativeCall::Dispatcher [8a7ed37c][2182fee5][9b078a12]
+      [ed4db102][c9a0de80]
+    + Move sub map_return_type logic to NativeCall::Types [b6cc74b5]
+    + Streamline NativeCall::Types [3861b8f8][89d4d42b][75fa3da4][d0cbe4ae]
+      [b36cceb3][b6028f9d]
+    + Streamline NativeCall::Compiler::GNU [bd426162][92da00a9]
+    + Only ignore last arg in a Method if '%_' (NativeCall) [f25dcacc]
+    + Streamline NativeCall::Compiler::MSVC [cb6e5080][92113fe4][7766fbbd]
+      [ca4bd66c]
+    + Use HLL::SysConfig to obtain path-sep [c8855956]
+    + Make dd be more verbose about hash/array elements [e1bd3ffd][2b2e896b]
+      [184c2ec2]
+    + Make dd handle Failures better [0a0435d7]
+    + Refactor t/packages to follow idiomatic distribution file structure
+      [d25af712]
+    + Use NQP for open mode detection in IO::Handle.lock [cf87ccf9]
+    + Micro-optimize basic iterators [2e4bc48a][72b46fe2][6846c49e]
 
 + RakuAST Development:
-    + 91 commits, 142/151 (make test), and 1057/1356 (make spectest) [5c195f12]
-      [b4f58fe3][821e056c][c467e04c][d31e99e4][1f02a800][3709aeb2][e5c35555]
-      [cdaca915][43fe36fb][ab0a1e12][9d6f2842][33f41e6a][7ce8b6e5][0d1095a0]
-      [6507e0cf][06381659][30ff12ec][1f458a0f][e066203d][7ae4c397][e2e7e583]
-      [9b90a609][ea84171c][fe279b05][65f349a5][ea0aa21d][ca0d1708][e64145d2]
-      [a4b6c401][54854d93][3a70c503][f0d5a942][c6fb210a][1d609daf][9b377fcd]
-      [e75c4168][1ccb95d4][c9b75d73][ea0b0d15][aeccbb40][6be6f159][08d439b3]
-      [d0ed8cd9][312a5d85][9ca35fb9][69883683][e52a456f][09abf820][3a836f23]
-      [c1582285][830727e5][08b77e94][4adf9395][fce6e368][b6d8425d][90cbfde5]
-      [f7e50318][cee25a7c][c0f0ad3c][151236e8][c053144a][b213dba7][8f568c66]
-      [dd62a30b][1bd789e9][a219c9bc][35cc0d6a][171307e9][5f8c7bbe][de518e47]
-      [6c0e2466][9624046c][b6e8f275][7d855c4b][d1cf55cb][54ff30e8][f3b9b8e0]
-      [6cf9a5cb][541a9c7d][c9c2197d][d7ded459][76f0278c][326dc12b][dbe698c4]
-      [abc1a5f5][604663a3][c118661d][b899592b][eb1069ac][7de82585]
+    + 40 commits, 143/152 (make test), and 1063/1356 (make spectest) [fe579a3b]
+      [d890d89e][cd197264][5485db22][ee525814][fcbd5303][622f58ad][b50fb0c4]
+      [1278c5bb][c0c5e9ed][4e547d17][5a1e0161][a3907c3a][80ae959a][4988fb37]
+      [331f0192][1d5cd34f][24f3a168][eee426ea][66c4acad][5748ac20][aec7a49d]
+      [22a7a897][ddde58be][2c3602de][39705b00][3ce05fa0][3a928a56][5a122c60]
+      [22932c27][097b50cd][a26b756a][a1f98bf1][13f5a744][b08810e4][a690eecc]
+      [53eebb7c][cd74aa79][de12a755][5fb665ba]
 
 <br><br><br><br><br><br>
 + IGNORE&DELETE:
-    + Merge pull request #5541 from rakudo/release-2024.03 [2fa96cc9]
-    + Bump NQP to get code_of_method/declares_method methods [de40bd11]
-    + Bump NQP to get "code_of_method"/"declares_method" methods [d1acbe93]
-    + Revert "Add multi positional scalar disambiguation to legacy dispatch" [3bbd35c5]
-    + Add multi positional scalar disambiguation to legacy dispatch [da2d9069]
-    + Revert "Add multi disambiguation for positional scalars" [7e5f77e7]
-    + Add multi disambiguation for positional scalars [ff08bcde]
-    + Revert "Streamline Metamodel::ClassHOW (Part 2/N)" [7f664044]
-    + Streamline Metamodel::ClassHOW (Part 2/N) [ffc663d5]
-    + Merge pull request #5544 from MasterDuke17/unbreak_jvm_build [a4587097]
-    + Bump NQP to get more dd tweaks [e96af216]
-    + Bump NQP for new JVM code with fastutil collections [3b8d5eb0]
-    + Merge pull request #5548 from MasterDuke17/adapt_to_fastutil_change [861caed1]
-    + Bump NQP to get the latest MoarVM optimizations [b4d7db18]
-    + Bump NQP for the latest NQP fixes [d2f70be3]
-    + Bump NQP to get REA crash trigger [3de8e110]
-    + Bump NQP to get latest hint fix [36183f86]
-    + Revert "Eradicate .publish_method_cache from MoarVM backend" [b88d1d0f]
-    + Eradicate .publish_method_cache from MoarVM backend [67ed16b3]
-    + Bump NQP for latest NQP tweaks [e415c080]
-    + Fix syntax errors in tests obscuring the errors we're interested in [11e81cd8]
-    + Remove unintended m: prefix from a test case [34cb94e0]
-    + Revert "Make Metamodel::CurriedRoleHOW a client of ::Composing" [4e7e154a]
-    + Make Metamodel::CurriedRoleHOW a client of ::Composing [46bcdc4d]
+    + Merge pull request #5556 from rakudo/release-2024.04 [735fc4f3]
+    + Return '' instead of 0 when a uniprop is not found [aee3d259]
+    + Actually return '' (not Nil) from uniprop [05dcd081]
+    + Revert "Return '' instead of 0 when a uniprop is not found" [741e6eaf]
+    + Revert "Actually return '' (not Nil) from uniprop" [cdf127b1]
+    + Bump MQP_REVISION [f2a7e7d4]
+    + Make dd more lenient towards non-of classes [10ee220a]
+    + Revert "Make dd more lenient towards non-of classes" [48ef5c3e]
+    + Bump NQP to get MasterDuke17++ itoa fixes [539e4d26]
+    + Bump NQP to get unsigned int fix, MasterDuke17++ [b2684c07]
+    + Bump NQP to unbreak JVM build on Windows [0b3d180d]
+    + Allow sep => ":" as arg in .yyyy-mm-dd and friends [35c6c21b]
+    + Revert "Allow sep => ":" as arg in .yyyy-mm-dd and friends" [dc172ab5]
+    + Replace outdated references to another language [2e05fe4d]
+    + Bump NQP to get MasterDuke17++ bigint ops error fixes [5d6a7dfc]
+    + Merge pull request #5573 from rakudo/ugexe/restructure-t-packages [1fc67b1f]
+    + Bump NQP revision for open mode functionality [fa3c633d]
+    + Bump nqp-configure [cbc4f085]
+    + Bump NQP to bump MoarVM [1ace350e]
