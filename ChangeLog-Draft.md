@@ -16,7 +16,6 @@ New in 2024.05:
     + Add :invocant option to Parameter.new [f17cd58f]
 
 + Fixes:
-    + Return '' instead of 0 when a uniprop is not found [aee3d259][05dcd081]
     * Fix various unicode property bugs [22492982]
     + Provide conditional exit status for USAGE [a4c7d5d1]
     + Supply an Any.match method candidate for Any:D [d6dc3610][51b0ef25]
