@@ -4,18 +4,19 @@ New in 2024.06:
 
 + Improvements:
     + Use inclusive TPF alias. [271f8320]
-    + Give Seq some .head shortcuts [07865140]
+    + Give `Seq` some `.head` shortcuts (prevents unnecessary reifying) [07865140]
     + Check expectations of `.deepmap` / `.duckmap` / `.nodemap` [18d128ab]
-    + Make Seq.end return a proper Failure [bea61881]
+    + Make `Seq.end` return a proper `Failure` [bea61881]
 
 + Additions:
-    + Add :hammer named argument to `.flat` [4a66ddd6]
+    + Add level argument and `:hammer` named argument to `.flat` giving
+      more control on how structures should be flattened [4a66ddd6]
 
 + Fixes:
-    + Make sure the LAST phaser is always fired in .map [16ce594e]
+    + Make sure the `LAST` phaser is always fired in `.map` [16ce594e]
     + Don't bother calling op in `.duckmap` on sig failure [af6df816]
-    + Fix regresssion on NativeCall::Compiler::MSVC, introduced in 2024.05 [cc52ff12]
-    + Don't set the FIRST flag always (fix and micro-optimization) [ad0afb04]
+    + Fix regresssion on `NativeCall::Compiler::MSVC`, introduced in 2024.05 [cc52ff12]
+    + Don't set the `FIRST` flag always when iterating (fix and micro-optimization) [ad0afb04]
 
 + Deprecations:
 
