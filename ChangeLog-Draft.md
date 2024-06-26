@@ -7,13 +7,15 @@ New in 2024.06:
     + Give Seq some .head shortcuts [07865140]
     + Check expectations of `.deepmap` / `.duckmap` / `.nodemap` [18d128ab]
     + Make Seq.end return a proper Failure [bea61881]
-    + Improve `.flat` logic (2nd attempt) [4a66ddd6]
 
 + Additions:
+    + Add :hammer named argument to `.flat` [4a66ddd6]
 
 + Fixes:
-    + Make sure the LAST phaser is fired in .map [16ce594e]
-    + Don't bother calling op in duckmap on sig failure [af6df816]
+    + Make sure the LAST phaser is always fired in .map [16ce594e]
+    + Don't bother calling op in `.duckmap` on sig failure [af6df816]
+    + Fix regresssion on NativeCall::Compiler::MSVC, introduced in 2024.05 [cc52ff12]
+    + Don't set the FIRST flag always (fix and micro-optimization) [ad0afb04]
 
 + Deprecations:
 
@@ -32,8 +34,6 @@ New in 2024.06:
     + Fix discrepancy introduced in 7766fbbd6e13d54 [549842bd]
     + Make sure the prefix is prefixed [f20bd324]
     + Hopefully final fix for CPP name mangling [9502bcbb]
-    + Restrore NativeCall::Compiler::MSVC to its original state [cc52ff12]
-    + Don't set the FIRST flag always [ad0afb04]
     + Bump NQP for fix in return / LEAVE interaction [f85de735
     + Bump NQP to get uint64 serialization fix MasterDuke17++ [d7425592]
     + Bump NQP to get MSVC fixes, MasterDuke17++ [55348374]
