@@ -9,8 +9,6 @@ New in 2024.06:
     + Make `Seq.end` return a proper `Failure` [bea61881]
 
 + Additions:
-    + Add level argument and `:hammer` named argument to `.flat` giving
-      more control on how structures should be flattened [4a66ddd6]
 
 + Fixes:
     + Make sure the `LAST` phaser is always fired in `.map` [16ce594e]
