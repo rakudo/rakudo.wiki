@@ -3,21 +3,26 @@
 New in 2024.07:
 
 + Improvements:
-    + Improve `.flat` logic (3rd attempt) [74cfe8e3]
+    + Improve execution speed by about 5% on Intel hardware and the MoarVM
+      backend by disabling the EXPRession JIT by default [4d3723bd]
 
 + Additions:
+    + Add :hammer named argument to .flat for thorough flattening [74cfe8e3]
 
 + Fixes:
-    + Remove the signature check from .duckmap for now [1bd985a3]
+    + Bump NQP to get fix for return from LEAVE phaser on MoarVM [0554ae9e]
     + Partially fix mixed bin/no bin reads in IO::Socket [5008807b]
-    + Fix sprintf thinko [6536e756]
+    + Fix sprintf thinko in BUILDPLAN module [6536e756]
 
 + Deprecations:
 
 + Internal:
     + Change colabti log links to irclogs.raku.org links [3e4d19bb]
+    + Remove the signature check from .duckmap for now [1bd985a3]
 
 + RakuAST Development:
+    + Added Raku grammar based syntax highlighting API, and basic support
+      for highlighting using ANSI color codes
     + over 60 commits, 144/153 (make test), and 1065/1356 (make spectest)
       [4085432e][3e55eb62][17f0148a][02526784][fd72fc3e][692677ff][ea6c68ab]
       [604d6617][8752d081][e0afa0a8][a7b41f73][31336240][c7af1953][f8b56432]
@@ -33,9 +38,7 @@ New in 2024.07:
 <br><br><br><br><br><br>
 + IGNORE&DELETE:
     + Merge pull request #5600 from rakudo/release-2024.06 [7190eae2]
-    + Bump NQP to get fix for return from LEAVE phaser on MoarVM [0554ae9e]
     + Bump NQP to get MasterDuke++ MoarVM tweaks/fixes [be30f38b]
     + Bump NQP for mimalloc update, Masterduke++ [74b55cd4]
-    + Bump NQP to get EXPR JIT disablingm [4d3723bd]
     + Merge pull request #5604 from patrickbkr/fix-io-socket-mixed-read
       [3766ef2d]
