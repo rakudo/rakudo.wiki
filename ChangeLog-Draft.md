@@ -10,9 +10,8 @@ New in 2024.10:
     + Make Int ** Int up to 15% faster [5680202e]
     + Simplify native coercers (possibly up to 50% faster) [fa370cb8]
     + Make REPL message for missing editor more clear [b27e2d07]
-    + Seamlessly wrap the "rlwrap" readline wrapper in the REPL [4c046d45]
+    + Seamlessly wrap the "rlwrap" readline wrapper in the REPL [4c046d45][d964ec93]
     + Improve error message on missing terminator on "use Foo" [1301c599]
-    + Make "repl" not shell out with rlwrap [d964ec93]
 
 + Additions:
     + Add :by to .min/.max/.minmax [6edab9f9]
