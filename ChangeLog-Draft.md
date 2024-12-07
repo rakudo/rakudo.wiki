@@ -10,8 +10,12 @@ New in 2024.12:
     + when starting a Thread, also set its thread name [34cd4c58]
     + Allow a value of 0 with :vent-at [c972df68]
     + Fail gracefully when REPL is initialized without TTY [6c088c8c]
+    + Make .trans only assign to $/ if it's assignable [097d6680]
+    + Check positional .trans args earlier [59bfd7f6]
+    + Make .trans(Str => Str) 5% to 10% faster [f5322142]
 
 + Additions:
+    + Add VM.remote-debugging method [4a93b413]
 
 + Fixes:
     + Fix using Iterables as indices in multidim array slice [0ff3efff]
@@ -53,6 +57,7 @@ New in 2024.12:
     + don't call nqp::rebless on every statement [38e655f4]
     + Update release guide and Akefile to align with current practice.
       [aa385bb9]
+    + Some minor .trans optimizations [de79080d]
 
 + RakuAST Development:
     + 3 commits, 142/153 (make test), and 1158/1355 (make spectest)
@@ -88,3 +93,4 @@ New in 2024.12:
     + Merge pull request #5706 from rakudo/azure_improvements_squashed [dd45859f]
     + Bump NQP to get MasterDuke++ fast path comparison fix [936c3569]
     + Merge pull request #5684 from rakudo/missing_decont_in_typedpointer_at-pos [10397f16]
+    + Bump NQP to get Timo++ "is-debugserver-running" syscall [998fccfb]
