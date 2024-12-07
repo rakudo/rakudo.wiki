@@ -6,13 +6,16 @@ New in 2024.12:
     + Re-imagine .polymod as an iterator [c81d9cfe]
     + Simplify Cool.substr-eq candidates [da291b55]
     + Allow *-x (aka a Callable) for position in .substr-eq [c32cb4f6]
-    + Re-imagine .substr-rw handling [6182ed58]
+    + Re-imagine .substr-rw handling [6182ed58][ba526e30]
     + when starting a Thread, also set its thread name [34cd4c58]
     + Allow a value of 0 with :vent-at [c972df68]
     + Fail gracefully when REPL is initialized without TTY [6c088c8c]
     + Make .trans only assign to $/ if it's assignable [097d6680]
     + Check positional .trans args earlier [59bfd7f6]
-    + Make .trans(Str => Str) 5% to 10% faster [f5322142]
+    + Make .trans(Str => Str) 5% to 10% faster 
+    + Some .trans optimizations (upto 50% faster in some cases)
+      [de79080d][f5322142][e0c25da214]
+    + Make $*USER / $*GROUP provide some string values on Windows [0911eca2]
 
 + Additions:
     + Add VM.remote-debugging method [4a93b413]
@@ -22,13 +25,12 @@ New in 2024.12:
     + Re-imagine IO::CatHandle internals [00a09d92]
     + Fix t/04-nativecall/25-embedded.c [76f62fe7]
     + Make "AAS" .. "ABS" use standard .succ semantics in 6.e [7c412a11]
-    + Fix off-by-one error introduced with 6182ed580bcbb05 [ba526e30]
     + Remove the auto-wrapping rlwrap hack [dc034250]
     + Don't use ANSI color in error messages always [a917cf03]
     + Restore old logic in find_best_dispatchee [65a98ce2]
-    + Remove workarounds for broken deserialization of nqp::null [JVM]
+    + [JVM] Remove workarounds for broken deserialization of nqp::null
       [3470f838]
-    + Unbreak usage of "hash" with named args [JVM] [d3d08962]
+    + [JVM] Unbreak usage of "hash" with named args [d3d08962]
     + Make sure Map.new has an NQP hash always [ba3b24cf]
     + Fix `dir` to give "." and ".." again [b1c40624]
     + Restore error message on Junction sub-sig binding error [5ff3eafe]
@@ -37,9 +39,8 @@ New in 2024.12:
     + Don't use Match::chomp on string [ca7933b8]
     + Type second param of proto for Stash::ASSIGN-KEY [ef46c8e9]
     + Handle classes that don't have a find_method also [e7945cf9]
-    + Make (almost) any Failure in a slice throws immediately [a4b87c91]
+    + Make (almost) any Failure in a slice throw immediately [a4b87c91]
     + Fix stringification of self referential Hashes [a047a8f7]
-    + Hopefully address $*USER / $*GROUP on Windows [0911eca2]
 
 + Deprecations:
 
@@ -57,7 +58,6 @@ New in 2024.12:
     + don't call nqp::rebless on every statement [38e655f4]
     + Update release guide and Akefile to align with current practice.
       [aa385bb9]
-    + Some minor .trans optimizations [de79080d]
 
 + RakuAST Development:
     + 3 commits, 142/153 (make test), and 1158/1355 (make spectest)
