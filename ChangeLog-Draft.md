@@ -12,7 +12,6 @@ New in 2024.12:
     + Fail gracefully when REPL is initialized without TTY [6c088c8c]
     + Make .trans only assign to $/ if it's assignable [097d6680]
     + Check positional .trans args earlier [59bfd7f6]
-    + Make .trans(Str => Str) 5% to 10% faster 
     + Some .trans optimizations (upto 50% faster in some cases)
       [de79080d][f5322142][e0c25da214]
     + Make $*USER / $*GROUP provide some string values on Windows [0911eca2]
