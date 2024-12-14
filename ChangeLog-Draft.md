@@ -13,8 +13,10 @@ New in 2024.12:
     + Make .trans only assign to $/ if it's assignable [097d6680]
     + Check positional .trans args earlier [59bfd7f6]
     + Some .trans optimizations (upto 50% faster in some cases)
-      [de79080d][f5322142][e0c25da214]
+      [de79080d][f5322142][e0c25da2]
     + Make $*USER / $*GROUP provide some string values on Windows [0911eca2]
+    + Issue a warning for .trans(abc => ...) [03e2ee74]
+    + Make .trans(Regex => Str) about 3 as fast [8365a5de]
 
 + Additions:
     + Add VM.remote-debugging method [4a93b413]
@@ -40,6 +42,12 @@ New in 2024.12:
     + Handle classes that don't have a find_method also [e7945cf9]
     + Make (almost) any Failure in a slice throw immediately [a4b87c91]
     + Fix stringification of self referential Hashes [a047a8f7]
+    + Decont Routine object when looking for attribute (#5708) [JVM]
+      [e4e22694]
+    + Fix issues with slices with N..* ranges [65ec7f30]
+    + Fix issue with .polymod and fixed number of divisors [c6872fb0]
+    + Fix remaining issue with polymod [818a543a]
+    + Fix support for .substr-rw(Callable, x) [0ceb4be2]
 
 + Deprecations:
 
@@ -93,3 +101,9 @@ New in 2024.12:
     + Bump NQP to get MasterDuke++ fast path comparison fix [936c3569]
     + Merge pull request #5684 from rakudo/missing_decont_in_typedpointer_at-pos [10397f16]
     + Bump NQP to get Timo++ "is-debugserver-running" syscall [998fccfb]
+    + .trans(Pair:D) in which key / value not defined, is a noop [42675f13]
+    + Bump NQP to get MoarVM debugserver fixes [9bf3be4d]
+    + Fix stupid typo [a01021a9]
+    + Fix issue introduced with 8365a5deb4 [4082d2c7]
+    + Revert "Fix issue introduced with 8365a5deb4" [7e5e210f]
+    + Fix copy-pasto, spotted by bartolin++ [22a5b0ec]
