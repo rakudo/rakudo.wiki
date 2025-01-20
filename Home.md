@@ -29,4 +29,4 @@ If you just want to use Raku, you can read about it and download it at these sit
 If you're here to work on Rakudo, or need to tell us that you've found
 an issue, this is your section:
 
-* [Dealing with Rakudo's Ticketing system(s)](rt-introduction)
+* [Dealing with Rakudo's Ticketing system(s)](ticketing-introduction)
