@@ -35,13 +35,13 @@ Raku is a specification, not just whatever the Rakudo compiler does.
 If you have an issue with the specification of the language, or a
 suggestion or RFC for us to consider a change to, please file an issue
 https://github.com/raku/problem-solving , possibly described by the test
-suite, at https://github.com/perl6/roast.
+suite, at https://github.com/Raku/roast.
 
 ## Issues with NQP
 
 Rakudo Raku's is implemented on NQP; a subset of Raku that
 targets multiple backends. If you can find an issue with the nqp
-executable, please open a ticket with this project at https://github.com/perl6/nqp
+executable, please open a ticket with this project at https://github.com/Raku/nqp
 
 ## Issues with MoarVM
 
@@ -55,7 +55,7 @@ It's unlikely that an end user will report issues at this level.
 
 ## Other Repos
 
-Note that there is also https://github.com/perl6/specs/issues - these are
+Note that there is also https://github.com/Raku/specs/issues - these are
 tied to the historical documents, the synopses, but due to the naming, some
 tickets intended for roast are in this queue instead. Please don't open new
 tickets here, use roast.
