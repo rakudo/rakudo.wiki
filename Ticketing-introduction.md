@@ -55,7 +55,7 @@ It's unlikely that an end user will report issues at this level.
 
 ## Other Repos
 
-Note that there is also https://github.com/Raku/specs/issues - these are
-tied to the historical documents, the synopses, but due to the naming, some
+Note that there is also https://github.com/Raku/old-design-docs/issues - these are
+tied to the historical documents, the synopses, but due to historical naming, some
 tickets intended for roast are in this queue instead. Please don't open new
 tickets here, use roast.
