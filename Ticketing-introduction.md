@@ -10,14 +10,13 @@ you were trying to build.
 
 # Community Feedback
 
-You can always join us on #raku on freenode to discuss the issue before
-submitting it.
+You can always join us on #raku on libera.chat to discuss the issue.
 
 # Ticketing Systems
 
 ## Issues with the Rakudo Compiler
 
-If you encounter a bug in the Rakudo Raku compiler (the 'raku' executable),
+If you encounter a bug in the Rakudo Raku compiler (the `raku` executable),
 please use github issue tracker: https://github.com/rakudo/rakudo/issues .
 In the past the RT system was used, tickets from that era can be found at:
 https://github.com/Raku/old-issue-tracker .
