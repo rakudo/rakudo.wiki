@@ -1,34 +1,27 @@
 **⚠ Feel free to edit this page.**
 
-New in 2024.12:
+New in 2025.01:
 
 + Improvements:
     + Add lower-bounding for the revision-gated trait [7c7ad5bd]
     + Pod::To::Text: Sort enum pairs by value [c7004109]
-    + Change "ownup" to "own-up" [70d66b98]
-    + Give each hash their own lock [b6242f4b]
-    + Use .raku suffix for install-dist instead of .p6 [a66b2e16]
+    + Improve throughput and reliability CI::PrecompilationRepository [b6242f4b][4919b647]
     + Get PRs working for everyone [b6ea5783]
-    + Allow native arrays to be endpoints for Ranges [17fe51b8]
-    + Make native arrays Cool [8f38af87]
-    + Add proper support for regexes to multi-needle .split [77c4c64e]
-    + Final step of re-imaginining .trans [d7feae2f]
+    + Make native arrays Cool (e.g. allow native arrays to be
+      endpoints for Ranges [17fe51b8][8f38af87]
+    + Add proper support for regexes to multi-needle .split [77c4c64e][bea1f099]
+    + Final step of re-imaginining .trans [d7feae2f][e5a715ab][bcd7beaf][f055c31e]
     + Update documentation of recently added syscalls [3265ff3b]
 
 + Additions:
-    + Add VM.ownup to produce backtraces of all threads and exit [7ef44ef5]
-    + Provide adverbial forms of map [24b4001e]
-    + Revise adverbial map forms to be more direct [720cd014]
+    + Add VM.ownup to produce backtraces of all threads and exit [7ef44ef5][70d66b98]
+    + Provide adverbial forms of map [24b4001e][720cd014]
 
 + Fixes:
-    + Fix stupid thinko in handling regex in multi-needle split [bea1f099]
-    + Fix .trans, :c if none of the needles matched [e5a715ab]
-    + Fix multi-needle .trans without replacements [bcd7beaf]
     + Fix obsolete reference to CompUnit::PrecompilationStore::File [b2dd1185]
-    + Prevent concurrent hash access [4919b647]
     + Make sure strarray.raku doesn't die [c0c2e01f]
-    + Move setting of local $/ [f055c31e]
     + Move precomp docker host ubuntu 24.04 -> 20.04 [eba9332d]
+    + Use .raku suffix in doc of install-dist instead of .p6 [a66b2e16]
 
 + Deprecations:
 
