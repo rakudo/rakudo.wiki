@@ -5,7 +5,7 @@ New in 2025.01:
 + Improvements:
     + Add lower-bounding for the revision-gated trait [7c7ad5bd]
     + Pod::To::Text: Sort enum pairs by value [c7004109]
-    + Improve throughput and reliability CI::PrecompilationRepository [b6242f4b][4919b647]
+    + Improve throughput and reliability of CI::PrecompilationRepository [b6242f4b][4919b647]
     + Get PRs working for everyone [b6ea5783]
     + Make native arrays Cool (e.g. allow native arrays to be
       endpoints for Ranges [17fe51b8][8f38af87]
