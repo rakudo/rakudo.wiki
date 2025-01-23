@@ -3,7 +3,7 @@
 New in 2025.01:
 
 + Improvements:
-    + Add lower-bounding for the revision-gated trait [7c7ad5bd]
+    + Add lower-bounding for the revision-gated trait [7c7ad5bd][0e9a2d73]
     + Pod::To::Text: Sort enum pairs by value [c7004109]
     + Improve throughput and reliability of CI::PrecompilationRepository [b6242f4b][4919b647]
     + Get PRs working for everyone [b6ea5783]
@@ -12,6 +12,7 @@ New in 2025.01:
     + Add proper support for regexes to multi-needle .split [77c4c64e][bea1f099]
     + Final step of re-imaginining .trans [d7feae2f][e5a715ab][bcd7beaf][f055c31e]
     + Update documentation of recently added syscalls [3265ff3b]
+    + Optimize Str.(words|lines) [603b07ac]
 
 + Additions:
     + Add VM.ownup to produce backtraces of all threads and exit [7ef44ef5][70d66b98]
@@ -32,8 +33,6 @@ New in 2025.01:
     + [JVM] Add extra check for GLOBAL being null (#5710) [e7f9223c]
     + [JVM] Reduce backend-specific code in find_best_dispatchee (#5714) [8991173f]
     + Remove playful "just yet" in error messages [87f0e37f]
-    + Optimze Str.(words|lines) [603b07ac]
-    + Don't forget a key thing to ignore [0e9a2d73]
     + Remove now unnecessary R:I:ALL_TYPE method [26fbd4c3]
     + Only call ensure-sc if there is a descriptor [70c268ba]
 
