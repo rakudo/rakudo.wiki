@@ -9,7 +9,7 @@ New in 2025.02:
     + Make Instant.DateTime timezone aware in 6.e [e4157a41]
     + Properly revision gate Date.DateTime [80c21053]
     + Make Int.uniname return Failure on unassigned in 6.e [3b8e5094]
-    + Allow heredocs in the repl [f8556044]
+    + Allow heredocs in the REPL [f8556044]
     + Make Blob ~ Blobx take lefthand type in 6.e [abb92d96]
     + Handle Associative.deepmap better wrt Empty [6e982323][ab09c6d1]
 
@@ -31,8 +31,7 @@ New in 2025.02:
     + Give Hash::Object.clone the same semantics as Array.clone [72e2dcd1]
     + Throw coercion failures on object hashes [9ece34b2]
     + Native array .head/.first/.tail are left values [de08b4c6]
-    + Make $() work properly on scalar values [553bd756]
-    + Fix issue with .item causing PDF failure [a6608c21]
+    + Make $() work properly on scalar values [553bd756][a6608c21]
     + Make sure result of >>foo<< is stored correctly [ad18ca9f]
     + Make sure that .deepmap returns the right structure [a6d76f8c]
     + Handle single param to named array args better in MAIN [4a63e5c3]
