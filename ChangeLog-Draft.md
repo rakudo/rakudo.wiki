@@ -258,7 +258,7 @@ New in 2025.03:
     + RakuAST: fix overzealous parameter default type check failing on generics [[584ea0ff](https://github.com/rakudo/rakudo.git/commit/584ea0ff59a0dac354f3e22d42d61626e25c892c)]
     + Wrap enum value stringification in a quietly [[a36de41a](https://github.com/rakudo/rakudo.git/commit/a36de41a4a00ae43a2f57846ec5a94f7734d60e9)]
     + RakuAST: fix accessing natively typed parameters in nqp ops [[63a4ba3f](https://github.com/rakudo/rakudo.git/commit/63a4ba3f2b0e73ab9e38e3459d3c23404618f3fd)]
-    + RakuAST: Fix my @a = :a:b; [[f8a30b29](https://github.com/rakudo/rakudo.git/commit/f8a30b2955e0471b6192de02c17194b49566a2d5)]
+    + RakuAST: Fix my `@a = :a:b;` [[f8a30b29](https://github.com/rakudo/rakudo.git/commit/f8a30b2955e0471b6192de02c17194b49566a2d5)]
     + RakuAST: fix enums getting shadowed by pre-existing packages [[38058904](https://github.com/rakudo/rakudo.git/commit/38058904790b16605cf0cd6658a6afabda500168)]
     + RakuAST: throw for '!' vars in 'my' | 'our' | 'state' scope [[f3f31de6](https://github.com/rakudo/rakudo.git/commit/f3f31de63326d26579b931d6a4e5161656e37a6c)]
     + Merge pull request #5816 from MasterDuke17/rakuast_fail_for_private_vars_in_my_or_our_or_state_scope [[e524c043](https://github.com/rakudo/rakudo.git/commit/e524c0438cad7ef334297f1b05598a72809195c7)]
