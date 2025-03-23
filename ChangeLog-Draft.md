@@ -56,7 +56,7 @@ New in 2025.03:
     + Remove leap second check step from release process [ee28391b]
 
 + RakuAST Development:
-    + 293 commits, x/153 (make test), and 1298/1355 (make spectest)
+    + 293 commits, 143/153 (make test), and 1298/1355 (make spectest)
       [e1068233][e45e4de0][6a5d53e7][2383a90f][2fdd3418][ede438ef][ea20517e]
       [34d9f24c][68eac4d7][1505faae][080e71f3][d5fb927c][e3926908][37b45597]
       [7940f6d8][4dde69f9][3610e7ab][0efea1f1][4067f6f6][58d92351][0492be40]
