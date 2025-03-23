@@ -21,6 +21,7 @@ New in 2025.03:
     + Hopefully reduce BUILDALL -> POPULATE confusion [0adcacd4]
     + Make test always work [f9dd3165]
     + throw X::Attribute::Undeclared, pass the test of "class D { method d { $!e = 1 }};" (#5820) [9f58a342]
+    + throw X::Parameter::TypedSlurpy exception, pass two test in t/spec/S06-signature/slurpy-params.t (#5818) [518596b4]
 
 + Additions:
     + Add Range.min/max(:k,:kv,:p) support [b6eed683]
@@ -55,7 +56,7 @@ New in 2025.03:
     + Remove leap second check step from release process [ee28391b]
 
 + RakuAST Development:
-    + 286 commits, x/153 (make test), and 1298/1355 (make spectest)
+    + 293 commits, x/153 (make test), and 1298/1355 (make spectest)
       [e1068233][e45e4de0][6a5d53e7][2383a90f][2fdd3418][ede438ef][ea20517e]
       [34d9f24c][68eac4d7][1505faae][080e71f3][d5fb927c][e3926908][37b45597]
       [7940f6d8][4dde69f9][3610e7ab][0efea1f1][4067f6f6][58d92351][0492be40]
@@ -96,7 +97,8 @@ New in 2025.03:
       [05283093][fe32fafc][8cf2fcca][493d2365][2856fc81][2e637594][bc37a2a9]
       [34fc932e][a213ee72][cbc4af86][5386a7a2][6e9504e3][0e1c6476][dc4e30ce]
       [8f268d29][6c791595][7476648e][a4c3ed56][c19be7ee][8fbe800e][f7f670f3]
-      [9b95ab96][915c8def][f3ae9c38][b801bb5b][c7cfbfca][7826a767]
+      [9b95ab96][915c8def][f3ae9c38][b801bb5b][c7cfbfca][7826a767][0fb4b32a]
+      [91c98a2e][dc47d51c][0ab88eec][2a6f1822][e524c043][a630609d]
 
 <br><br><br><br><br><br>
 + IGNORE&DELETE:
@@ -111,15 +113,4 @@ New in 2025.03:
     + Bump NQP to handle unnamed CU serialization, timo++ [e633a64c]
     + Revert "throw X::Parameter::TypedSlurpy exception, pass two test in t/spec/S06-signature/slurpy-params.t (#5818)" [2e82abc3]
     + Revert "Revert "throw X::Parameter::TypedSlurpy exception, pass two test in t/spec/S06-signature/slurpy-params.t (#5818)"" [fa7697e2]
-
-## NOT YET CATEGORIZED
     + Merge pull request #5790 from rakudo/release-2025.02 [40576e0e]
-    + Merge pull request #5806 from MasterDuke17/throw_correct_exception_when_using_disallowed_adverbs_when_augmenting [0fb4b32a]
-    + Merge pull request #5808 from MasterDuke17/warn_for_duplicate_traits [91c98a2e]
-    + Merge pull request #5809 from zhuomingliang/WrongOrder [dc47d51c]
-    + Merge pull request #5812 from zhuomingliang/placeholder [0ab88eec]
-    + Merge pull request #5814 from zhuomingliang/TypeCheck [2a6f1822]
-    + Merge pull request #5816 from MasterDuke17/rakuast_fail_for_private_vars_in_my_or_our_or_state_scope [e524c043]
-    + Merge pull request #5824 from zhuomingliang/UndeclaredAttribute [a630609d]
-
-
