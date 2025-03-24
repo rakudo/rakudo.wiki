@@ -18,7 +18,7 @@ New in 2025.04:
     [37c301ea][4f5f4cde][e71451db][4cc7a280][28d1f61d][5cec77ba][4c990d4e]
     [3f91ad25][7c2561e3]
 
-<br><br><br><br><br><br>
+<hr>
 + IGNORE&DELETE:
     + update next release date [184d3257]
     + actually claim next release [bc5b2673]
