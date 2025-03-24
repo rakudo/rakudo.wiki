@@ -21,9 +21,5 @@ New in 2025.04:
 <hr>
 
 + IGNORE&DELETE:
-    + update next release date [184d3257]
-    + actually claim next release [bc5b2673]
-    + next release [9c9d822e]
 
 + NOT YET PROCESSED:
-    + Bump NQP to get 32/64bit writing to file working [606e4eb0]
