@@ -15,8 +15,6 @@ New in 2025.04:
 
 + RakuAST Development:
     + X commits, Y/153 (make test), and Z/1355 (make spectest)
-    [37c301ea][4f5f4cde][e71451db][4cc7a280][28d1f61d][5cec77ba][4c990d4e]
-    [3f91ad25][7c2561e3]
 
 <hr>
 
