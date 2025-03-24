@@ -21,7 +21,6 @@ New in 2025.04:
     + update next release date [184d3257]
     + actually claim next release [bc5b2673]
     + next release [9c9d822e]
-    + Merge pull request #5831 from rakudo/release-2025.03 [f796a996]
 
 + NOT YET PROCESSED:
     + Bump NQP to get 32/64bit writing to file working [606e4eb0]
