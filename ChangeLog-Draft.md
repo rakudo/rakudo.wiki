@@ -12,7 +12,7 @@ New in 2025.04:
 + Internal:
 
 + RakuAST Development:
-    + 293 commits, 143/153 (make test), and 1298/1355 (make spectest)
+    + X commits, Y/153 (make test), and Z/1355 (make spectest)
 
 <br><br><br><br><br><br>
 + IGNORE&DELETE:
