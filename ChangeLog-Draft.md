@@ -3,6 +3,8 @@
 
 New in 2025.04:
 
+(Last time I ran this, it was showing all the 2025.03 commits as to be added as well. WTF? - coke)
+
 + Improvements:
 
 + Additions:
