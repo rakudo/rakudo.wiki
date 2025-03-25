@@ -11,6 +11,7 @@ New in 2025.04:
 + Internal:
     + Migrate experimental tests from roast to rakudo
       [114dafe2][f434c4ba][b43527a6][ab34d108][fd069d66][067236b3][3c7bd849]
+      [42557e38]
 
 + RakuAST Development:
     + 23 commits, 143/153 (make test), and 1303/1355 (make spectest)
