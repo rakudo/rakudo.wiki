@@ -17,7 +17,7 @@ New in 2025.04:
       [42557e38][570d1f89][27e6dc36]
 
 + RakuAST Development:
-    + 38 commits, 143/153 (make test), and 1328/1350 (make spectest)
+    + 38 commits, 145/166 (make test), and 1328/1350 (make spectest)
       [37c301ea][4f5f4cde][e71451db][4cc7a280][28d1f61d][5cec77ba][4c990d4e]
       [3f91ad25][7c2561e3][c92b798d][083f0fb2][3359acdc][6e6a7855][060f462f]
       [0d2ab245][dfa806e6][8946ca02][f0244a90][62c9b872][927118ca][eb5620f2]
