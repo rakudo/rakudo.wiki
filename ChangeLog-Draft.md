@@ -10,6 +10,8 @@ New in 2025.04:
 + Additions:
 
 + Fixes:
+    + Bump NQP to get 32/64bit writing to file working [606e4eb0]
+    + Fix throws-like applying matchers to group instead of expected exception [3caa98a9]
 
 + Internal:
     + Migrate experimental tests from roast to rakudo
