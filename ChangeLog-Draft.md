@@ -12,6 +12,8 @@ New in 2025.04:
 + Fixes:
     + Bump NQP to get 32/64bit writing to file working [606e4eb0]
     + Fix throws-like applying matchers to group instead of expected exception [3caa98a9]
+    + Add a "die" that was missed in 69dd7d66ea [cfc74a80]
+    + Make native array parameterization die [4b884364]
 
 + Internal:
     + Migrate experimental tests from roast to rakudo
@@ -19,7 +21,7 @@ New in 2025.04:
       [42557e38][570d1f89][27e6dc36]
     + Update RELENG documentation/process
       [e5adb4d9]
-    + Update mimalloc version [29064c71]
+    + Bump NQP to update mimalloc version [29064c71]
 
 + RakuAST Development:
     + 66 commits, 145/166 (make test), and 1331/1350 (make spectest)
