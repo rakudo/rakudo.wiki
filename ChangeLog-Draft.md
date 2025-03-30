@@ -6,6 +6,7 @@ New in 2025.04:
    + Make .classify/.categorize return proper object hashes [bcdbbdd8]
    + Make QuantHashes return proper object hash for .Hash [998cde58]
    + Make the :{ } object hash syntax be like my %h{Mu} [8f8b9586]
+   + Remove parameterization returning Str workaround code [a22d6740]
 
 + Additions:
 
