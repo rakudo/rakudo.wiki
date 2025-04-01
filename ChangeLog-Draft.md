@@ -49,3 +49,4 @@ New in 2025.04:
     + remove literal YYYY.MM.dd typo [dd0b647d]
     + Slight clarification to RELENG [8a393381]
     + Actually add Changelog for 2025.03 [4c2fa940]
+    + Bump NQP for various MasterdDuke++ fixes on MoarVM [a3841c26]
