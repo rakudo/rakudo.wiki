@@ -15,6 +15,8 @@ New in 2025.04:
     + Fix throws-like applying matchers to group instead of expected exception [3caa98a9]
     + Add a "die" that was missed in 69dd7d66ea [cfc74a80]
     + Make native array parameterization die [4b884364]
+    + Fix benign typo in Rakudo::Internals [08825c39]
+    + Fix useless construction of List in Rakudo::QuantHash [39dc1ab6]
 
 + Internal:
     + Migrate experimental tests from roast to rakudo
@@ -25,7 +27,7 @@ New in 2025.04:
     + Bump NQP to update mimalloc version [29064c71]
 
 + RakuAST Development:
-    + 81 commits, 145/166 (make test), and 1331/1350 (make spectest)
+    + 96 commits, 145/166 (make test), and 1331/1350 (make spectest)
       [37c301ea][4f5f4cde][e71451db][4cc7a280][28d1f61d][5cec77ba][4c990d4e]
       [3f91ad25][7c2561e3][c92b798d][083f0fb2][3359acdc][6e6a7855][060f462f]
       [0d2ab245][dfa806e6][8946ca02][f0244a90][62c9b872][927118ca][eb5620f2]
@@ -37,7 +39,10 @@ New in 2025.04:
       [91904bc3][bf5e1568][f6845708][635aa89b][fd7efd2e][d9002913][e85f2628]
       [18b6cef6][915c14c0][6ba18492][bf4646e0][ef387e86][48c68051][5a45937c]
       [551e2a61][7458db3f][be1d9463][44c36551][18b6cef6][915c14c0][6ba18492]
-      [bf4646e0][ef387e86][ce32eb41][716449d6]
+      [bf4646e0][ef387e86][ce32eb41][716449d6][817aee35][a8749b8c][6d6cdd87]
+      [885b637e][3b7bd07d][1075c2eb][fec75608][400e48f7][0d9f3b1f][6a3f69e6]
+      [79f940b2][aa89b805][8ed9bdbc][2b729305][d6fb1395]
+
 
 <hr>
 
