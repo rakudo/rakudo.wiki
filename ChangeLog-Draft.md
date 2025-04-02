@@ -27,7 +27,7 @@ New in 2025.04:
     + Bump NQP to update mimalloc version [29064c71]
 
 + RakuAST Development:
-    + 102 commits, 145/166 (make test), and 1333/1350 (make spectest)
+    + 108 commits, 145/166 (make test), and 1333/1350 (make spectest)
       [37c301ea][4f5f4cde][e71451db][4cc7a280][28d1f61d][5cec77ba][4c990d4e]
       [3f91ad25][7c2561e3][c92b798d][083f0fb2][3359acdc][6e6a7855][060f462f]
       [0d2ab245][dfa806e6][8946ca02][f0244a90][62c9b872][927118ca][eb5620f2]
@@ -42,8 +42,8 @@ New in 2025.04:
       [bf4646e0][ef387e86][ce32eb41][716449d6][817aee35][a8749b8c][6d6cdd87]
       [885b637e][3b7bd07d][1075c2eb][fec75608][400e48f7][0d9f3b1f][6a3f69e6]
       [79f940b2][aa89b805][8ed9bdbc][2b729305][d6fb1395][a3d6cb83][ad71cb1c]
-      [a61945d0][a7411877][49d028a8][c10b50ef]
-
+      [a61945d0][a7411877][49d028a8][c10b50ef][70416f1d][888a90e4][8ec9824f]
+      [2a9b9fde][14685d4c][f5fa3516]
 
 <hr>
 
