@@ -56,3 +56,5 @@ New in 2025.04:
     + Slight clarification to RELENG [8a393381]
     + Actually add Changelog for 2025.03 [4c2fa940]
     + Bump NQP for various MasterdDuke++ fixes on MoarVM [a3841c26]
+    + Merge pull request #5837 from MasterDuke17/rakuast_throw_right_exceptions_for_numeric_and_match_variables [aad9c3bd]
+
