@@ -7,6 +7,7 @@ New in 2025.04:
    + Make QuantHashes return proper object hash for .Hash [998cde58]
    + Make the :{ } object hash syntax be like my %h{Mu} [8f8b9586]
    + Remove parameterization returning Str workaround code [a22d6740]
+   + Make error message handle nameless declarator targets better [81c863a7]
 
 + Additions:
 
