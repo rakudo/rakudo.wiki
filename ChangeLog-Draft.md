@@ -70,4 +70,5 @@ New in 2025.04:
     + Merge pull request #5837 from MasterDuke17/rakuast_throw_right_exceptions_for_numeric_and_match_variables [aad9c3bd]
     + Merge pull request #5840 from zhuomingliang/main [403252cf]
     + Bump NQP for micro-optimizations [5bd76f54]
+    + Bump NQP to revert nqp getattrr micro opt [f140ce2c]
 
