@@ -8,6 +8,7 @@ New in 2025.04:
    + Make the :{ } object hash syntax be like my %h{Mu} [8f8b9586]
    + Remove parameterization returning Str workaround code [a22d6740]
    + Make error message handle nameless declarator targets better [81c863a7]
+   + Add $?CONCRETIZATION to role bodies [b38daee8]
 
 + Additions:
 
@@ -52,7 +53,8 @@ New in 2025.04:
       [fbf25da7][e50a90a3][a8292bd0][b8f45617][c162b163][4582cf63][af7ed31e]
       [55c894c9][d29d7c48][4992824e][a995e805][f1980a8c][25c5350f][550ad11d]
       [46f933a7][28b4b337][7f1cf262][3a8a337c][c736ec00][9ebb5c87][038a6e85]
-      [d505730c][b0ff1200][1a8c6813][8bdbc9f8][7b0f03ea][4fad4276]
+      [d505730c][b0ff1200][1a8c6813][8bdbc9f8][7b0f03ea][4fad4276][1f883a2f]
+      [1451385e][7f0474c3][06c96934][f9930021]
 
 <hr>
 
@@ -67,4 +69,5 @@ New in 2025.04:
     + Bump NQP for various MasterdDuke++ fixes on MoarVM [a3841c26]
     + Merge pull request #5837 from MasterDuke17/rakuast_throw_right_exceptions_for_numeric_and_match_variables [aad9c3bd]
     + Merge pull request #5840 from zhuomingliang/main [403252cf]
+    + Bump NQP for micro-optimizations [5bd76f54]
 
