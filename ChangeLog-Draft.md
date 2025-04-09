@@ -22,15 +22,15 @@ New in 2025.04:
     + Use correct typed accessors where able [de421f79]
 
 + Internal:
-    + Migrate experimental tests from roast to rakudo
+    + Migrate experimental tests from roast to rakudo, cleanup
       [114dafe2][f434c4ba][b43527a6][ab34d108][fd069d66][067236b3][3c7bd849]
-      [42557e38][570d1f89][27e6dc36]
+      [42557e38][570d1f89][27e6dc36][f7369d34][fd7d1808]
     + Update RELENG documentation/process
       [e5adb4d9]
     + Bump NQP to update mimalloc version [29064c71]
 
 + RakuAST Development:
-    + 197 commits, 148/166 (make test), and 1349/1350 (make spectest)
+    + 199 commits, 148/166 (make test), and 1349/1350 (make spectest)
       [37c301ea][4f5f4cde][e71451db][4cc7a280][28d1f61d][5cec77ba][4c990d4e]
       [3f91ad25][7c2561e3][c92b798d][083f0fb2][3359acdc][6e6a7855][060f462f]
       [0d2ab245][dfa806e6][8946ca02][f0244a90][62c9b872][927118ca][eb5620f2]
@@ -59,7 +59,7 @@ New in 2025.04:
       [cd685806][daaf431d][772e6d6a][cf8c5ef2][52658b94][ef395046][f0e8b571]
       [8d0fe4d4][fc01dfd6][edc7ae97][f59944b1][cbb2eb1d][726864bb][42197d93]
       [eac975fb][d475334c][61710f17][7414f915][5236bc99][7745d938][0957a8b7]
-      [211641a4]
+      [211641a4][304581eb][0bf9e87e]
 
 <hr>
 
@@ -75,5 +75,6 @@ New in 2025.04:
     + Merge pull request #5837 from MasterDuke17/rakuast_throw_right_exceptions_for_numeric_and_match_variables [aad9c3bd]
     + Merge pull request #5840 from zhuomingliang/main [403252cf]
     + Bump NQP for micro-optimizations [5bd76f54]
+    + Bump NQP to get a fix for misbehaving compiler [690370ad]
     + Bump NQP to revert nqp getattrr micro opt [f140ce2c]
 
