@@ -9,6 +9,7 @@ New in 2025.04:
    + Remove parameterization returning Str workaround code [a22d6740]
    + Make error message handle nameless declarator targets better [81c863a7]
    + Add $?CONCRETIZATION to role bodies [b38daee8]
+   + Use var name in wrong literal type exception [7cf3b085]
 
 + Additions:
 
@@ -28,6 +29,7 @@ New in 2025.04:
     + Update RELENG documentation/process
       [e5adb4d9]
     + Bump NQP to update mimalloc version [29064c71]
+    + These tests pass in default grammar [8ef1651c]
 
 + RakuAST Development:
     + 199 commits, 163/166 (make test), and 1349/1352 (make spectest)
@@ -77,4 +79,6 @@ New in 2025.04:
     + Bump NQP for micro-optimizations [5bd76f54]
     + Bump NQP to get a fix for misbehaving compiler [690370ad]
     + Bump NQP to revert nqp getattrr micro opt [f140ce2c]
+    + Merge pull request #5847 from MasterDuke17/use_var_name_in_wrong_literal_type_exception [be3d06a7]
+
 
