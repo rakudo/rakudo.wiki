@@ -30,6 +30,7 @@ New in 2025.04:
       [e5adb4d9]
     + Bump NQP to update mimalloc version [29064c71]
     + These tests pass in default grammar [8ef1651c]
+    + Remove useless `,` [c2a5b8c3]
 
 + RakuAST Development:
     + 199 commits, 163/166 (make test), and 1349/1352 (make spectest)
