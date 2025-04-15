@@ -33,7 +33,7 @@ New in 2025.04:
     + Remove useless `,` [c2a5b8c3]
 
 + RakuAST Development:
-    + 200 commits, 163/166 (make test), and 1349/1352 (make spectest)
+    + 200 commits, 156/166 (make test), and 1349/1352 (make spectest)
       [37c301ea][4f5f4cde][e71451db][4cc7a280][28d1f61d][5cec77ba][4c990d4e]
       [3f91ad25][7c2561e3][c92b798d][083f0fb2][3359acdc][6e6a7855][060f462f]
       [0d2ab245][dfa806e6][8946ca02][f0244a90][62c9b872][927118ca][eb5620f2]
