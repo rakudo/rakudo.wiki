@@ -81,5 +81,5 @@ New in 2025.04:
     + Bump NQP to get a fix for misbehaving compiler [690370ad]
     + Bump NQP to revert nqp getattrr micro opt [f140ce2c]
     + Merge pull request #5847 from MasterDuke17/use_var_name_in_wrong_literal_type_exception [be3d06a7]
-
+    + Bump NQP for the latest NQP/MoarVM fixes [e494d4d8]
 
