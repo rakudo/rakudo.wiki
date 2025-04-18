@@ -11,6 +11,7 @@ New in 2025.04:
    + Add $?CONCRETIZATION to role bodies [b38daee8]
    + Use var name in wrong literal type exception [7cf3b085]
    + Add Sequoia as a known MacOS distribution [f4b545bb]
+   + Future proof $*DISTRO.desc on MacOS systems [7741548f]
 
 + Additions:
 
@@ -31,6 +32,8 @@ New in 2025.04:
     + Bump NQP to update mimalloc version [29064c71]
     + These tests pass in default grammar [8ef1651c]
     + Remove useless `,` [c2a5b8c3]
+    + Change internal handling of index out of range [bff242f6]
+    + Add todo for legacy grammar [01a66c12]
 
 + RakuAST Development:
     + 201 commits, 163/166 (make test), and 1349/1352 (make spectest)
