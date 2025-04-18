@@ -32,7 +32,6 @@ New in 2025.04:
     + Bump NQP to update mimalloc version [29064c71]
     + These tests pass in default grammar [8ef1651c]
     + Remove useless `,` [c2a5b8c3]
-    + Change internal handling of index out of range [bff242f6]
     + Add todo for legacy grammar [01a66c12]
 
 + RakuAST Development:
@@ -85,4 +84,5 @@ New in 2025.04:
     + Bump NQP to revert nqp getattrr micro opt [f140ce2c]
     + Merge pull request #5847 from MasterDuke17/use_var_name_in_wrong_literal_type_exception [be3d06a7]
     + Bump NQP for the latest NQP/MoarVM fixes [e494d4d8]
+    + Change internal handling of index out of range/REVERT [bff242f6][4217a5cf]
 
