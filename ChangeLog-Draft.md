@@ -3,7 +3,7 @@
 New in 2025.05:
 
 + Improvements:
-
+   + Some attribute access consistency changes (#5844) [b527cefc]
 + Additions:
 
 + Fixes:
@@ -11,6 +11,7 @@ New in 2025.05:
 
 + Internal:
     + Track github group rename [298fed53]
+    + Release Engineering improvements in docs, tooling [cd4c360a]
 
 + RakuAST Development:
 
