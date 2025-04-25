@@ -10,8 +10,7 @@ New in 2025.05:
     + Bump NQP to get MoarVM GC bugfix for special unwinds [8d8f7316]
 
 + Internal:
-    + Track github group rename [298fed53]
-    + Release Engineering improvements in docs, tooling [cd4c360a]
+    + Release Engineering improvements in docs, tooling [298fed53][cd4c360a]
 
 + RakuAST Development:
 
