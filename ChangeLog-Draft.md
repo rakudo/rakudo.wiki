@@ -20,3 +20,4 @@ New in 2025.05:
     + Merge pull request #5861 from rakudo/release-2025.04 [9090fa77]
     + Remove merge-related oopsie from NQP_REVISION [293fa5bc]
     + Track next release [dc8db4f0]
+    + fix comment typo [e5c74d0a]
