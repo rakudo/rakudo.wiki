@@ -4,7 +4,7 @@ New in 2025.05:
 
 + Improvements:
     + Some attribute access consistency changes (#5844) [b527cefc]
-    + Allow MAIN args to reference imported names [28a1cdca]
+    + Allow MAIN args to reference imported names [28a1cdca][3e15093f]
 
 + Additions:
 
