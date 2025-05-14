@@ -7,6 +7,7 @@ New in 2025.05:
     + Allow MAIN args to reference imported names [28a1cdca][3e15093f]
 
 + Additions:
+    + Initial stab at implementing IO::Path::readlink [f17a2dee]
 
 + Fixes:
     + Bump NQP to get MoarVM GC bugfix for special unwinds [8d8f7316]
@@ -16,6 +17,7 @@ New in 2025.05:
     + Release Engineering improvements in docs, tooling [298fed53][cd4c360a]
 
 + RakuAST Development:
+   + RakuAST: Interned int, str and num [2236c802]
 
 <hr>
 
@@ -26,4 +28,7 @@ New in 2025.05:
     + fix comment typo [e5c74d0a]
     + jdv taking 2025.05 release [bb0857c8]
     + Merge pull request #5877 from rakudo/remove-types-specification-by-name-in-parameter-constructor [a82696a1]
+    + Test and fix that Instant.from-posix-nanos and Instant.from-posix  match [cd45f4d9]
+    + Revert "Test and fix that Instant.from-posix-nanos and Instant.from-posix  match" [9437aab0]
+
 
