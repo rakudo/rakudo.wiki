@@ -5,6 +5,7 @@ New in 2025.05:
 + Improvements:
     + Some attribute access consistency changes (#5844) [b527cefc]
     + Allow MAIN args to reference imported names [28a1cdca][3e15093f]
+    + Immortal threads now gist as such [3b4a3358]
 
 + Additions:
     + Initial stab at implementing IO::Path::readlink [f17a2dee]
@@ -17,7 +18,9 @@ New in 2025.05:
     + Release Engineering improvements in docs, tooling [298fed53][cd4c360a]
 
 + RakuAST Development:
-   + RakuAST: Interned int, str and num [2236c802]
+   + RakuAST: Interned int, str and num [2236c802][56d327d0]
+   + Testing that a submethod can access an attribute [f453670f]
+
 
 <hr>
 
