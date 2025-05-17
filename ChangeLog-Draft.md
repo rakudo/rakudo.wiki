@@ -20,7 +20,8 @@ New in 2025.05:
 + RakuAST Development:
    + RakuAST: Interned int, str and num [2236c802][56d327d0]
    + Testing that a submethod can access an attribute [f453670f]
-
+   + RakuAST: simplify interning of Nums [1758c96f]
+   + RakuAST: re-imagine interning of strings [60803fae]
 
 <hr>
 
