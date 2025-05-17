@@ -11,18 +11,15 @@ New in 2025.05:
     + Initial stab at implementing IO::Path::readlink [f17a2dee]
 
 + Fixes:
-    + Bump NQP to get MoarVM GC bugfix for special unwinds [8d8f7316]
+    + MoarVM GC bugfix for special unwinds (such as LEAVE phasers) [8d8f7316]
     + Remove type specification by name in Parameter constructor [11be008b]
 
 + Internal:
     + Release Engineering improvements in docs, tooling [298fed53][cd4c360a]
 
 + RakuAST Development:
-   + RakuAST: Interned int, str and num [2236c802][56d327d0]
+   + RakuAST: Implement interning of literals [2236c802][56d327d0][1758c96f][60803fae]
    + Testing that a submethod can access an attribute [f453670f]
-   + RakuAST: simplify interning of Nums [1758c96f]
-   + RakuAST: re-imagine interning of strings [60803fae]
-
 <hr>
 
 + IGNORE&DELETE:
