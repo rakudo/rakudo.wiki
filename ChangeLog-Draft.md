@@ -15,7 +15,7 @@ New in 2025.05:
     + Remove type specification by name in Parameter constructor [11be008b]
 
 + Internal:
-    + Release Engineering improvements in docs, tooling [298fed53][cd4c360a]
+    + Release Engineering improvements in docs, tooling [298fed53][cd4c360a][227f04b2]
 
 + RakuAST Development:
    + RakuAST: Implement interning of literals [2236c802][56d327d0][1758c96f][60803fae]
