@@ -21,7 +21,6 @@ New in 2025.06:
     + Fix weird interaction in 6.e with string concatenation in ^parameterize
       [7bf0d52b]
     + Fix NativeCall::Dispatcher in 6.e [c262ef0b]
-    + Make sure .item returns a read-only container [f95f85ac]
     + (Implicitely) specifying Mu for actions means: no actions [be9b0742]
     + Make sure coercion don't introduce a container [036a8887]
 + Internal:
@@ -104,3 +103,5 @@ New in 2025.06:
     + Bump NQP for MoarVM's mimalloc bump, MasterDuke++ [25b1a3b1]
     + Remove unnecessary WhateverApplicable [61541d63]
     + Bump NQP for micro-opt in MASTing QAST::Stmt [aa4ac197]
+    + Make sure .item returns a read-only container [f95f85ac]
+    + Revert "Make sure .item returns a read-only container" [e0d0d960]
