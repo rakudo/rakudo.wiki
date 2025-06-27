@@ -12,6 +12,7 @@ New in 2025.06:
     + Make Enumeration:D.clone return invocant [398ac8a5]
     + Make $*PROGRAM-NAME *always* assignable [60a72b05]
     + Use $*PROGRAM instead of $?FILE in 'use lib' [15ab56c4]
+    + Don't use two spaces after . or ? [5d9f489d]
 
 + Additions:
 
