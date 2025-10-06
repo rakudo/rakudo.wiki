@@ -4,7 +4,7 @@ that runs on the [Moar virtual machine](https://moarvm.com/) as well as the JVM.
 
 See also: [NQP wiki](https://github.com/perl6/nqp/wiki)
 
-*Note:* some things on this wiki are not related to rakudo, but to 6lang/Raku. Language wiki will be created soon and these pages will be moved.
+*Note:* some things on this wiki are not related to rakudo, but Raku. 
 
 * [[ChangeLog Draft]]
 * [🐞🔨 Bug Squash Day (a.k.a. Community Bug SQUASHathon)](https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-Day)
