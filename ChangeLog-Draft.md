@@ -1,6 +1,6 @@
 **⚠ Feel free to edit this page.**
 
-New in 2025.09:
+New in 2025.10:
 
 + RakuAST:
     + Make UNIT implicits available to dynamic code [4d7234ca]
