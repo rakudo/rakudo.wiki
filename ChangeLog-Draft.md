@@ -7,7 +7,10 @@ New in 2025.10:
     + Doc clarification of fix for #5855 [47746a84]
     + Fix indirect methods with feed operators [f6180a31]
     + Remove special handling of '$]' [21dd9921]
-    
+    + fix gisting of &?ROUTINE [c9714bf9]
+    + don't show signature on regex/rule/token [483307f7]
+    + fix deparsing of nameless package-like constructs [0b5bb196]    
+
 + Improvements:
     + Make the REPL show lists of Matches better [d6dda7eb]
     + RakuAST - Make UNIT implicits available to dynamic code [4d7234ca]
@@ -21,8 +24,10 @@ New in 2025.10:
     + Bump NQP to get uint JIT fix [4307ec01]
     + 6.e - Fix overly permissive lookup into CALLER [5147b67f]
     + Make sure .are doesn't infiniloop on lazy lists [49354d04]
+    + Restore mention of value in typecheck error [1ac895f1]
 
 + Internal:
 
 + IGNORE&DELETE:
-    + [d370e051] [596e8394] [89765fe8] [86d216d3]
+    + [d370e051] [596e8394] [89765fe8] [86d216d3] [9c5fc915]
+
