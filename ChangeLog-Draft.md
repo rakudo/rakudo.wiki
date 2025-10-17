@@ -9,7 +9,8 @@ New in 2025.10:
     + Remove special handling of '$]' [21dd9921]
     + fix gisting of &?ROUTINE [c9714bf9]
     + don't show signature on regex/rule/token [483307f7]
-    + fix deparsing of nameless package-like constructs [0b5bb196]    
+    + fix deparsing of nameless package-like constructs [0b5bb196] 
+    + fix deparsing of rule/token/with leading doc [726c0e8b]
 
 + Improvements:
     + Make the REPL show lists of Matches better [d6dda7eb]
