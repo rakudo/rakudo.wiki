@@ -2,11 +2,12 @@
 
 New in 2025.11:
 
-+ RakuAST:
-
 + Improvements:
     + Bump NQP to get rapidhash v3 [74bbe190]
 
++ RakuAST:
+    + fix =table checks for numbered tables [71170603]
+    + allow ::Block.new() to take :$multiness [44bb652d]
 + Additions:
 
 + Fixes:
