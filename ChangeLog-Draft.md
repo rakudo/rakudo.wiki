@@ -16,6 +16,7 @@ New in 2025.11:
 
 + Fixes:
     + Fix typo: `udp-bind` -> `bind-udp` [40380963]
+    + Don't allow a Range in an array shape specification (#6013) [f7ce946e]
 
 + Internal:
     + Mark Hyper class as an implementation detail [89dff65d]
