@@ -3,23 +3,22 @@
 New in 2025.11:
 
 + Improvements:
-    + Bump NQP to get rapidhash v3 [74bbe190]
-    + Give any() a @foo candidate [b92e33cc]
-    + Allow native attributes can be twiddled with .clone [78a43bc2]
+    + MoarVM now uses rapidhash v3 [74bbe190]
+    + Give any() a @foo candidate for performance [b92e33cc]
+    + Allow native attributes to be twiddled with .clone [78a43bc2]
 
 + Additions:
 
 + Fixes:
-    + Fix typo: `udp-bind` -> `bind-udp` [40380963]
+    + Fix typo in error message: `udp-bind` -> `bind-udp` [40380963]
     + Don't allow a Range in an array shape specification (#6013) [f7ce946e]
 
 + RakuAST:
-    + fix =table checks for numbered tables [71170603]
+    + fix =table checks for numbered tables [71170603 0121b338]
     + allow ::Block.new() to take :$multiness [44bb652d]
     + Fix some bugs found by TRAE IDE [690b7f07]
     + don't allow :{ } if it's a block [c1d8805e]
     + don't allow &( ) contextualizer [dd78e653]
-    + recognized =numtable as a type of =table [0121b338]
 
 + Internal:
     + update NQP/MoarVM pre-release [7106759e]
@@ -28,4 +27,3 @@ New in 2025.11:
 
 + IGNORE&DELETE:
     [923b95fc][cdde49e2] 
-
