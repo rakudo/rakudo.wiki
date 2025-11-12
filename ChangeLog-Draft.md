@@ -14,7 +14,7 @@ New in 2025.11:
     + Don't allow a Range in an array shape specification (#6013) [f7ce946e]
 
 + RakuAST:
-    + fix =table checks for numbered tables [71170603 0121b338]
+    + fix =table checks for numbered tables [71170603][0121b338]
     + allow ::Block.new() to take :$multiness [44bb652d]
     + Fix some bugs found by TRAE IDE [690b7f07]
     + don't allow :{ } if it's a block [c1d8805e]
