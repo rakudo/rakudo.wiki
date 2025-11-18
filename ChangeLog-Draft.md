@@ -2,3 +2,13 @@
 
 New in 2025.12:
 
++ Improvements:
+
++ Fixes:
+
++ RakuAST:
+
++ Internal:
+
++ IGNORE&DELETE:
+
