@@ -10,11 +10,15 @@ New in 2026.01:
 
 + Fixes:
     + Fix roast test failure caused by 1b46f7135b7776e779 [fbb967b3]
+    + Rename Test's exit-ok to exits-ok (#6061) [24e6ff34]
+    + MoarVM alignment fix for GCC 15.1/OpenSuse Leap 16 [fb0142fe]
 
 
 + Additions:
 
 + RakuAST:
+    + fixup handling of =numtable [fcc0e185]
+    + allow for =table3 and friends in podification [f3ada07f]
 
 + Internal:
 
