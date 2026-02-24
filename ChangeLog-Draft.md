@@ -3,7 +3,7 @@ New in 2026.02:
 + Improvements:
 
 + Fixes:
-   * fix Windows MSI build [ff829b87]
+   + fix Windows MSI build [ff829b87]
 
 + Additions:
 
@@ -12,4 +12,4 @@ New in 2026.02:
 + Internal:
 
 + IGNORE&DELETE:
-   * [f5c6057c]
+   + [f5c6057c]
