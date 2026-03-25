@@ -1,28 +1,29 @@
-New in 2026.02:
+New in 2026.03:
 
 + Improvements:
-    + Simplify handing of RAKUDO_OPT environment variable [759e583f]
-    + Add :by support to Range.min/max/minmax[9b0dfbc6]
-    + Give enum A (a => 3.14, b => 6) a better error message [5e183241]
-    + Micro-opt self.CREATE -> nqp::create(self) [6acaa900]
-    + Suggest NFC, NFD, NFKC, NFKD when trying to do "foo".Uni [35428451]
-    + Make some only method raku multi on instantiated invocant [7f39c4bb]
+    + Update to libtommath 1.3.0 [28d9a006]
+    + Update to mimalloc v2.2.7 [7ab77078]
+    + Provide better error when trying to decode too large blobs [06f16f6d]
+    + Deprecate "-" as an STDIN/STDOUT indicator in 6.d [3e6406f5]
+    + Deprecate Perl.new [baed6071]
+
 
 + Fixes:
-    + fix Windows MSI build [ff829b87]
-    + Enforce deprecation of .perl [33f68d2c]
-    + Give Mu.does a return type constraint [85871dc9]
-    + Make error reporting more resilient wrt warnings [eeb97aca]
 
 + Additions:
+    + Add CallFrame.language-revision [11e48594]
+    + Add Rakudo::Internals.client-callframe method [17b9dc45]
+    + Add Rakudo::Internals.client-language-revision [472105cd]
+    + Add single named arg candidate to subtest [cfd44496]
 
 + RakuAST:
-    + Revert/Cleanup some previous RakuAST commits: [6e474f82][d71d63d5]
-    + give enum A (a => 3.14, b => 6) a better error message [b7a4e1a9]
-    + fix for "add bare dd CHECK functionality (4fad427)" [1d155e52]
-    + Default unnamed packages to `anon` scope instead of `our` [47d8befa]
+    [6d2fa67e][ddd5a97c][50276894][1cd333d8][d76960ba][2efcd855][400c61b9]
+    [d13b7ab6][7a61872f][5697a5ac][759f8ba8][4e007063][fbe5a50b][8b0d6d23]
+    [bc6c03c7][7bb73918][c318ac31][74da84b0][107ed65b] 
 
 + Internal:
+    + Make all core constants "my" scoped [7fc93d52]
+    + Update IO::Path.slurp [a77416b8][a97c7a33][af30c7be]
 
 + IGNORE&DELETE:
-    + [f5c6057c][f599e19b][c5cfd69c][7cbf36b5][a3566826][4fb9c0dc][68ee8c8c]
+    [163acc85][0fac56e2][eef0e946][5cf4368e][640239dc]
