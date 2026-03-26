@@ -4,11 +4,12 @@ New in 2026.03:
     + Update to libtommath 1.3.0 [28d9a006]
     + Update to mimalloc v2.2.7 [7ab77078]
     + Provide better error when trying to decode too large blobs [06f16f6d]
-    + Deprecate "-" as an STDIN/STDOUT indicator in 6.d [3e6406f5]
+    + Deprecate "-" as an STDIN/STDOUT indicator in 6.d [3e6406f5][d9f66ef1]
     + Deprecate Perl.new [baed6071]
     + Optimizations [ae4c136d][5c93e18b][babc6ca4][699cbac2][ac2c4cb4]
 
 + Fixes:
+    + In methods of `Cool` that call methods of `Str`, coerce `Cool` parameters to the correct types [fffdb91f]
 
 + Additions:
     + Add CallFrame.language-revision [11e48594]
