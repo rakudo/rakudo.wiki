@@ -10,13 +10,14 @@ New in 2026.04:
     + Gate nested-name collision fix on 6.e; emulate legacy on 6.d but add deprecation warnings [3e02de0d][febd90e0][dfaf7c8b][b7f77781][6e6cd5e6][4b065164][4ee541b5][2d92f016]
     + bytecode validation error fix [8051244f]
     + utf8-c8 fix [9dcbc23c]
+    + Fix .index(@needles) [1d991f95]
 
 + Additions:
 
 + RakuAST:
-    [b776b44b][9a8b94df]
+    + Many improvements towards parity with original compiler [b776b44b][9a8b94df][04c98c02][cfe7e433][a21eeb1b][75bb957e]
 
 + Internal:
 
 + IGNORE&DELETE:
-    [7f2cd084][08bd698d]
+    [7f2cd084][08bd698d][ef3975df]
