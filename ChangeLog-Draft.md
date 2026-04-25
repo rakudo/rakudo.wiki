@@ -7,6 +7,7 @@ New in 2026.04:
     + Make .comb accept Cool values for limit (#6083) [d04cb70e]
     + Check for literal value in signature with .return(-rw) [9dfe3e73]
     + Add some sanity checking on Grammar.parse [92ead2bd]
+    + Add `item` to error message stating expected param traits [f1c18464]
 
 + Fixes:
     + Fix SETTING:: prefix having literal single quotes on Windows, resolving several issues with the optimizer on Windows [1e935287][d8aeb7ee]
@@ -18,11 +19,15 @@ New in 2026.04:
     + Use IMPL-MAYBE-CURRY in ApplyInfix.PERFORM-BEGIN - DRY [181cbbc3]
     + Fix silent no-op for `$.foo = ...` on non-rw attributes [00a41881]
     + Make sure exits-ok shows the description if given [b18dd713]
+    + Fix type smiley enforcement on anonymous params in list assignment, Enforce type constraints on ano typed params in RakuAST list assignment, Enforce type smileys on anon typed params in old frontend list assignment [f7b814e7]
+    + Fix spurious sigspace warning for rx:s// in RakuAST frontend (#6116) [26155d37]
+    + Fix Set(Hash).new(foo) for coercive type parameterizations [2fe33db3]
 
 + Additions:
     + Add support for %*SUB-MAIN-OPTS<dash-as-STDIN> [4cbb9553]
     + Make semantics of div / mod Int only in 6.e [245d0727]
     + Don't search for .pm files starting in 6.e [03f90b6c]
+    + Add :without-backtrace named argument to die() [577a04ae]
 
 + RakuAST:
     + Many improvements towards parity with original compiler [b776b44b][9a8b94df][04c98c02][cfe7e433][a21eeb1b][75bb957e][0228f617]
