@@ -4,7 +4,7 @@ New in 2026.04:
     + Make method not found suggestions a bit smarter [3b1201c3]
     + Overhaul QuantHash infrastructure [5bceb7ca]
     + Add a worry for using the unimplemented TEMP phaser [3b8b6d61]
-    + Make .comb accept Cool values for limit (#6083) [d04cb70e]
+    + Make .comb accept Cool values for limit [d04cb70e]
     + Check for literal value in signature with .return(-rw) [9dfe3e73]
     + Add some sanity checking on Grammar.parse [92ead2bd]
     + Add `item` to error message stating expected param traits [f1c18464]
@@ -20,7 +20,7 @@ New in 2026.04:
     + Fix silent no-op for `$.foo = ...` on non-rw attributes [00a41881]
     + Make sure exits-ok shows the description if given [b18dd713]
     + Fix type smiley enforcement on anonymous params in list assignment, Enforce type constraints on ano typed params in RakuAST list assignment, Enforce type smileys on anon typed params in old frontend list assignment [f7b814e7]
-    + Fix spurious sigspace warning for rx:s// in RakuAST frontend (#6116) [26155d37]
+    + Fix spurious sigspace warning for rx:s// in RakuAST frontend [26155d37]
     + Fix Set(Hash).new(foo) for coercive type parameterizations [2fe33db3]
 
 + Additions:
