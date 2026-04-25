@@ -7,7 +7,7 @@ New in 2026.04:
 + Fixes:
     + Fix SETTING:: prefix having literal single quotes on Windows, resolving several issues with the optimizer on Windows [1e935287][d8aeb7ee]
     + Properly support coercive types on parameterized Set(Hash) [ab6efcab]
-  + Gate nested-name collision fix on 6.e; emulate legacy on 6.d [3e02de0d][febd90e0][dfaf7c8b][b7f77781][6e6cd5e6]
+    + Gate nested-name collision fix on 6.e; emulate legacy on 6.d but add Deprecation warnings [3e02de0d][febd90e0][dfaf7c8b][b7f77781][6e6cd5e6]
 
 + Additions:
 
