@@ -3,6 +3,7 @@ New in 2026.05:
 + Improvements:
 
 + Fixes:
+    + Fix Set(Hash).EXISTS-KEY when parameterized with a coercive type [b8f0e1f9]
 
 + Additions:
 
