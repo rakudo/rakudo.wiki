@@ -4,6 +4,7 @@ New in 2026.05:
 
 + Fixes:
     + Fix Set(Hash).EXISTS-KEY when parameterized with a coercive type [b8f0e1f9]
+    + Fix Hyper for SetHashes parameterized with coercive type [287dfb25]
 
 + Additions:
 
