@@ -7,6 +7,7 @@ New in 2026.05:
     + Fix Hyper for SetHashes parameterized with coercive type [287dfb25]
 
 + Additions:
+    + JITDUMP support [5e09687f]
 
 + RakuAST:
 
