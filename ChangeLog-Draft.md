@@ -14,6 +14,10 @@ New in 2026.05:
 + RakuAST:
     + RakuAST: drop dead compile-time-value read in package-lookup parse [9620e240][995fdc58]
     + RakuAST: emit lexical lookup for generic 'is T' attribute container initializer [3fc33fda][836f8fcb]
+    + RakuAST: nominalize sigilless variable invocant for .= initializers [2cf777b2][3983159b]
+    + RakuAST: store explicit container base type as RakuAST::Type AST [2408d059]
+    + RakuAST: emit runtime construction for generic Definedness/Coercion types [c4dcb61c][bdb8ee9e]
+    + RakuAST: tighten generic detection in Type::Simple via IMPL::Archetypes.is-generic [f9a1a517]
 
 
 + Internal:
