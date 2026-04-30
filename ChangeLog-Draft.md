@@ -18,7 +18,7 @@ New in 2026.05:
     + store explicit container base type as RakuAST::Type AST [2408d059]
     + emit runtime construction for generic Definedness/Coercion types [c4dcb61c][bdb8ee9e]
     + tighten generic detection in Type::Simple via IMPL::Archetypes.is-generic [f9a1a517]
-
+    + Fix .EVAL at BEGIN time losing access to setting symbols [fa177fef][4666cd56]
 
 + Internal:
 
