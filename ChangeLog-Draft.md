@@ -25,7 +25,10 @@ New in 2026.05:
     + avoid pathologically slow Raku dispatch in add-phasers-handling-code [768819d6][dabe0f4d]
     + nominalize default value for definite-constrained variables [224aa3d8][b59889e7]
     + install instantiation lexicals for nested generic packages in roles [c53eaeea]
-    + RakuAST: merge loaded stub package into enclosing same-named class [2af7c683][d69bb16c]
+    + merge loaded stub package into enclosing same-named class [2af7c683][d69bb16c]
+    + Fix multi-part type name lookup when resolved type is generic [7da16e72]
+    + Narrow typevar scope to actual type captures in signatures [45d1eade]
+    + Fix generic nested packages in parametric roles [a4c712fe]
 
 + Internal:
 
