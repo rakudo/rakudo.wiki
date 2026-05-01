@@ -2,6 +2,7 @@ New in 2026.05:
 
 + Improvements:
     + MoarVM debugserver improvements [a8b8c713]
+    + Update to mimalloc v2.3.2 [71cb699c]
 
 + Fixes:
     + Fix Set(Hash).EXISTS-KEY when parameterized with a coercive type [b8f0e1f9]
