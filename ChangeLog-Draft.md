@@ -22,6 +22,9 @@ New in 2026.05:
     + Guard $!block in TraitTarget::Variable for NULL setting compilation [13cfef08][4e8a2c06]
     + Fix build-exception crash on uncomposed exception type stubs [d7295890][8ecf4c4d]
     + propagate $*COMPILING_CORE_SETTING into QAST stage [b2489e8d][07310601]
+    + avoid pathologically slow Raku dispatch in add-phasers-handling-code [768819d6][dabe0f4d]
+    + nominalize default value for definite-constrained variables [224aa3d8]
+    + install instantiation lexicals for nested generic packages in roles [c53eaeea]
 
 + Internal:
 
