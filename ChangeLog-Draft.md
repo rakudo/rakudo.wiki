@@ -21,6 +21,7 @@ New in 2026.05:
     + Fix .EVAL at BEGIN time losing access to setting symbols [fa177fef][4666cd56]
     + Guard $!block in TraitTarget::Variable for NULL setting compilation [13cfef08][4e8a2c06]
     + Fix build-exception crash on uncomposed exception type stubs [d7295890][8ecf4c4d]
+    + propagate $*COMPILING_CORE_SETTING into QAST stage [b2489e8d][07310601]
 
 + Internal:
 
