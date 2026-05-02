@@ -30,6 +30,8 @@ New in 2026.05:
     + Fix multi-part type name lookup when resolved type is generic [7da16e72]
     + Narrow typevar scope to actual type captures in signatures [45d1eade]
     + Fix generic nested packages in parametric roles [a4c712fe]
+    + Fix colon invocant syntax with Whatever [6a13156f][386eb023]
+    + dedupe @declarations at the source in ast-lexical-declarations [f8b2ac3c][fc7e95d7]
 
 + Internal:
 
