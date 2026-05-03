@@ -32,6 +32,8 @@ New in 2026.05:
     + Fix generic nested packages in parametric roles [a4c712fe]
     + Fix colon invocant syntax with Whatever [6a13156f][386eb023]
     + dedupe @declarations at the source in ast-lexical-declarations [f8b2ac3c][fc7e95d7]
+    + Fix .EVAL at BEGIN time breaking module precompilation [46ce0e3f][0b3f0f5f]
+    + Extract shared coderef-fixup loop into IMPL-FIXUP-COMPILED-CODEREFS [9885a375]
 
 + Internal:
 
