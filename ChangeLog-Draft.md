@@ -37,8 +37,7 @@ New in 2026.05:
     + extract Raku module-loader prelude helper [b15a0f87]
     + emit BOOTSTRAP load as pre-deserialize task for CORE.<spec> [1dc23fba][1e95be44]
     + align nested-EVAL fixup with legacy frontend so `$!do` gets unstubbed [7cb5a5bc][e91fa0db]
-
-
+    + route ContainerDescriptor creation through one Mu-aware helper [64b08ae0][46f12ddf]
 
 + Internal:
 
