@@ -34,6 +34,11 @@ New in 2026.05:
     + dedupe @declarations at the source in ast-lexical-declarations [f8b2ac3c][fc7e95d7]
     + Fix .EVAL at BEGIN time breaking module precompilation [46ce0e3f][0b3f0f5f]
     + Extract shared coderef-fixup loop into IMPL-FIXUP-COMPILED-CODEREFS [9885a375]
+    + extract Raku module-loader prelude helper [b15a0f87]
+    + emit BOOTSTRAP load as pre-deserialize task for CORE.<spec> [1dc23fba][1e95be44]
+    + align nested-EVAL fixup with legacy frontend so `$!do` gets unstubbed [7cb5a5bc][e91fa0db]
+
+
 
 + Internal:
 
