@@ -47,6 +47,7 @@ New in 2026.05:
     + Convert sprintf in 6.e to RakuAST [81b3d172][6ae9ef82]
     + declare $¢ with a Scalar container, matching legacy [8bf03215]
     + Account for CORE/SETTING differences when built with RakuAST [c6c2cb1f][e20e8cc0]
+    + Re-instate the RakuAST based implementation of .assuming [6cb6ac32]
 
 + Internal:
 
