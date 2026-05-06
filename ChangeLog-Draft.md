@@ -10,6 +10,7 @@ New in 2026.05:
     + Fix Set(Hash).EXISTS-KEY when parameterized with a coercive type [b8f0e1f9]
     + Fix Hyper for SetHashes parameterized with coercive type [287dfb25]
     + Fix "Missing infix inside R" when using RZ/RX infix form [6baf3735][764a3382]
+    + Mu BUILDPLAN walkers: route @/% attr init through STORE :INITIALIZE [76f3f79a][a4ccac2c]
 
 + Additions:
     + JITDUMP support [5e09687f]
@@ -40,6 +41,10 @@ New in 2026.05:
     + emit BOOTSTRAP load as pre-deserialize task for CORE.<spec> [1dc23fba][1e95be44]
     + align nested-EVAL fixup with legacy frontend so `$!do` gets unstubbed [7cb5a5bc][e91fa0db]
     + route ContainerDescriptor creation through one Mu-aware helper [64b08ae0][46f12ddf]
+    + skip per-compunit implicit decls when compiling CORE setting [a32c4c58][97e5c1bb]
+    + don't set Mu refinement on where-free subsets [63b0013f][5e263cb3]
+    + nominalize coercive types for descriptor default in pre-6.e [e326ab3e][bbec4369]
+
 
 + Internal:
 
