@@ -44,7 +44,7 @@ New in 2026.05:
     + skip per-compunit implicit decls when compiling CORE setting [a32c4c58][97e5c1bb]
     + don't set Mu refinement on where-free subsets [63b0013f][5e263cb3]
     + nominalize coercive types for descriptor default in pre-6.e [e326ab3e][bbec4369]
-
+    + sprintf in 6.e is now RakuAST based [81b3d172][6ae9ef82]
 
 + Internal:
 
