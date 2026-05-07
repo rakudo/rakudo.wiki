@@ -4,13 +4,14 @@ New in 2026.05:
     + MoarVM debugserver improvements [a8b8c713]
     + Update to mimalloc v2.3.2 [71cb699c]
     + Improve error messaging of Mu values [42ef8973]
-    + QuantHash refactor [5c37ccea][d8f907ee][9e6d078e]
+    + QuantHash refactor [5c37ccea][d8f907ee][9e6d078e][f5773837]
 
 + Fixes:
     + Fix Set(Hash).EXISTS-KEY when parameterized with a coercive type [b8f0e1f9]
     + Fix Hyper for SetHashes parameterized with coercive type [287dfb25]
     + Fix "Missing infix inside R" when using RZ/RX infix form [6baf3735][764a3382]
     + Mu BUILDPLAN walkers: route @/% attr init through STORE :INITIALIZE [76f3f79a][a4ccac2c]
+    + Fix issue with sprintf("%e") formatting in 6.e [1e134814]
 
 + Additions:
     + JITDUMP support [5e09687f]
@@ -48,6 +49,11 @@ New in 2026.05:
     + declare $¢ with a Scalar container, matching legacy [8bf03215]
     + Account for CORE/SETTING differences when built with RakuAST [c6c2cb1f][e20e8cc0]
     + Re-instate the RakuAST based implementation of .assuming [6cb6ac32]
+    + Add a rakuast variant to the Azure CI build/test matrix [505c6b4f][1e6da94c]
+    + don't rely on magical %_ inside nested blocks of ParameterAST [d8957e54]
+    + align @_/%_ resolution with the legacy frontend's de-facto behavior [b2671803][9a66df20]
+    + Revert "RakuAST: make sure non-blocks are sunk in start" [d4d146a9]
+    + fix subset-typed parameter binding under v6.e [92e003e2][0106c6b8]
 
 + Internal:
 
