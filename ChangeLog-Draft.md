@@ -4,12 +4,18 @@ New in 2026.05:
     + MoarVM debugserver improvements [a8b8c713]
     + Update to mimalloc v2.3.2 [71cb699c]
     + Improve error messaging of Mu values [42ef8973]
-    + QuantHash refactor [5c37ccea][d8f907ee][9e6d078e][f5773837]
+    + QuantHash refactor, now allowing key parameterization with coercive types
+      [5c37ccea][d8f907ee][9e6d078e][f5773837][b8f0e1f9][287dfb25]
     + Simplify Int multi for infix:<%> (#6177) [13fcc50e]
+    + Many RakuAST improvements and fixes (see RakuAST section) now allowing:
+       + Synthetically built RakuAST code to be used in precompiled modules
+       + Code.assuming now builds a Callable using RakuAST for better performance and features
+       + sprintf on 6.e now builds a Callable for better performance and adherence to standards
+       + Building and installing Rakudo with RAKUDO_RAKUAST=1 now works
+       + Installing modules with RAKUDO_RAKUAST=1 now works
+    + In other words: major steps towards releasing the next Raku language level 
 
 + Fixes:
-    + Fix Set(Hash).EXISTS-KEY when parameterized with a coercive type [b8f0e1f9]
-    + Fix Hyper for SetHashes parameterized with coercive type [287dfb25]
     + Fix "Missing infix inside R" when using RZ/RX infix form [6baf3735][764a3382]
     + Mu BUILDPLAN walkers: route @/% attr init through STORE :INITIALIZE [76f3f79a][a4ccac2c]
     + Fixes from MoarVM/NQP including: optimizations, avoiding segfaults [af66caff][9e649f70][12e6f4df][07e67462]
@@ -70,8 +76,8 @@ New in 2026.05:
     + resolve externally-defined types in synthesised closures [82cd9152][4e96aa26]
     + keep parameter target for type-object constraints [b31e255f]
     + stop currying through special-op postfixes (.WHAT etc.) [437a589e]
-    + major sprintf work for 6.e [1e134814][a8235075][ec26e96f][767a89de][8c5157ae][47b5e306][31076bbc][505e0061][7a0d2661][661ffbb7][b10adfb3] [ea7786dc][6f0f1f5a][6f0f1f5a][81b3d172][6ae9ef82][842b8d2d][36e9e032][456781a5]
     + Add test to avoid regression on .assuming in precompiled module loaded via another [45b604d7][a716df8f]
+    + sprintf on 6.e now builds a Callable using RakuAST for better performance [1e134814][a8235075][ec26e96f][767a89de][8c5157ae][47b5e306][31076bbc][505e0061][7a0d2661][661ffbb7][b10adfb3] [ea7786dc][6f0f1f5a][6f0f1f5a][81b3d172][6ae9ef82][842b8d2d][36e9e032][456781a5]
     + EVAL: register compiled code refs and drain cleanup for AST EVAL [ce279451]
     + EVAL: bridge AST EVAL to outer Perl6::World during legacy precomp (#6176) [df18dda4]
 
