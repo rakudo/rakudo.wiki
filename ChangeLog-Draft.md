@@ -1,5 +1,8 @@
 New in 2026.05:
 
+
+
+
 + Improvements:
     + MoarVM debugserver improvements [a8b8c713]
     + Update to mimalloc v2.3.2 [71cb699c]
@@ -12,9 +15,11 @@ New in 2026.05:
     + Fix "Missing infix inside R" when using RZ/RX infix form [6baf3735][764a3382]
     + Mu BUILDPLAN walkers: route @/% attr init through STORE :INITIALIZE [76f3f79a][a4ccac2c]
     + Fix issue with sprintf("%e") formatting in 6.e [1e134814]
+    + Fixes from MoarVM/NQP, optimizations, avoiding segfaults [af66caff][9e649f70][12e6f4df][07e67462]
 
 + Additions:
     + JITDUMP support [5e09687f]
+    + Add obituary for Clifton Wood [b49217d2]
 
 + RakuAST:
     + drop dead compile-time-value read in package-lookup parse [9620e240][995fdc58]
@@ -54,6 +59,19 @@ New in 2026.05:
     + align @_/%_ resolution with the legacy frontend's de-facto behavior [b2671803][9a66df20]
     + Revert "RakuAST: make sure non-blocks are sunk in start" [d4d146a9]
     + fix subset-typed parameter binding under v6.e [92e003e2][0106c6b8]
+    + re-allocate @!compstuff in IMPL-LINK-META-OBJECT if cleanup nulled it [c2db2a1c]
+    + report stub grammars in X::Package::Stubbed alongside other stubs [585e93fe]
+    + retry .& resolution at check time to handle forward references [60ff486a]
+    + add meta-object to RakuAST::Declaration::Import [e803a394]
+    + strip colonpairs from subset/enum meta-object names [fc09ce63]
+    + evaluate non-trivial package colonpair values once, cached [3761996b]
+    + literalizing subroutine calls will never work [c1d292bb]
+    + silent-replace cross-compunit class reload in 'our' scope [eb91c164]
+    + suspend precomp-dep recording across $*REPO chain setup [081e4ba0]
+    + fix deparsing of RakuAST::VarDeclaration::Anonymous [b162d0a0]
+    + resolve externally-defined types in synthesised closures [82cd9152]
+    + keep parameter target for type-object constraints [b31e255f]
+    + stop currying through special-op postfixes (.WHAT etc.) [437a589e]
 
 + Internal:
 
