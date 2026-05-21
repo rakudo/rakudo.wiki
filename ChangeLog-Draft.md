@@ -60,7 +60,7 @@ New in 2026.05:
     + re-allocate @!compstuff in IMPL-LINK-META-OBJECT if cleanup nulled it [c2db2a1c]
     + report stub grammars in X::Package::Stubbed alongside other stubs [585e93fe][6654591f]
     + retry .& resolution at check time to handle forward references [60ff486a][3b68b4c8]
-    + add meta-object to RakuAST::Declaration::Import [e803a394]
+    + add meta-object to RakuAST::Declaration::Import [e803a394][ec00e3b6]
     + strip colonpairs from subset/enum meta-object names [fc09ce63]
     + evaluate non-trivial package colonpair values once, cached [3761996b]
     + literalizing subroutine calls will never work [c1d292bb]
