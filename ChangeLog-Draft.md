@@ -1,13 +1,11 @@
 New in 2026.05:
 
-
-
-
 + Improvements:
     + MoarVM debugserver improvements [a8b8c713]
     + Update to mimalloc v2.3.2 [71cb699c]
     + Improve error messaging of Mu values [42ef8973]
     + QuantHash refactor [5c37ccea][d8f907ee][9e6d078e][f5773837]
+    + Simplify Int multi for infix:<%> (#6177) [13fcc50e]
 
 + Fixes:
     + Fix Set(Hash).EXISTS-KEY when parameterized with a coercive type [b8f0e1f9]
@@ -16,6 +14,7 @@ New in 2026.05:
     + Mu BUILDPLAN walkers: route @/% attr init through STORE :INITIALIZE [76f3f79a][a4ccac2c]
     + Fixes from MoarVM/NQP including: optimizations, avoiding segfaults [af66caff][9e649f70][12e6f4df][07e67462]
     + Make Format.raku subclass safe [0dcdb5c5]
+    + Fix Test.rakumod failure-attribution across frontend / Repository combos [aa5abe40]
 
 + Additions:
     + JITDUMP support [5e09687f]
@@ -71,8 +70,10 @@ New in 2026.05:
     + resolve externally-defined types in synthesised closures [82cd9152]
     + keep parameter target for type-object constraints [b31e255f]
     + stop currying through special-op postfixes (.WHAT etc.) [437a589e]
-    + major sprintf work for 6.e [1e134814][a8235075][ec26e96f][767a89de][8c5157ae][47b5e306][31076bbc][505e0061][7a0d2661][661ffbb7][b10adfb3] [ea7786dc][6f0f1f5a][6f0f1f5a][81b3d172][6ae9ef82][842b8d2d]
+    + major sprintf work for 6.e [1e134814][a8235075][ec26e96f][767a89de][8c5157ae][47b5e306][31076bbc][505e0061][7a0d2661][661ffbb7][b10adfb3] [ea7786dc][6f0f1f5a][6f0f1f5a][81b3d172][6ae9ef82][842b8d2d][36e9e032][456781a5]
     + Add test to avoid regression on .assuming in precompiled module loaded via another [45b604d7]
+    + EVAL: register compiled code refs and drain cleanup for AST EVAL [ce279451]
+    + EVAL: bridge AST EVAL to outer Perl6::World during legacy precomp (#6176) [df18dda4]
 
 
 + Internal:
