@@ -77,7 +77,7 @@ New in 2026.05:
     + keep parameter target for type-object constraints [b31e255f]
     + stop currying through special-op postfixes (.WHAT etc.) [437a589e]
     + Add test to avoid regression on .assuming in precompiled module loaded via another [45b604d7][a716df8f]
-    + sprintf on 6.e now builds a Callable using RakuAST for better performance [1e134814][a8235075][ec26e96f][767a89de][8c5157ae][47b5e306][31076bbc][505e0061][7a0d2661][661ffbb7][b10adfb3] [ea7786dc][6f0f1f5a][6f0f1f5a][81b3d172][6ae9ef82][842b8d2d][36e9e032][456781a5]
+    + sprintf on 6.e now builds a Callable using RakuAST for better performance [1e134814][a8235075][ec26e96f][767a89de][8c5157ae][47b5e306][31076bbc][505e0061][7a0d2661][661ffbb7][b10adfb3] [ea7786dc][6f0f1f5a][6f0f1f5a][81b3d172][6ae9ef82][842b8d2d][36e9e032][456781a5][f4f231be]
     + EVAL: register compiled code refs and drain cleanup for AST EVAL [ce279451]
     + EVAL: bridge AST EVAL to outer Perl6::World during legacy precomp (#6176) [df18dda4]
 
