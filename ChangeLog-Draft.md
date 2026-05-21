@@ -14,7 +14,6 @@ New in 2026.05:
     + Fix Hyper for SetHashes parameterized with coercive type [287dfb25]
     + Fix "Missing infix inside R" when using RZ/RX infix form [6baf3735][764a3382]
     + Mu BUILDPLAN walkers: route @/% attr init through STORE :INITIALIZE [76f3f79a][a4ccac2c]
-    + Fix issue with sprintf("%e") formatting in 6.e [1e134814]
     + Fixes from MoarVM/NQP, optimizations, avoiding segfaults [af66caff][9e649f70][12e6f4df][07e67462]
 
 + Additions:
@@ -72,6 +71,7 @@ New in 2026.05:
     + resolve externally-defined types in synthesised closures [82cd9152]
     + keep parameter target for type-object constraints [b31e255f]
     + stop currying through special-op postfixes (.WHAT etc.) [437a589e]
+    + major sprintf work for 6.e [1e134814][a8235075][ec26e96f][767a89de][8c5157ae][47b5e306][31076bbc][505e0061][7a0d2661][661ffbb7][b10adfb3] [ea7786dc][6f0f1f5a]
 
 + Internal:
 
