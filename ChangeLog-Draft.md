@@ -14,7 +14,7 @@ New in 2026.05:
     + Mu BUILDPLAN walkers: route @/% attr init through STORE :INITIALIZE [76f3f79a][a4ccac2c]
     + Fixes from MoarVM/NQP including: optimizations, avoiding segfaults [af66caff][9e649f70][12e6f4df][07e67462]
     + Make Format.raku subclass safe [0dcdb5c5]
-    + Fix Test.rakumod failure-attribution across frontend / Repository combos [aa5abe40]
+    + Fix Test.rakumod failure-attribution across frontend / Repository combos [aa5abe40][57b9943f]
 
 + Additions:
     + JITDUMP support [5e09687f]
@@ -58,8 +58,8 @@ New in 2026.05:
     + Revert "RakuAST: make sure non-blocks are sunk in start" [d4d146a9]
     + fix subset-typed parameter binding under v6.e [92e003e2][0106c6b8]
     + re-allocate @!compstuff in IMPL-LINK-META-OBJECT if cleanup nulled it [c2db2a1c]
-    + report stub grammars in X::Package::Stubbed alongside other stubs [585e93fe]
-    + retry .& resolution at check time to handle forward references [60ff486a]
+    + report stub grammars in X::Package::Stubbed alongside other stubs [585e93fe][6654591f]
+    + retry .& resolution at check time to handle forward references [60ff486a][3b68b4c8]
     + add meta-object to RakuAST::Declaration::Import [e803a394]
     + strip colonpairs from subset/enum meta-object names [fc09ce63]
     + evaluate non-trivial package colonpair values once, cached [3761996b]
@@ -71,13 +71,13 @@ New in 2026.05:
     + keep parameter target for type-object constraints [b31e255f]
     + stop currying through special-op postfixes (.WHAT etc.) [437a589e]
     + major sprintf work for 6.e [1e134814][a8235075][ec26e96f][767a89de][8c5157ae][47b5e306][31076bbc][505e0061][7a0d2661][661ffbb7][b10adfb3] [ea7786dc][6f0f1f5a][6f0f1f5a][81b3d172][6ae9ef82][842b8d2d][36e9e032][456781a5]
-    + Add test to avoid regression on .assuming in precompiled module loaded via another [45b604d7]
+    + Add test to avoid regression on .assuming in precompiled module loaded via another [45b604d7][a716df8f]
     + EVAL: register compiled code refs and drain cleanup for AST EVAL [ce279451]
     + EVAL: bridge AST EVAL to outer Perl6::World during legacy precomp (#6176) [df18dda4]
 
 
 + Internal:
-    + Add CI job for RAKUDO_RAKUAST=1 built rakudo to run RAKUDO_RAKUAST=1 make spectest [35eb4abb]
+    + Add CI job for RAKUDO_RAKUAST=1 built rakudo to run RAKUDO_RAKUAST=1 make spectest [35eb4abb][d0d1b716]
 
 + IGNORE&DELETE:
     [4acea051][eb798378][f6d89e38][a1f6cb4f][4f641591][0523e6b2][155528fe]
