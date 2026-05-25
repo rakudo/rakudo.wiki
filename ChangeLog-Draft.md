@@ -1,11 +1,19 @@
 New in 2026.06:
 
 + Improvements:
+    + Make Duration based on an Int rather than Real [9c322706]
 
 + Fixes:
     + Properly support %g in 6.e sprintf [883770dd]
+    + Gate @_/%_ shadowing semantics on language revision [9044b0d0]
+    + Fix infinite recursion in Hash::Typed/Object INSTANTIATE-GENERIC [c08667c4]
+    + Break self-resolution loop in GenericHOW.instantiate_generic [d845850a]
 
 + Additions:
+    + Introduce RAKUDO_ASSUMING_DEBUG environment variable [434bb30b]
+    + Add native int/num method "bits" [cbc3852b]
+    + Add infix:<cmp>(Iterable:D, Iterable:D) [ee30c34f]
+    + Add :translate-nl named arg to IO::Path.slurp [46fc8602]
 
 + RakuAST:
     + RakuAST: initialize $*PACKAGE at compunit scope [c4f0c766]
@@ -23,6 +31,7 @@ New in 2026.06:
 
 + Internal:
     + Remove antiflap protection from the release [216c855e]
+    + Convert pre-compiled to precompiled [d8609a46]
 
 + IGNORE&DELETE:
     [e88c5f6e][fb9cf62d]
