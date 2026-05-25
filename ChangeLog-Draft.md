@@ -16,7 +16,7 @@ New in 2026.06:
     + Add :translate-nl named arg to IO::Path.slurp [46fc8602]
 
 + RakuAST:
-    + RakuAST: initialize $*PACKAGE at compunit scope [c4f0c766]
+    + initialize $*PACKAGE at compunit scope [c4f0c766]
     + RakuAST: sync quote-lang braid from $*PACKAGE, not cursor.package, RakuAST: stop "Out-of-sync package detected in LANG1" warnings
  [23cc9ccf][7aa98f7b]
     + RakuAST: don't cache heredoc quote-langs [6a2f89fd]
