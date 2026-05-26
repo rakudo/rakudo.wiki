@@ -2,6 +2,7 @@ New in 2026.06:
 
 + Improvements:
     + Make Duration based on an Int rather than Real [9c322706]
+    + Remove cases of Mu.POPULATE being called during setting compilation [ffecffda]
 
 + Fixes:
     + Properly support %g in 6.e sprintf [883770dd]
