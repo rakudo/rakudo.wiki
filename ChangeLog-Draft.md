@@ -9,6 +9,7 @@ New in 2026.06:
     + Gate @_/%_ shadowing semantics on language revision [9044b0d0]
     + Fix infinite recursion in Hash::Typed/Object INSTANTIATE-GENERIC [c08667c4][427f1f1d]
     + Break self-resolution loop in GenericHOW.instantiate_generic [d845850a]
+    + Fix sql profiler output with too many entries in one table
 
 + Additions:
     + Introduce RAKUDO_ASSUMING_DEBUG environment variable [434bb30b]
