@@ -60,6 +60,12 @@ New in 2026.06:
     + handle custom package declarators like legacy does [890f00c7]
     + re-resolve `Call::Name` at CHECK to pick up a forward `sub` [97175283]
     + skip compile-time trial-bind for type-capture generics [dde1224e]
+    + ask the compiler for its QAST stage rather than probing by name [a6b63d6b]
+    + add a no-op optimize phase [e5fee93c]
+    + constant-fold pure operators in the optimize phase [801a103e]
+    + collapse a ternary with a constant condition [35249474]
+    + collapse a boolean short-circuit with a constant operand [bd3c6ebb]
+    + remove unused attribute [5f72bad5]
 
 + Internal:
     + Remove antiflap protection from the release [216c855e]
