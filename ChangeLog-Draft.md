@@ -4,6 +4,7 @@ New in 2026.06:
     + Make Duration based on an Int rather than Real [9c322706]
     + Remove cases of Mu.POPULATE being called during setting compilation [ffecffda]
     + Create Array.fmt candidates with more precise handling [7cb5a193]
+    + Add :end named argument to .split with limit [f628473b]
 
 + Fixes:
     + Properly support %g in 6.e sprintf [883770dd]
@@ -19,6 +20,7 @@ New in 2026.06:
     + Break up large SQL profiler output strings [c46a0f13]
     + Fix Array.pop on holes in arrays [415fa4b0]
     + Change all TWEAK methods to submethods [c15ee3da]
+    + Default object hash value type to Mu under 6.e, Any otherwise [d29b32a2]
 
 + Additions:
     + Introduce RAKUDO_ASSUMING_DEBUG environment variable [434bb30b]
