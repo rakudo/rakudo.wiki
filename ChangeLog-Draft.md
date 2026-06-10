@@ -21,15 +21,19 @@ New in 2026.06:
     + Fix Array.pop, .shift on holes in arrays [415fa4b0][69b25922]
     + Change all TWEAK methods to submethods [c15ee3da]
     + Default object hash value type to Mu under 6.e, Any otherwise [d29b32a2]
-    + Fix my %h is Set = 1,2,3 [0918c055]
+    + Fix my %h is Set|Bag|Mix = 1,2,3 [e78c5a7e][0918c055]
 
 + Additions:
     + Introduce RAKUDO_ASSUMING_DEBUG environment variable [434bb30b]
     + Add native int/num method "bits" [cbc3852b]
-    + Add infix:<cmp>(Iterable:D, Iterable:D) [ee30c34f]
+    + Add infix:\<cmp>(Iterable:D, Iterable:D) [ee30c34f]
     + Add :translate-nl named arg to IO::Path.slurp [46fc8602]
 
 + RakuAST:
+    + Add optimizer stage [a6b63d6b][e5fee93c]
+    + Constant fold pure infix operators [801a103e]
+    + Collapse a ternary with a constant condition [35249474]
+    + Collapse a boolean short-circuit with a constant operand [bd3c6ebb]
     + initialize $*PACKAGE at compunit scope [c4f0c766]
     + sync quote-lang braid from $*PACKAGE, not cursor.package, stop "Out-of-sync package detected in LANG1" warnings
  [23cc9ccf][7aa98f7b]
@@ -80,13 +84,12 @@ New in 2026.06:
     + remove unused attribute [5f72bad5]
     + fix sub signature parameter and parametric role compile crashes [3ac484ef]
     + Give onlystar bodies a source location [336e7650]
-    + Make some lookup hashes set at compile time [b0c6b1b9]
+    + Make some internal lookup hashes set at compile time [b0c6b1b9]
 
 + Internal:
     + Remove antiflap protection from the release [216c855e]
     + Convert pre-compiled to precompiled [d8609a46]
     + Todo problematic nativecall tests for moar+clang+dyncall [6a2787ef][d24a0121]
-    + Remove QuantHash sentinels [e78c5a7e]
 
 + IGNORE&DELETE:
     [e88c5f6e][fb9cf62d]
