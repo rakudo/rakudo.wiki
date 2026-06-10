@@ -3,6 +3,7 @@ New in 2026.06:
 + Improvements:
     + Make Duration based on an Int rather than Real [9c322706]
     + Remove cases of Mu.POPULATE being called during setting compilation [ffecffda]
+    + Create Array.fmt candidates with more precise handling [7cb5a193]
 
 + Fixes:
     + Properly support %g in 6.e sprintf [883770dd]
@@ -15,6 +16,9 @@ New in 2026.06:
     + gettid fix for older linux installs [5fae814f]
     + Allow GC to run while decoding large buffers of utf8/c8 [20b6c745]
     + Fix smallint branch of MVM_bigint_mod for values that wrap [0870b473]
+    + Break up large SQL profiler output strings [c46a0f13]
+    + Fix Array.pop on holes in arrays [415fa4b0]
+    + Change all TWEAK methods to submethods [c15ee3da]
 
 + Additions:
     + Introduce RAKUDO_ASSUMING_DEBUG environment variable [434bb30b]
