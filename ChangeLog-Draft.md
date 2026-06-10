@@ -18,9 +18,10 @@ New in 2026.06:
     + Allow GC to run while decoding large buffers of utf8/c8 [20b6c745]
     + Fix smallint branch of MVM_bigint_mod for values that wrap [0870b473]
     + Break up large SQL profiler output strings [c46a0f13]
-    + Fix Array.pop on holes in arrays [415fa4b0]
+    + Fix Array.pop, .shift on holes in arrays [415fa4b0][69b25922]
     + Change all TWEAK methods to submethods [c15ee3da]
     + Default object hash value type to Mu under 6.e, Any otherwise [d29b32a2]
+    + Fix my %h is Set = 1,2,3 [0918c055]
 
 + Additions:
     + Introduce RAKUDO_ASSUMING_DEBUG environment variable [434bb30b]
@@ -78,6 +79,8 @@ New in 2026.06:
     + collapse a boolean short-circuit with a constant operand [bd3c6ebb]
     + remove unused attribute [5f72bad5]
     + fix sub signature parameter and parametric role compile crashes [3ac484ef]
+    + Give onlystar bodies a source location [336e7650]
+    + Make some lookup hashes set at compile time [b0c6b1b9]
 
 + Internal:
     + Remove antiflap protection from the release [216c855e]
