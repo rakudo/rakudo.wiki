@@ -10,6 +10,11 @@ New in 2026.06:
     + Fix infinite recursion in Hash::Typed/Object INSTANTIATE-GENERIC [c08667c4][427f1f1d]
     + Break self-resolution loop in GenericHOW.instantiate_generic [d845850a]
     + Fix sql profiler output with too many entries in one table
+    + Fix datagram memory leak [931393bd]
+    + Make sure .assuming passes on slurpy hashes [8ec11ecc]
+    + gettid fix for older linux installs [5fae814f]
+    + Allow GC to run while decoding large buffers of utf8/c8 [20b6c745]
+    + Fix smallint branch of MVM_bigint_mod for values that wrap [0870b473]
 
 + Additions:
     + Introduce RAKUDO_ASSUMING_DEBUG environment variable [434bb30b]
@@ -38,11 +43,11 @@ New in 2026.06:
     + pass compile time helpers as parameters; drop Package compile time attributes [6131002c]
     + break AST references to CompUnit so CompUnit can't reach the SC [b93ee95e]
     + extract `IMPL-COMPOSE-TYPE` helper on `Package` [96b14bc6]
-    + prevent bare meta-object reader from degrading Package compose [5c720427]
+    + prevent bare meta-object reader from degrading Package compose [5c720427][5c36a792]
     + propagate custom-args for sub signatures at BEGIN time [cb262794]
     + evaluate non compile-time role parameterization args at BEGIN [886a459d]
     + allow `= Nil` as initializer on a typed attribute [43dda3c4]
-    + tighten double-closure check and silence `xx` sink warning [512094e2]
+    + tighten double-closure check and silence `xx` sink warning [512094e2][f54ef576]
     + emit empty concat for modifier-only alternation branch [cb6863ab]
     + allow anonymous declarations across all package kinds [f7576048]
     + clean up orphan IMPL-STUB-CODE freshcoderefs at end of compile [a7911111]
@@ -61,15 +66,18 @@ New in 2026.06:
     + re-resolve `Call::Name` at CHECK to pick up a forward `sub` [97175283]
     + skip compile-time trial-bind for type-capture generics [dde1224e]
     + ask the compiler for its QAST stage rather than probing by name [a6b63d6b]
-    + add a no-op optimize phase [e5fee93c]
+    + add a no-op optimize phase [e5fee93c][4f6b8128]
     + constant-fold pure operators in the optimize phase [801a103e]
     + collapse a ternary with a constant condition [35249474]
     + collapse a boolean short-circuit with a constant operand [bd3c6ebb]
     + remove unused attribute [5f72bad5]
+    + fix sub signature parameter and parametric role compile crashes [3ac484ef]
 
 + Internal:
     + Remove antiflap protection from the release [216c855e]
     + Convert pre-compiled to precompiled [d8609a46]
+    + Todo problematic nativecall tests for moar+clang+dyncall [6a2787ef][d24a0121]
+    + Remove QuantHash sentinels [e78c5a7e]
 
 + IGNORE&DELETE:
     [e88c5f6e][fb9cf62d]
