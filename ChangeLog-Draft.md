@@ -2,7 +2,6 @@ New in 2026.06:
 
 + Improvements:
     + Make Duration based on an Int rather than Real [9c322706]
-    + Remove cases of Mu.POPULATE being called during setting compilation [ffecffda]
     + Create Array.fmt candidates with more precise handling [7cb5a193]
     + Add :end named argument to .split with limit [f628473b]
 
@@ -87,6 +86,7 @@ New in 2026.06:
     + Make some internal lookup hashes set at compile time [b0c6b1b9]
 
 + Internal:
+    + Remove cases of Mu.POPULATE being called during setting compilation [ffecffda]
     + Remove antiflap protection from the release [216c855e]
     + Convert pre-compiled to precompiled [d8609a46]
     + Todo problematic nativecall tests for moar+clang+dyncall [6a2787ef][d24a0121]
