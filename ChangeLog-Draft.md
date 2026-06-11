@@ -90,7 +90,7 @@ New in 2026.06:
     + Some streamlining in actions [684ac0fd]
     + Update stage of development [500ad6c8]
     + Streamline Node.find-nodes [19bf1d90]
-
+    + Fix issue with frame list balancing on early exit of compiler [25200ba6]
 
 + Internal:
     + Remove cases of Mu.POPULATE being called during setting compilation [ffecffda]
