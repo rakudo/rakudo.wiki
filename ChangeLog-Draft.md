@@ -84,6 +84,12 @@ New in 2026.06:
     + fix sub signature parameter and parametric role compile crashes [3ac484ef]
     + Give onlystar bodies a source location [336e7650]
     + Make some internal lookup hashes set at compile time [b0c6b1b9]
+    + Route string EVAL through IMPL-FIXUP and wrap nested EVAL output [6add63b2]
+    + Let nested string EVAL see the caller's lexicals [bc6a3a05]
+    + Some streamlining in actions [684ac0fd]
+    + Update stage of development [500ad6c8]
+    + Streamline Node.find-nodes [19bf1d90]
+
 
 + Internal:
     + Remove cases of Mu.POPULATE being called during setting compilation [ffecffda]
