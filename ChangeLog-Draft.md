@@ -21,6 +21,7 @@ New in 2026.06:
     + Change all TWEAK methods to submethods [c15ee3da]
     + Default object hash value type to Mu under 6.e, Any otherwise [d29b32a2]
     + Fix my %h is Set|Bag|Mix = 1,2,3 [e78c5a7e][0918c055]
+    + Fix deprecation message on return value error message [52e1c248]
 
 + Additions:
     + Introduce RAKUDO_ASSUMING_DEBUG environment variable [434bb30b]
