@@ -141,7 +141,7 @@ New in 2026.06:
     + Remove antiflap protection from the release [216c855e]
     + Convert pre-compiled to precompiled [d8609a46]
     + Todo problematic nativecall tests for moar+clang+dyncall [6a2787ef][d24a0121]
-    + Keep operator wraps from leaking outside their test [266e714f][ee30c34f]
+    + Keep operator wraps from leaking outside their test [266e714f][d2f6b794]
 
 + IGNORE&DELETE:
     [e88c5f6e][fb9cf62d][bd750d4f][b9fa3b98][1c586eb2][ee30c34f]
