@@ -24,7 +24,7 @@ New in 2026.06:
     + Fix my %h is Set|Bag|Mix = 1,2,3 [e78c5a7e][0918c055]
     + Fix deprecation message on return value error message [52e1c248]
     + Remove some stray .perl method calls [48ccbea7]
-
+    + Accept a Mu lhs and rhs in the test-assign metaops [3adba69e]
 
 + Additions:
     + Introduce RAKUDO_ASSUMING_DEBUG environment variable [434bb30b]
@@ -96,12 +96,12 @@ New in 2026.06:
     + streamline begintime handling [9c88752a]
     + iterate from-loop bodies in BEGIN-time initializers [103a4c33][43674690]
     + capture bracketed groups as a whole [3ee9ca27][07bd5255]
-    + accept lexical regexes in the grammar sanity check [2c52423a]
+    + accept lexical regexes in the grammar sanity check [2c52423a][978e54b1]
     + release compiler services after composition [8c2682d2]
     + interpret pairs, hash composers, and contextualizers [1028ac93][7f4b8953]
     + don't adopt a setting builtin's WHO when a package shadows it [7778aa78][9b162bcf]
-    + apply the default parameter type to post-constraint sub-signatures [b8b8874c]
-    + emit the lexical self when a self term has no resolution [bf586a66]
+    + apply the default parameter type to post-constraint sub-signatures [b8b8874c][08237dcf]
+    + emit the lexical self when a self term has no resolution [bf586a66][d80e464e]
     + align operator sink-warning purity with the legacy frontend [76927f58]
     + bind $*PACKAGE to the package type object during trait application [2dadf6d1]
     + keep inline where-constraint subsets anonymous [7d10d9a4]
