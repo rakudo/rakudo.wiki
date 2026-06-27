@@ -93,7 +93,7 @@ New in 2026.06:
     + Streamline Node.find-nodes [19bf1d90]
     + Fix issue with frame list balancing on early exit of compiler [25200ba6]
     + streamline begintime handling [9c88752a]
-    + iterate from-loop bodies in BEGIN-time initializers [103a4c33]
+    + iterate from-loop bodies in BEGIN-time initializers [103a4c33][43674690]
     + capture bracketed groups as a whole [3ee9ca27]
     + accept lexical regexes in the grammar sanity check [2c52423a]
     + release compiler services after composition [8c2682d2]
@@ -141,6 +141,7 @@ New in 2026.06:
     + Remove antiflap protection from the release [216c855e]
     + Convert pre-compiled to precompiled [d8609a46]
     + Todo problematic nativecall tests for moar+clang+dyncall [6a2787ef][d24a0121]
+    + Keep operator wraps from leaking outside their test [266e714f][ee30c34f]
 
 + IGNORE&DELETE:
     [e88c5f6e][fb9cf62d][bd750d4f][b9fa3b98][1c586eb2][ee30c34f]
