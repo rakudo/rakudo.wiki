@@ -5,6 +5,8 @@ New in 2026.06:
     + Create Array.fmt candidates with more precise handling [7cb5a193]
     + Add :end named argument to .split with limit [f628473b]
     + Disable macros in 6.e [e93a9dfa]
+    + Allow "unit sub foo" in 6.e and higher [79788ffe]
+    + Make smartmatch dispatch a lot DRYer [f3351476]
 
 + Fixes:
     + Properly support %g in 6.e sprintf [883770dd]
@@ -25,6 +27,9 @@ New in 2026.06:
     + Fix deprecation message on return value error message [52e1c248]
     + Remove some stray .perl method calls [48ccbea7]
     + Accept a Mu lhs and rhs in the test-assign metaops [3adba69e]
+    + Make sure precompilation stores are keyed per compiler frontend [0e412620]
+    + Give all package installers is-stub and defuse-stub [61cd0abc]
+    + Stop crash when resizing the pty of a non-started Proc::Async [1964cf38]
 
 + Additions:
     + Introduce RAKUDO_ASSUMING_DEBUG environment variable [434bb30b]
