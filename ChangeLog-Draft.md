@@ -22,11 +22,12 @@ New in 2026.06:
     + Default object hash value type to Mu under 6.e, Any otherwise [d29b32a2]
     + Fix my %h is Set|Bag|Mix = 1,2,3 [e78c5a7e][0918c055]
     + Fix deprecation message on return value error message [52e1c248]
+    + Remove some stray .perl method calls [48ccbea7]
+
 
 + Additions:
     + Introduce RAKUDO_ASSUMING_DEBUG environment variable [434bb30b]
     + Add native int/num method "bits" [cbc3852b]
-    + Add infix:\<cmp>(Iterable:D, Iterable:D) [ee30c34f]
     + Add :translate-nl named arg to IO::Path.slurp [46fc8602]
 
 + RakuAST:
@@ -106,8 +107,7 @@ New in 2026.06:
     + give an anon or my method in a role an unconstrained invocant [f032b889]
     + don't drop a declaration when collapsing a constant conditional [7a0cdb44]
     + don't redeclare a special variable bound in a sub-signature [14eaee6d]
-    + Resolve a package lookup through a runtime lexical [0a625406]
-    + Resolve a package-qualified call through a runtime lexical [3b1e53c0]
+    + Resolve a package lookup or call through a runtime lexical [0a625406][3b1e53c0][20c3028c]
     + Compile a non-interpretable BEGIN-time trait argument [6ce9c0b6]
     + Type an attribute initializer's $_ as Mu [666b5cf3]
     + Declare a regex capture lexical in a BEGIN-time argument [74ac1d89]
@@ -121,8 +121,7 @@ New in 2026.06:
     + Allow a nested-scope constant to shadow an outer one [78f36490]
     + Keep every post-constraint on a parameter [44d5887e]
     + Don't fatalize a flattening call argument [c9d0f81c]
-    + let a real routine override an imported stub [2a42263f]
-    + don't warn redefining a forward-declared stub routine [63dfcb57]
+    + let a real routine override an imported stub [2a42263f][ee30c34f][63dfcb57]
     + build the CORE:: PseudoStash at runtime, not compile time [236ce7cf]
     + add Node.SOURCE method [bca7a9ee]
     + parse the `my :(...)` signature literal declaration [df7ca4ae]
@@ -144,4 +143,4 @@ New in 2026.06:
     + Todo problematic nativecall tests for moar+clang+dyncall [6a2787ef][d24a0121]
 
 + IGNORE&DELETE:
-    [e88c5f6e][fb9cf62d]
+    [e88c5f6e][fb9cf62d][bd750d4f][b9fa3b98][1c586eb2][ee30c34f]
