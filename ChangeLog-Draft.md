@@ -30,6 +30,8 @@ New in 2026.06:
     + Give all package installers is-stub and defuse-stub [61cd0abc]
     + Stop crash when resizing the pty of a non-started Proc::Async [1964cf38]
     + Make 'has %.a is Set' work [5eee34b5]
+    + Make .return check the routine it actually returns from [78c9e9d4]
+    + Fix IS-SETTING-ONLY-U so a user ACCEPTS is not skipped [66b4e535]
 
 
 + Additions:
