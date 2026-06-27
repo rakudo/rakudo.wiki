@@ -4,6 +4,7 @@ New in 2026.06:
     + Make Duration based on an Int rather than Real [9c322706]
     + Create Array.fmt candidates with more precise handling [7cb5a193]
     + Add :end named argument to .split with limit [f628473b]
+    + Disable macros in 6.e [e93a9dfa]
 
 + Fixes:
     + Properly support %g in 6.e sprintf [883770dd]
@@ -94,11 +95,11 @@ New in 2026.06:
     + Fix issue with frame list balancing on early exit of compiler [25200ba6]
     + streamline begintime handling [9c88752a]
     + iterate from-loop bodies in BEGIN-time initializers [103a4c33][43674690]
-    + capture bracketed groups as a whole [3ee9ca27]
+    + capture bracketed groups as a whole [3ee9ca27][07bd5255]
     + accept lexical regexes in the grammar sanity check [2c52423a]
     + release compiler services after composition [8c2682d2]
-    + interpret pairs, hash composers, and contextualizers [1028ac93]
-    + don't adopt a setting builtin's WHO when a package shadows it [7778aa78]
+    + interpret pairs, hash composers, and contextualizers [1028ac93][7f4b8953]
+    + don't adopt a setting builtin's WHO when a package shadows it [7778aa78][9b162bcf]
     + apply the default parameter type to post-constraint sub-signatures [b8b8874c]
     + emit the lexical self when a self term has no resolution [bf586a66]
     + align operator sink-warning purity with the legacy frontend [76927f58]
