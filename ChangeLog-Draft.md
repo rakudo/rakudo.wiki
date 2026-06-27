@@ -26,10 +26,11 @@ New in 2026.06:
     + Fix my %h is Set|Bag|Mix = 1,2,3 [e78c5a7e][0918c055]
     + Fix deprecation message on return value error message [52e1c248]
     + Remove some stray .perl method calls [48ccbea7]
-    + Accept a Mu lhs and rhs in the test-assign metaops [3adba69e]
     + Make sure precompilation stores are keyed per compiler frontend [0e412620]
     + Give all package installers is-stub and defuse-stub [61cd0abc]
     + Stop crash when resizing the pty of a non-started Proc::Async [1964cf38]
+    + Make 'has %.a is Set' work [5eee34b5]
+
 
 + Additions:
     + Introduce RAKUDO_ASSUMING_DEBUG environment variable [434bb30b]
@@ -37,6 +38,7 @@ New in 2026.06:
     + Add :translate-nl named arg to IO::Path.slurp [46fc8602]
 
 + RakuAST:
+    + Accept a Mu lhs and rhs in the test-assign metaops [3adba69e][f38ab67b]
     + Add optimizer stage [a6b63d6b][e5fee93c]
     + Constant fold pure infix operators [801a103e]
     + Collapse a ternary with a constant condition [35249474]
@@ -112,7 +114,7 @@ New in 2026.06:
     + keep inline where-constraint subsets anonymous [7d10d9a4]
     + give an anon or my method in a role an unconstrained invocant [f032b889]
     + don't drop a declaration when collapsing a constant conditional [7a0cdb44][37fced81]
-    + don't redeclare a special variable bound in a sub-signature [14eaee6d]
+    + don't redeclare a special variable bound in a sub-signature [14eaee6d][aa5e2499]
     + Resolve a package lookup or call through a runtime lexical [0a625406][3b1e53c0][20c3028c]
     + Compile a non-interpretable BEGIN-time trait argument [6ce9c0b6]
     + Type an attribute initializer's $_ as Mu [666b5cf3]
