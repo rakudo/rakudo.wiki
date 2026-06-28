@@ -23,6 +23,7 @@ New in 2026.07:
     + Resolve forward references in a role body before composing it [80ace78d]
     + Allow adverbs on match-capture variables [f7635853]
     + Resolve an indirect name with a non-literal expression at runtime [04cfda9e]
+    + Decontainerize a sunk block call result [5c15283e]
 
 + Internal:
 
