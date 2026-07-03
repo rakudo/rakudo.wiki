@@ -4,6 +4,7 @@ New in 2026.07:
 
 + Fixes:
     * Make Blob stringification agree across every route [f442ca3e][0bcb3313][a202ca62]
+    + Render a parameter's declarator doc once under --doc (#6342) [90550fc4]
 
 + Additions:
     + Make an unrecognized <| > regex boundary a no-op before 6.e and an error after [7eba80c0][0b072f21][b121e53e]
@@ -31,6 +32,38 @@ New in 2026.07:
     + Fire a 'once' in phaser and start bodies [2df39f4b][18f8e535][7d192704]
     + Fix BEGIN-time cloning and routine trait arguments [5ea2ecf9][c9cbb873][77ac4abd][5da78386]
     + Lower operator and dot assignments in the optimize stage [580e31e8][3643859b][5d23a7e7][06739b1e][fedc9715][299ad86a][9373ff1e]
+    + Run the optimize pass as its own pipeline stage (#6335) [4b68e947]
+    + Collect $=rakudoc from inside package bodies (#6341) [44b9684a]
+    + Bump NQP to fix blocking on UTF8 error in large strings [1e6543d8]
+    + Panic NYI for the variable case of enums (#6336) [cc29209e]
+    + Record a label's source line and surrounding text (#6337) [48c45a70]
+    + Warn on a redeclared enum value (#6338) [314ce87a]
+    + Give an empty contextualizer its 6.c $/ semantics (#6339) [6db6c906]
+    + Run NEXT phasers in a value-producing loop (#6340) [6cc09055]
+    + Fix hyper zen slice `>>[]` / `>>{}` / `>><>` selecting nothing (#6345) [62a42971]
+    + Apply the sigil contextualizer to `@<foo>` / `%<foo>` captures (#6346) [73091709]
+    + Reject an adverb on an operator that can't take one (#6348) [7f00d1e6]
+    + Don't parameterise a sub-signature's bound role by its type (#6350) [1af73a71]
+    + Don't flag an `@`/`%`/`&` coercion parameter as coercive (#6349) [43758626]
+    + Don't rebind a bare topic on the smartmatch RHS to the LHS (#6352) [adf549dd]
+    + Match a CR LF grapheme with a regex \r\n (#6353) [94979a5c]
+    + Evaluate an expression sym for the <sym> token (#6354) [1b77a902]
+    + Join a role group declared under a setting-named package (#6355) [def58d5a]
+    + Handle a trailing :: in an indirect package lookup (#6356) [4aaa9164]
+    + Treat a parenthesized whatever `where` as a closure (#6357) [c0a95616]
+    + Join a my-scoped role group inside a package (#6358) [5c7ba339]
+    + Handle a pod block before an `is repr(...)` class (#6359) [b36b74b0]
+    + Serialize a WhateverCode role argument (#6360) [bfef7f4f]
+    + Flatten a Slip held in a container in `for` (#6361) [0f8e3a44]
+    + Box the evaluated argument of pragmas, use, import, and require (#6371) [9d47b036]
+    + Declare a constant's anonymous variable in its own thunk (#6372) [94fab5b3]
+    + Leave no backtrack point after a ratchet regex (#6373) [f4da9e91]
+    + Keep an operator name's colonpair in its package lookup key (#6374) [08c7d885]
+    + Do not sink the result of take (#6375) [43a4df20]
+    + Make a term visible within its own initializer (#6376) [aa7f92ee]
+    + let a module declare its own `my package EXPORT` (#6379) [e6525c1d]
+    + Fix a heredoc used as an attribute default (#6380) [74247ff7]
+    + Keep -n/-p declarations in the compunit mainline (#6343) [66e32459]
 
 + Internal:
 
