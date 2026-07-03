@@ -66,6 +66,10 @@ New in 2026.07:
     + Keep -n/-p declarations in the compunit mainline [66e32459]
     + Fix \h and \v inside a character class [61dc8429][30de61f0][e5f4c8af]
     + Key an our-scoped twigil variable's package slot by its full name [9d737d4a][1ec65551][dcf25cf5]
+    + Give a method literal its enclosing package [70079202]
+    + Default a bare `package EXPORTHOW` to `my` [a3f1218f]
+    + Use the base type for a `is Type:D` container [02b04de9]
+    + Do not curry a bare Whatever operand of a short-circuit operator [27b4e5f6]
 
 + Internal:
 
