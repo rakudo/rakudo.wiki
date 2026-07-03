@@ -3,6 +3,7 @@ New in 2026.07:
 + Improvements:
 
 + Fixes:
+    * Make Blob stringification agree across every route [f442ca3e][0bcb3313][a202ca62]
 
 + Additions:
 
@@ -24,6 +25,8 @@ New in 2026.07:
     + Allow adverbs on match-capture variables [f7635853]
     + Resolve an indirect name with a non-literal expression at runtime [04cfda9e]
     + Decontainerize a sunk block call result [5c15283e]
+    + Fix the value of an INIT statement prefix  [055e3e09][bba915cb][b1c71743]
+    + Declare sub-signature and list-declaration type captures block-local [cac89efb][37d708d7][f2d57914]
 
 + Internal:
 
