@@ -6,6 +6,7 @@ New in 2026.07:
     * Make Blob stringification agree across every route [f442ca3e][0bcb3313][a202ca62]
 
 + Additions:
+    + Make an unrecognized <| > regex boundary a no-op before 6.e and an error after [7eba80c0][0b072f21][b121e53e]
 
 + RakuAST:
     + Let a role shadow a setting type of the same name [2dcce2d9][51435e9c][f5ab9b09]
@@ -27,6 +28,9 @@ New in 2026.07:
     + Decontainerize a sunk block call result [5c15283e]
     + Fix the value of an INIT statement prefix  [055e3e09][bba915cb][b1c71743]
     + Declare sub-signature and list-declaration type captures block-local [cac89efb][37d708d7][f2d57914]
+    + Fire a 'once' in phaser and start bodies [2df39f4b][18f8e535][7d192704]
+    + Fix BEGIN-time cloning and routine trait arguments [5ea2ecf9][c9cbb873][77ac4abd][5da78386]
+    + Lower operator and dot assignments in the optimize stage [580e31e8][3643859b][5d23a7e7][06739b1e][fedc9715][299ad86a][9373ff1e]
 
 + Internal:
 
