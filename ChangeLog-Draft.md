@@ -71,6 +71,7 @@ New in 2026.07:
     + Default a bare `package EXPORTHOW` to `my` [a3f1218f]
     + Use the base type for a `is Type:D` container [02b04de9]
     + Do not curry a bare Whatever operand of a short-circuit operator [27b4e5f6]
+    + Ratchet the atom position, not the quantifier [7d3a0c0e]
 
 + Internal:
 
