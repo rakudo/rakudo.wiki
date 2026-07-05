@@ -1,6 +1,7 @@
 New in 2026.07:
 
 + Improvements:
+    + Make an unrecognized <| > regex boundary a no-op before 6.e and an error after [7eba80c0][0b072f21][b121e53e]
 
 + Fixes:
     * Make Blob stringification agree across every route [f442ca3e][0bcb3313][a202ca62]
@@ -8,7 +9,7 @@ New in 2026.07:
     + Compile the proxy readers with the Raku HLL [f0844d93]
 
 + Additions:
-    + Make an unrecognized <| > regex boundary a no-op before 6.e and an error after [7eba80c0][0b072f21][b121e53e]
+    Add Date/Datetime.yyyy-mm / mm-dd methods [7aaf28eb]
 
 + RakuAST:
     + Let a role shadow a setting type of the same name [2dcce2d9][51435e9c][f5ab9b09]
