@@ -80,6 +80,7 @@ New in 2026.07:
     + Snapshot native arguments to non-rw parameters (#6394) [b74d0f85]
     + Small refactor of ::Resolver.resolve-lexical-constant [909e2269]
     + Route a maybe-method call through raku-meth-call-me-maybe [a5161642]
+    + Fatalize try blocks and lower single-emit supplies [dd68b072][90191a1b][00db5426]
 
 + Internal:
     + Handle the runtime Failure in the constant-folding warn test (#6390) [941e1ae7]
