@@ -73,8 +73,16 @@ New in 2026.07:
     + Use the base type for a `is Type:D` container [02b04de9]
     + Do not curry a bare Whatever operand of a short-circuit operator [27b4e5f6]
     + Ratchet the atom position, not the quantifier [7d3a0c0e]
+    + Compile the general smartmatch through the infix operator [86ce81fa]
+    + Allow a `*` slurpy on a callable parameter (#6389) [43b91c2b]
+    + Allow binding to a topic call (#6392) [dee0fd7c]
+    + Run a value-producing statement prefix for a constant value (#6393) [6e21a50b]
+    + Snapshot native arguments to non-rw parameters (#6394) [b74d0f85]
+    + Small refactor of ::Resolver.resolve-lexical-constant [909e2269]
+    + Route a maybe-method call through raku-meth-call-me-maybe [a5161642]
 
 + Internal:
+    + Handle the runtime Failure in the constant-folding warn test (#6390) [941e1ae7]
 
 + IGNORE&DELETE:
     [773371d9][e4084e61]
