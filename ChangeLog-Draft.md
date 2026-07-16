@@ -81,6 +81,8 @@ New in 2026.07:
     + Small refactor of ::Resolver.resolve-lexical-constant [909e2269]
     + Route a maybe-method call through raku-meth-call-me-maybe [a5161642]
     + Fatalize try blocks and lower single-emit supplies [dd68b072][90191a1b][00db5426]
+    + Adopt an imported stub package's WHO when declaring the package [e398c4eb][1dac1818][51ac0d76]
+    + Honor a version/auth constraint on require [4adfb24b][008acbbb]
 
 + Internal:
     + Handle the runtime Failure in the constant-folding warn test (#6390) [941e1ae7]
