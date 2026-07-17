@@ -93,7 +93,7 @@ New in 2026.07:
     + Optimize for loops [7f81c1d8][a3356e14][21954f9b][675d9868]
     + Report compiler worries on the node instead of the resolver [b7675a96][3b3c0252][718f289c]
     + Emit callstatic and chainstatic for bound-once callees [c2cfccf4][ec30d7eb][30247209][06f15b57]
-    + Build constant format string literals at compile time [87da335a][2e493955][2ed2d94c]
+    + Build constant format string literals at compile time [87da335a][2e493955][2ed2d94c][8b21bfd1]
     + Compare revision-gated candidate signatures structurally [8a09e50e][4b667752][7d0ce4d4]
     + Set a stub's yada bit before applying its traits [34e08243]
     + Allow a bare Whatever `where` constraint [00685dc6]
@@ -161,6 +161,7 @@ New in 2026.07:
     + Literalize an unhandled node to the sentinel, not a die [0587f61b]
     + Dispatch native-typed constants as native [54bd4882]
     + Give a stash reference its stash as compile-time value [52331171]
+    + Port six legacy optimizer rewrites to the optimize pass [7a9845bc][f9192502][a636ef36][abe12755][09e06fa0][e75fd1f3][97f9ac95]
 
 + Internal:
     + Handle the runtime Failure in the constant-folding warn test [941e1ae7]
