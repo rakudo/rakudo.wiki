@@ -85,6 +85,9 @@ New in 2026.07:
     + Honor a version/auth constraint on require [4adfb24b][008acbbb]
     + Optimize for loops [7f81c1d8][a3356e14][21954f9b][675d9868]
     + Report compiler worries on the node instead of the resolver [b7675a96][3b3c0252][718f289c]
+    + Emit callstatic and chainstatic for bound-once callees [c2cfccf4][ec30d7eb][30247209][06f15b57]
+    + Build constant format string literals at compile time [87da335a][2e493955][2ed2d94c]
+    + Compare revision-gated candidate signatures structurally [8a09e50e][4b667752][7d0ce4d4]
 
 + Internal:
     + Handle the runtime Failure in the constant-folding warn test (#6390) [941e1ae7]
