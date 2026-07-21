@@ -166,6 +166,9 @@ New in 2026.07:
     + Lower non-escaping lexicals to locals and flatten frame-independent bodies [6c517546][2141345c][85c7499a][b3050354][26b080a6]
     + Skip unused implicits, flatten more statement forms, and inline compile-time decided dispatches [2aea9f64][7ef47bc7][5acf9b19][fc1513e5][b080b481][58e1836f]
     + Reduce smartmatch, when, and where forms at compile time [03bc110e][21a55eb0][89389460][433f805e][c918e818][7ac6302f][8a8c0a45]
+    + Rename currying to priming [fec98e4c]
+    + Branch on a native-int condition directly [22cf0082]
+    + Reduce a when with a type-object matcher to a type check [96231dce]
 
 + Internal:
     + Handle the runtime Failure in the constant-folding warn test [941e1ae7]
