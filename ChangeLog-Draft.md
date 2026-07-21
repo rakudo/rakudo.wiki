@@ -162,6 +162,10 @@ New in 2026.07:
     + Dispatch native-typed constants as native [54bd4882]
     + Give a stash reference its stash as compile-time value [52331171]
     + Port six legacy optimizer rewrites to the optimize pass [7a9845bc][f9192502][a636ef36][abe12755][09e06fa0][e75fd1f3][97f9ac95]
+    + Make the require adverb constraint tests self-contained [bcd2c0a5][e4ef7431][d3b85b99]
+    + Lower non-escaping lexicals to locals and flatten frame-independent bodies [6c517546][2141345c][85c7499a][b3050354][26b080a6]
+    + Skip unused implicits, flatten more statement forms, and inline compile-time decided dispatches [2aea9f64][7ef47bc7][5acf9b19][fc1513e5][b080b481][58e1836f]
+    + Reduce smartmatch, when, and where forms at compile time [03bc110e][21a55eb0][89389460][433f805e][c918e818][7ac6302f][8a8c0a45]
 
 + Internal:
     + Handle the runtime Failure in the constant-folding warn test [941e1ae7]
