@@ -169,6 +169,7 @@ New in 2026.07:
     + Rename currying to priming [fec98e4c]
     + Branch on a native-int condition directly [22cf0082]
     + Reduce a when with a type-object matcher to a type check [96231dce]
+    + Fold constant conditions and drop the code they make dead [42e23476][65b3c119][ee02e00a][a416c22e]
 
 + Internal:
     + Handle the runtime Failure in the constant-folding warn test [941e1ae7]
