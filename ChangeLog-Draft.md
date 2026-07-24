@@ -3,7 +3,7 @@ New in 2026.07:
 + Improvements:
     + Make an unrecognized <| > regex boundary a no-op before 6.e and an error after [7eba80c0][0b072f21][b121e53e]
     + Bump mimalloc to v2.4.1 [73a74b5f]
-
+    + Explicitly mention the existence of the gdb python plugin [c19d06f1][9a33909d][7d99efda]
 + Fixes:
     * Make Blob stringification agree across every route [f442ca3e][0bcb3313][a202ca62]
     + Render a parameter's declarator doc once under --doc [90550fc4]
