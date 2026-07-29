@@ -8,7 +8,7 @@ New in 2026.08:
 + Additions:
 
 + RakuAST:
-    + Allow for empty =comment/code/data/input/output [96c7630c]
+    + Allow for empty =comment/code/data/input/output [96c7630c][35c19d49]
     + Implement =begin/end ignore [60357e53]
     + Install lowered array init after its operands evaluate [4cd6188d]
     + Anchor a qualified our-declaration at its leading package [d9932a12]
