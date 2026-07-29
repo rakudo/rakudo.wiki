@@ -8,6 +8,7 @@ New in 2026.08:
 + Additions:
 
 + RakuAST:
+    + Allow for empty =comment/code/data/input/output [96c7630c]
 
 + Internal:
 
