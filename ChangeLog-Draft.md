@@ -9,6 +9,23 @@ New in 2026.08:
 
 + RakuAST:
     + Allow for empty =comment/code/data/input/output [96c7630c]
+    + Implement =begin/end ignore [60357e53]
+    + Install lowered array init after its operands evaluate [4cd6188d]
+    + Anchor a qualified our-declaration at its leading package [d9932a12]
+    + Carry a dynamic regex's capture closures in its own frame [2fb7031b]
+    + Report a public attribute call's own thunks [e9ee34d7]
+    + Keep a traited variable reachable by name [7e1fb30a]
+    + Run a statement form try in a called thunk [5896ba94]
+    + Store an invokable attribute default as a value [b2c8cc2c]
+    + Late-bind qualified sub calls through the package chain [ea819c12]
+    + Upgrade a shadowed single-part package name to GLOBALish [9492cc5e]
+    + Link the code for a signature literal in a WhateverCode [faefc60b]
+    + Emit the resolution for a resolved package-search name [4610311e]
+    + Access an attribute the open class declares later untyped [fcfc67b5]
+    + Keep declarand nodes out of a precompiled $=rakudoc [b1faa200]
+    + Don't fatalize the // left side of a dynamic-variable read [6b6777c1]
+    + Allow a $!attr parameter in a sub nested in a method [dac2e86e]
+    + Resolve &?BLOCK past inlined control-flow branches [d312e86f]
 
 + Internal:
 
