@@ -26,6 +26,8 @@ New in 2026.08:
     + Don't fatalize the // left side of a dynamic-variable read [6b6777c1]
     + Allow a $!attr parameter in a sub nested in a method [dac2e86e]
     + Resolve &?BLOCK past inlined control-flow branches [d312e86f]
+    + Explain the implicit default when an unpassed optional parameter fails to bind [f7bfd24c][36f557ea][d0185e25][00186e6a]
+    + Streamline module loading action a bit [d9166ef4]
 
 + Internal:
 
