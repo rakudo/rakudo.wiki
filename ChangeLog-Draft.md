@@ -10,6 +10,7 @@ New in 2026.08:
     + Remove bin wrapper scripts on uninstall [e76d78c1]
     + Make .split and .trans honor capture markers [78e581c4]
     + Make coercions check subset refinements on every value [761b728c]
+    + Defer array parameterization for generic types [82d85db0]
 
 + Additions:
 
