@@ -3,8 +3,13 @@ New in 2026.08:
 + Improvements:
     + Switch from Ryu to Żmij for our double-to-ascii implementation [c78d52e3]
     + Update to mimalloc 3.4.4 [4aa6cf19]
+    + Make explicitly-manage return the managed string [e4f01cf0]
+    + Refactor error X::Syntax::InfixInTermPosition [00365395]
 
 + Fixes:
+    + Remove bin wrapper scripts on uninstall [e76d78c1]
+    + Make .split and .trans honor capture markers [78e581c4]
+    + Make coercions check subset refinements on every value [761b728c]
 
 + Additions:
 
