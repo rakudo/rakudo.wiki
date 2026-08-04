@@ -2,6 +2,7 @@ New in 2026.08:
 
 + Improvements:
     + Switch from Ryu to Żmij for our double-to-ascii implementation [c78d52e3]
+    + Update to mimalloc 3.4.4 [4aa6cf19]
 
 + Fixes:
 
@@ -29,6 +30,9 @@ New in 2026.08:
     + Explain the implicit default when an unpassed optional parameter fails to bind [f7bfd24c][36f557ea][d0185e25][00186e6a]
     + Streamline module loading action a bit [d9166ef4]
     + Extend lexical lowering to anonymous variables and BEGIN-compiled routines [58c9e91f][ee30050c][da56524a]
+    + Make native scalars usable in BEGIN-time code [40557644]
+    + Stop thunking the right side of test assignments [af1017f2]
+    + Skip the runtime type check on the implicit method invocant [177d09d2]
 
 + Internal:
 
