@@ -28,6 +28,7 @@ New in 2026.08:
     + Resolve &?BLOCK past inlined control-flow branches [d312e86f]
     + Explain the implicit default when an unpassed optional parameter fails to bind [f7bfd24c][36f557ea][d0185e25][00186e6a]
     + Streamline module loading action a bit [d9166ef4]
+    + Extend lexical lowering to anonymous variables and BEGIN-compiled routines [58c9e91f][ee30050c][da56524a]
 
 + Internal:
 
