@@ -5,12 +5,16 @@ New in 2026.08:
     + Update to mimalloc 3.4.4 [4aa6cf19]
     + Make explicitly-manage return the managed string [e4f01cf0]
     + Refactor error X::Syntax::InfixInTermPosition [00365395]
+    + Call min/max key functions once per value [9972c216][7bfe15dd][64ad23d7][eb26a8e0][0dc57ff1]
 
 + Fixes:
     + Remove bin wrapper scripts on uninstall [e76d78c1]
     + Make .split and .trans honor capture markers [78e581c4]
     + Make coercions check subset refinements on every value [761b728c]
     + Defer array parameterization for generic types [82d85db0]
+    + Carry native return types on compile-time resolved calls [9cf4f2d2][b058762f][f8bacc31]
+    + Give a literal the native representation of its context [2ac55a30][59a19b9d][3dfd7724]
+    + Bind generic class parameter types via the full binder [6dae7a9f][05c16923][e716a9b2]
 
 + Additions:
 
@@ -39,6 +43,8 @@ New in 2026.08:
     + Make native scalars usable in BEGIN-time code [40557644]
     + Stop thunking the right side of test assignments [af1017f2]
     + Skip the runtime type check on the implicit method invocant [177d09d2]
+    + Decay has (...) and my (...) list declarations into their attribute and variable declarations [2429a7a2][e3630b76][8bfdc2a0]
+
 
 + Internal:
 
