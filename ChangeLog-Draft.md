@@ -21,6 +21,7 @@ New in 2026.08:
     + Dispatch register fix for uints [3485246b]
     + Remove undocumented and deprecated "gethostname" [bf86a324]
     + Make cmp compare collections by their values [a5c48846]
+    + Port two missed fixes to the 6.e Grammar [55124f43][26c5e6ca][515fbfe9]
 
 + Additions:
     + %a/%A (C99 hex float) support [99949226][0860b287][669ad276][63de3464][43358324]
@@ -51,8 +52,9 @@ New in 2026.08:
     + Stop thunking the right side of test assignments [af1017f2]
     + Skip the runtime type check on the implicit method invocant [177d09d2]
     + Decay has (...) and my (...) list declarations into their attribute and variable declarations [2429a7a2][e3630b76][8bfdc2a0]
-    + sink when/default bodies whose succeed payload is unused [e2fda5d9]
-
+    + Sink when/default bodies whose succeed payload is unused [e2fda5d9]
+    + Reconcile a unit's GLOBALish with same-named packages [4b68024a][a5c49c7a][507ca7c5][340a3ead][9b41a353]
+    + Bind a flattened block argument like a call would [dd663416][755875ed][edbdf5f8]
 
 + Internal:
 
