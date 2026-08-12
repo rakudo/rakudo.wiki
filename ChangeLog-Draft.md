@@ -8,8 +8,12 @@ New in 2026.08:
     + Call min/max key functions once per value [9972c216][7bfe15dd][64ad23d7][eb26a8e0][0dc57ff1]
     + Increase MVM nursery size, MasterDuke++ [8eee8239]
     + Carry a declared native return without settled arguments [b24247b0]
+    + Make MAIN recognize enum values that are not in scope [80c0393c]
 
 + Fixes:
+    + Don't count handler calls to test an operator wrap [0284b67f]
+    + Do not apply unspace to whitespace inside regexes [1a08ca76][dc1459a1]
+    + Deliver spawn failures to the merged output supply [ed6913c5]
     + Remove bin wrapper scripts on uninstall [e76d78c1]
     + Make .split and .trans honor capture markers [78e581c4]
     + Make coercions check subset refinements on every value [761b728c]
@@ -55,8 +59,17 @@ New in 2026.08:
     + Sink when/default bodies whose succeed payload is unused [e2fda5d9]
     + Reconcile a unit's GLOBALish with same-named packages [4b68024a][a5c49c7a][507ca7c5][340a3ead][9b41a353]
     + Bind a flattened block argument like a call would [dd663416][755875ed][edbdf5f8]
+    + Never fold a constant-string indirect lookup [4b4af55d]
+    + Metaop purity follows the wrapped operator in sink analysis [cecd4e99]
+    + Give a flattened '@' parameter the Positional bind failover [76eb6e75]
+    + Keep the key type on keyed hashes with an explicit base [06102bc0]
+    + Silent-replace a class nested in a same-named unit class [7d90aa99]
+    + Type attributes by their explicit container base [943d1ea0]
+    + Do not import EXPORTHOW from a loaded unit's GLOBALish [23b85395]
+    + Let a begin-time indirect lookup see the unit's lexicals [7952a69f]
+
 
 + Internal:
 
 + IGNORE&DELETE:
-    + [a0962b74][4fb0b00c]
+    + [a0962b74][4fb0b00c][db5c1ccf]
