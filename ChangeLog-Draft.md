@@ -9,6 +9,9 @@ New in 2026.08:
     + Increase MVM nursery size, MasterDuke++ [8eee8239]
     + Carry a declared native return without settled arguments [b24247b0]
     + Make MAIN recognize enum values that are not in scope [80c0393c]
+    + Report unhandled exceptions from threads like any other [66002f3b][9362eded][2bfbb0b6][6ca938df]
+    + Box generic attributes, parameters and returns instantiated with native types [68bd3627][cdb13642][608b9373][e8ba9b35] [9d525539]
+    + Instantiate generic container descriptors for is copy parameters [831552e5][c702b7cc][76361c8a][133bf802]
 
 + Fixes:
     + Don't count handler calls to test an operator wrap [0284b67f]
@@ -26,6 +29,8 @@ New in 2026.08:
     + Remove undocumented and deprecated "gethostname" [bf86a324]
     + Make cmp compare collections by their values [a5c48846]
     + Port two missed fixes to the 6.e Grammar [55124f43][26c5e6ca][515fbfe9]
+    + Complete the merged output supply on its last stream EOF [5ffcdf73][270de1fe][6bb3bb90]
+    + Make loop controls work in hyper and race iteration [6b8bdf72][dea999d6][0e65100d]
 
 + Additions:
     + %a/%A (C99 hex float) support [99949226][0860b287][669ad276][63de3464][43358324]
@@ -67,6 +72,15 @@ New in 2026.08:
     + Type attributes by their explicit container base [943d1ea0]
     + Do not import EXPORTHOW from a loaded unit's GLOBALish [23b85395]
     + Let a begin-time indirect lookup see the unit's lexicals [7952a69f]
+    + form a setting operator's meta-op at compile time [f00db3d6][7169a07b][2875e15f][788140cf]
+    + Bind a <-> block's native parameter as a reference [b11a8fa2][22541d6e][fef921ca]
+    + Close per call codegen gaps against the legacy frontend [9df41f2b][c75326fd][b88794b7][aaf7e0d6][298bf2f9]
+    + Match legacy compile time errors for native literal misuse [c3dfeaca][1df9e8a2][4798025f][c4172505]
+    + Fix native copy parameters with definite types [c5fd738e][c6ffb581][8f248235]
+    + Keep containers in begin-time evaluated values [bf568038][4c4fc1f8]
+    + Type parameter reads in the compile time call analyses [95ab6ab9][06bf74b3][a16ffdd5][12502f4b][e12f18e8]
+    + Lower the implicit invocant to a frame local [2b05993c][90c0d348][abe01998]
+
 
 + Internal:
 
