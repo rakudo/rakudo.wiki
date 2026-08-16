@@ -12,6 +12,7 @@ New in 2026.08:
     + Report unhandled exceptions from threads like any other [66002f3b][9362eded][2bfbb0b6][6ca938df]
     + Box generic attributes, parameters and returns instantiated with native types [68bd3627][cdb13642][608b9373][e8ba9b35] [9d525539]
     + Instantiate generic container descriptors for is copy parameters [831552e5][c702b7cc][76361c8a][133bf802]
+    + Intern curried roles created by generic instantiation [94ae304e]
 
 + Fixes:
     + Don't count handler calls to test an operator wrap [0284b67f]
@@ -80,9 +81,18 @@ New in 2026.08:
     + Keep containers in begin-time evaluated values [bf568038][4c4fc1f8]
     + Type parameter reads in the compile time call analyses [95ab6ab9][06bf74b3][a16ffdd5][12502f4b][e12f18e8]
     + Lower the implicit invocant to a frame local [2b05993c][90c0d348][abe01998]
-
+    + RakuAST: report static types for attribute reads and self [b2411601]
+    + RakuAST: optimize the compiled regex QAST at code generation [7b628279]
+    + RakuAST: elide unused implicits from methods and generated accessors [e414916c]
+    + RakuAST: compile resolved operator calls as static lookups [ffc46a32]
+    + RakuAST: compile a native array subscript to a raw position op [4b8ddb43]
+    + RakuAST: lower native attribute steps to raw ops [f347751b]
+    + RakuAST: lower a for loop over a literal integer sequence [0e3de884]
+    + RakuAST: lower sigilless term parameters to frame locals [f6c72bb6]
+    + RakuAST: skip the runtime coercion probe on implicit invocants [2031a07f]
 
 + Internal:
+    + Mark a large number of internals as implementation-detail [d72f7dfb]
 
 + IGNORE&DELETE:
     + [a0962b74][4fb0b00c][db5c1ccf]
