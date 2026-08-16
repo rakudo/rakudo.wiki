@@ -78,7 +78,7 @@ New in 2026.08:
     + Close per call codegen gaps against the legacy frontend [9df41f2b][c75326fd][b88794b7][aaf7e0d6][298bf2f9]
     + Match legacy compile time errors for native literal misuse [c3dfeaca][1df9e8a2][4798025f][c4172505]
     + Fix native copy parameters with definite types [c5fd738e][c6ffb581][8f248235]
-    + Keep containers in begin-time evaluated values [bf568038][4c4fc1f8]
+    + Keep containers in begin-time evaluated values [bf568038]
     + Type parameter reads in the compile time call analyses [95ab6ab9][06bf74b3][a16ffdd5][12502f4b][e12f18e8]
     + Lower the implicit invocant to a frame local [2b05993c][90c0d348][abe01998]
     + RakuAST: report static types for attribute reads and self [b2411601]
