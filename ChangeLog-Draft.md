@@ -32,6 +32,7 @@ New in 2026.08:
     + Port two missed fixes to the 6.e Grammar [55124f43][26c5e6ca][515fbfe9]
     + Complete the merged output supply on its last stream EOF [5ffcdf73][270de1fe][6bb3bb90]
     + Make loop controls work in hyper and race iteration [6b8bdf72][dea999d6][0e65100d]
+    + Make Hash::Ordered.raku produce pairs in correct order [7d95b754]
 
 + Additions:
     + %a/%A (C99 hex float) support [99949226][0860b287][669ad276][63de3464][43358324]
@@ -81,18 +82,20 @@ New in 2026.08:
     + Keep containers in begin-time evaluated values [bf568038]
     + Type parameter reads in the compile time call analyses [95ab6ab9][06bf74b3][a16ffdd5][12502f4b][e12f18e8]
     + Lower the implicit invocant to a frame local [2b05993c][90c0d348][abe01998]
-    + RakuAST: report static types for attribute reads and self [b2411601]
-    + RakuAST: optimize the compiled regex QAST at code generation [7b628279]
-    + RakuAST: elide unused implicits from methods and generated accessors [e414916c]
-    + RakuAST: compile resolved operator calls as static lookups [ffc46a32]
-    + RakuAST: compile a native array subscript to a raw position op [4b8ddb43]
-    + RakuAST: lower native attribute steps to raw ops [f347751b]
-    + RakuAST: lower a for loop over a literal integer sequence [0e3de884]
-    + RakuAST: lower sigilless term parameters to frame locals [f6c72bb6]
-    + RakuAST: skip the runtime coercion probe on implicit invocants [2031a07f]
+    + Report static types for attribute reads and self [b2411601]
+    + Optimize the compiled regex QAST at code generation [7b628279]
+    + Elide unused implicits from methods and generated accessors [e414916c]
+    + Compile resolved operator calls as static lookups [ffc46a32]
+    + Compile a native array subscript to a raw position op [4b8ddb43]
+    + Lower native attribute steps to raw ops [f347751b]
+    + Lower a for loop over a literal integer sequence [0e3de884]
+    + Lower sigilless term parameters to frame locals [f6c72bb6]
+    + Skip the runtime coercion probe on implicit invocants [2031a07f]
+    + Intern the Callable mixin for constant return values [050230cb]
 
 + Internal:
     + Mark a large number of internals as implementation-detail [d72f7dfb]
+    + The Hashray class is also an implementation detail [0561c5c3]
 
 + IGNORE&DELETE:
     + [a0962b74][4fb0b00c][db5c1ccf]
