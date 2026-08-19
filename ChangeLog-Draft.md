@@ -13,6 +13,7 @@ New in 2026.08:
     + Box generic attributes, parameters and returns instantiated with native types [68bd3627][cdb13642][608b9373][e8ba9b35] [9d525539]
     + Instantiate generic container descriptors for is copy parameters [831552e5][c702b7cc][76361c8a][133bf802]
     + Intern curried roles created by generic instantiation [94ae304e]
+    + Mark internal classes/roles as implementation-detail [f2e1647a]
 
 + Fixes:
     + Don't count handler calls to test an operator wrap [0284b67f]
@@ -33,6 +34,7 @@ New in 2026.08:
     + Complete the merged output supply on its last stream EOF [5ffcdf73][270de1fe][6bb3bb90]
     + Make loop controls work in hyper and race iteration [6b8bdf72][dea999d6][0e65100d]
     + Make Hash::Ordered.raku produce pairs in correct order [7d95b754]
+    + NQPClassHOW.roles fix [0930c6fa]
 
 + Additions:
     + %a/%A (C99 hex float) support [99949226][0860b287][669ad276][63de3464][43358324]
