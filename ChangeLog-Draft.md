@@ -13,7 +13,6 @@ New in 2026.08:
     + Box generic attributes, parameters and returns instantiated with native types [68bd3627][cdb13642][608b9373][e8ba9b35] [9d525539]
     + Instantiate generic container descriptors for is copy parameters [831552e5][c702b7cc][76361c8a][133bf802]
     + Intern curried roles created by generic instantiation [94ae304e]
-    + Mark internal classes/roles as implementation-detail [f2e1647a]
 
 + Fixes:
     + Don't count handler calls to test an operator wrap [0284b67f]
@@ -96,8 +95,7 @@ New in 2026.08:
     + Intern the Callable mixin for constant return values [050230cb]
 
 + Internal:
-    + Mark a large number of internals as implementation-detail [d72f7dfb]
-    + The Hashray class is also an implementation detail [0561c5c3]
+    + Mark a large number of internals as implementation-detail [d72f7dfb][0561c5c3][6e2db56e][af70bff7][f2e1647a]
 
 + IGNORE&DELETE:
     + [a0962b74][4fb0b00c][db5c1ccf]
