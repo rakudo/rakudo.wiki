@@ -1,13 +1,24 @@
 New in 2026.09:
 
 + Improvements:
+    + Fold the plus reduction over bare values [af214e70][fd7bd6f5][adf522f2]
+    + Cache interpolated regex compilations by pattern source [d88b94ac]
+    + Share the revision gate mixin across gated routines [db40e8ca]
 
 + Fixes:
+    + Answer reductions over endless sequences [9bbff6bd][3b6a4052][ac2ce1c1]
 
 + Additions:
 
 + RakuAST:
+    + Name stub packages without their container [ec663ef2]
+    + Generate the POPULATE method from the build plan [7070da83]
+    + Re-form BEGIN-compiled code with the optimize walk's marks [c9828b2a]
+    + Elide unused implicit setup in re-formed frames [6801dead]
 
 + Internal:
+    + Clean up all generated build artifacts on make clean [bd5bab3c]
+    + Some more implementation-detail marking [1fced104]
 
 + IGNORE&DELETE:
+    [561c5121][a0a60ed3]
