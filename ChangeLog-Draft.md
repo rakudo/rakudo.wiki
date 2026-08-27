@@ -6,10 +6,12 @@ New in 2026.09:
     + Cache interpolated regex compilations by pattern source [d88b94ac]
     + Share the revision gate mixin across gated routines [db40e8ca]
     + Code coverage instrumentation filtering [aa293aaf]
-
+    + Bump mimalloc to v3.5.0 [cadbbc3e]
 
 + Fixes:
     + Answer reductions over endless sequences [9bbff6bd][3b6a4052][ac2ce1c1]
+    + Key precompilation stores to the setting they bind to [754d3dcf]
+    + Answer reductions over a Range of Ints from its endpoints [68129a9a]
 
 + Additions:
 
@@ -19,10 +21,16 @@ New in 2026.09:
     + Re-form BEGIN-compiled code with the optimize walk's marks [c9828b2a]
     + Elide unused implicit setup in re-formed frames [6801dead]
     + Re-form regex code with the optimize walk's marks [c6d72c56][e84cb29a][fd7cbde5]
+    + Set the read only mask on produced signatures [9b19ab39]
+    + Fix issue with m:p/foo/ and s:p/foo/bar/ codegenning [0cb1dd6c]
+    + Attach doc blocks to the statement that follows them [e8a0c688]
+    + Implement FOREIGN-LANG for Raku level slang grammars [478d8ff7]
+    + Report variable trait errors when the argument needs a thunk [4b9c34f8]
+
 
 + Internal:
     + Clean up all generated build artifacts on make clean [bd5bab3c]
     + Some more implementation-detail marking [1fced104]
 
 + IGNORE&DELETE:
-    [561c5121][a0a60ed3]
+    [561c5121][a0a60ed3][682fbc6b][79c849db][d1abb79b]
