@@ -28,6 +28,10 @@ New in 2026.09:
     + Report variable trait errors when the argument needs a thunk [4b9c34f8]
     + Resolve &?ROUTINE in the scope the term stands in [0da4c7c4]
     + Don't run LAST in a loop that never runs its body [d1a0e2fc]
+    + Type check the source of a bind [8453867d][ca8111a7][a1f5b655][08d39cb9][ad0c2c41][bdd4d938]
+    + Stop forming discarded closure clones of declared routines 2eb3a1c0]
+    + Classify the node before offering it to the optimize ladder 1386f7bb]
+
 
 + Internal:
     + Clean up all generated build artifacts on make clean [bd5bab3c]
