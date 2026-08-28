@@ -31,6 +31,8 @@ New in 2026.09:
     + Type check the source of a bind [8453867d][ca8111a7][a1f5b655][08d39cb9][ad0c2c41][bdd4d938]
     + Stop forming discarded closure clones of declared routines 2eb3a1c0]
     + Classify the node before offering it to the optimize ladder 1386f7bb]
+    + Stop forming discarded closure clones of declared routines [2eb3a1c0]
+    + Classify the node before offering it to the optimize ladder [1386f7bb]
 
 
 + Internal:
