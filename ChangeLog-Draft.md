@@ -26,7 +26,8 @@ New in 2026.09:
     + Attach doc blocks to the statement that follows them [e8a0c688]
     + Implement FOREIGN-LANG for Raku level slang grammars [478d8ff7]
     + Report variable trait errors when the argument needs a thunk [4b9c34f8]
-
+    + Resolve &?ROUTINE in the scope the term stands in [0da4c7c4]
+    + Don't run LAST in a loop that never runs its body [d1a0e2fc]
 
 + Internal:
     + Clean up all generated build artifacts on make clean [bd5bab3c]
