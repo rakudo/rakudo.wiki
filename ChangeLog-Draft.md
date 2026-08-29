@@ -34,8 +34,8 @@ New in 2026.09:
     + Stop forming discarded closure clones of declared routines [2eb3a1c0]
     + Classify the node before offering it to the optimize ladder [1386f7bb]
     + Fix -n/-p loop wrapping issues [f7cd5ace][ce3c0887][c4f66e62][730d16f1][ab18aafb][d0400160]
-    + Drop a statement's match tree once its node exists (#6602) [5b01efdd]
-    + Keep a slurpy for body off the statement form (#6603) [c7281e44]
+    + Drop a statement's match tree once its node exists [5b01efdd]
+    + Keep a slurpy for body off the statement form [c7281e44]
 
 + Internal:
     + Clean up all generated build artifacts on make clean [bd5bab3c]
