@@ -1,17 +1,18 @@
 New in 2026.09:
 
-
 + Improvements:
     + Fold the plus reduction over bare values [af214e70][fd7bd6f5][adf522f2]
     + Cache interpolated regex compilations by pattern source [d88b94ac]
     + Share the revision gate mixin across gated routines [db40e8ca]
     + Code coverage instrumentation filtering [aa293aaf]
     + Bump mimalloc to v3.5.0 [cadbbc3e]
+    + Serialize precomputed grammar NFAs in their VM form [8f994c6f][37afd779]
 
 + Fixes:
     + Answer reductions over endless sequences [9bbff6bd][3b6a4052][ac2ce1c1]
     + Key precompilation stores to the setting they bind to [754d3dcf]
     + Answer reductions over a Range of Ints from its endpoints [68129a9a]
+    + Make the 6.e sprintf produce C compatible output [26d2dba7][fc2132af][a01340b9][011e1047][1219af1b][ab7e8043]
 
 + Additions:
 
@@ -36,10 +37,18 @@ New in 2026.09:
     + Fix -n/-p loop wrapping issues [f7cd5ace][ce3c0887][c4f66e62][730d16f1][ab18aafb][d0400160]
     + Drop a statement's match tree once its node exists [5b01efdd]
     + Keep a slurpy for body off the statement form [c7281e44]
+    + Optimize code compiled ahead of the unit [cb8d537f][4b9458a5][a9720d65][ca897798]
+    + Report worries once and render them readably during the setting build [47db6ac5][31bc8d6b][81adc5cc][4264a976][66e40153]
+    + Honor a user operator wherever the setting's was assumed [a5b3e459][9cfe2735][a5139fb5][77b92586][e9f13bbc]
+    + Assign a native compound assignment's result without the metaop [1c58d4a2][07d2adf3][25bd823f][a52c50ce][f418804c][be995eb7]
+    + Make native arguments behave like container arguments [9ee3dfb5][7f0c740d][6ab905c0][886052cc][9e120a10][a764035b]
+    + Resolve an operator again before folding or deciding its dispatch [6727d6a9]
 
 + Internal:
     + Clean up all generated build artifacts on make clean [bd5bab3c]
     + Some more implementation-detail marking [1fced104]
+    + Make Raku.legacy completely lazy [60c19932]
+    + Slightly change checking for deprecations in END processing [df41eb19]
 
 + IGNORE&DELETE:
     [561c5121][a0a60ed3][682fbc6b][79c849db][d1abb79b]
