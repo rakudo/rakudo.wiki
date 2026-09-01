@@ -43,6 +43,7 @@ New in 2026.09:
     + Assign a native compound assignment's result without the metaop [1c58d4a2][07d2adf3][25bd823f][a52c50ce][f418804c][be995eb7]
     + Make native arguments behave like container arguments [9ee3dfb5][7f0c740d][6ab905c0][886052cc][9e120a10][a764035b]
     + Resolve an operator again before folding or deciding its dispatch [6727d6a9]
+    + Look up routines the syntax calls by a static lookup [67c81bd6]
 
 + Internal:
     + Clean up all generated build artifacts on make clean [bd5bab3c]
