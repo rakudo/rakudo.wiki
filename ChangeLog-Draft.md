@@ -16,6 +16,7 @@ New in 2026.09:
     + Answer reductions over a Range of Ints from its endpoints [68129a9a]
     + Make the 6.e sprintf produce C compatible output [26d2dba7][fc2132af][a01340b9][011e1047][1219af1b][ab7e8043]
     + Share unit lexicals between BEGIN code and the mainline [99be3abe][75b29a1d][00ccf31f]
+    + Make Signature.new and Parameter.new match what the compiler builds [d9353786][2148e7f0][48f76da2][8eb62eae][6a08e0ee][4100ca40][be933e36][e7c55fb2][35334d0b][6e699331][6dba1ec5]
 
 + Additions:
 
