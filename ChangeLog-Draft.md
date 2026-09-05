@@ -53,6 +53,7 @@ New in 2026.09:
     + Compile the block without modifier via the without op [5252b452][16eb0b5a][f4f05f29]
     + Link an EVAL's code objects inside the compiler [4bce2f4b][572529e4][ce63098b]
     + Bind a BEGIN-called routine to the running compilation [7f091c0f][988b229e][714d6f2e]
+    + Fix several compile-time variable constructs [fdc7d635][e9f4e2e2][763ee553][e7824956][6d54dd2b][c2f25bf4][82314082][0cba65d5][98bc3053]
 
 + Internal:
     + Clean up all generated build artifacts on make clean [bd5bab3c]
