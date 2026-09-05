@@ -1,5 +1,6 @@
 New in 2026.09:
 
+
 + Improvements:
     + Fold the plus reduction over bare values [af214e70][fd7bd6f5][adf522f2]
     + Cache interpolated regex compilations by pattern source [d88b94ac]
@@ -49,6 +50,7 @@ New in 2026.09:
     + Make a regex's slurpy hash behave like a method's [62d918a6][fda8509f][1ccc78a7][01a44001]
     + Fix package naming and version parsing for Inline::Perl5 [a35b0af0][578952e6][45d527bd]
     + Don't set the caller's $/ in 6.e [8e83400c][d2e76337][22b64651][3984a1ed]
+    + Compile the block without modifier via the without op [5252b452][16eb0b5a][f4f05f29]
 
 + Internal:
     + Clean up all generated build artifacts on make clean [bd5bab3c]
