@@ -51,6 +51,8 @@ New in 2026.09:
     + Fix package naming and version parsing for Inline::Perl5 [a35b0af0][578952e6][45d527bd]
     + Don't set the caller's $/ in 6.e [8e83400c][d2e76337][22b64651][3984a1ed]
     + Compile the block without modifier via the without op [5252b452][16eb0b5a][f4f05f29]
+    + Link an EVAL's code objects inside the compiler [4bce2f4b][572529e4][ce63098b]
+    + Bind a BEGIN-called routine to the running compilation [7f091c0f][988b229e][714d6f2e]
 
 + Internal:
     + Clean up all generated build artifacts on make clean [bd5bab3c]
