@@ -1,7 +1,6 @@
 New in 2026.09:
 
 
-
 + Improvements:
     + Fold the plus reduction over bare values [af214e70][fd7bd6f5][adf522f2]
     + Cache interpolated regex compilations by pattern source [d88b94ac]
@@ -16,6 +15,7 @@ New in 2026.09:
     + Key precompilation stores to the setting they bind to [754d3dcf]
     + Answer reductions over a Range of Ints from its endpoints [68129a9a]
     + Make the 6.e sprintf produce C compatible output [26d2dba7][fc2132af][a01340b9][011e1047][1219af1b][ab7e8043]
+    + Share unit lexicals between BEGIN code and the mainline [99be3abe][75b29a1d][00ccf31f]
 
 + Additions:
 
