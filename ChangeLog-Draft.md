@@ -7,7 +7,7 @@ New in 2026.09:
     + Code coverage instrumentation filtering [aa293aaf]
     + Bump mimalloc to v3.5.0 [cadbbc3e]
     + Serialize precomputed grammar NFAs in their VM form [8f994c6f][37afd779]
-    + Sort, slip and split without work the answer does not need [9c07b320][4e974d0a][37ed71b6][5ab677af]
+    + Sort, slip and split without work the answer does not need [9c07b320][4e974d0a][37ed71b6][5ab677af][de9d8b55]
     + Remove one %*ENV lookup from startup [20ab5ae8]
     + Move setting $*SCHEDULER to much later in the setting [edeae963]
     + Make setting up $*SCHEDULER *not* vivify %*ENV [242b33ac]
