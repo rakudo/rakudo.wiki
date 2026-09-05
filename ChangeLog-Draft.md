@@ -1,8 +1,5 @@
 New in 2026.09:
 
-
-
-
 + Improvements:
     + Fold the plus reduction over bare values [af214e70][fd7bd6f5][adf522f2]
     + Cache interpolated regex compilations by pattern source [d88b94ac]
