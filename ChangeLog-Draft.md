@@ -1,6 +1,5 @@
 New in 2026.09:
 
-
 + Improvements:
     + Fold the plus reduction over bare values [af214e70][fd7bd6f5][adf522f2]
     + Cache interpolated regex compilations by pattern source [d88b94ac]
@@ -9,6 +8,15 @@ New in 2026.09:
     + Bump mimalloc to v3.5.0 [cadbbc3e]
     + Serialize precomputed grammar NFAs in their VM form [8f994c6f][37afd779]
     + Sort, slip and split without work the answer does not need [9c07b320][4e974d0a][37ed71b6][5ab677af]
+    + Remove one %*ENV lookup from startup [20ab5ae8]
+    + Move setting $*SCHEDULER to much later in the setting [edeae963]
+    + Make setting up $*SCHEDULER *not* vivify %*ENV [242b33ac]
+    + Take the Slip raw where SlippyIterator recognizes Empty [c68f3e17]
+    + Use more precise return type [7d5540e5]
+    + Let a block reference resolve to its own compilation frame [b63c7dd9]
+    + Recompute block quantifier limits after a cursor restart [dafc6dda]
+    + Give each repetition of a bounded quantifier its own NFA state [c5510a67]
+    + Drop the cached match when backtracking trims captures [58c63c55]
 
 + Fixes:
     + Answer reductions over endless sequences [9bbff6bd][3b6a4052][ac2ce1c1]
@@ -17,8 +25,12 @@ New in 2026.09:
     + Make the 6.e sprintf produce C compatible output [26d2dba7][fc2132af][a01340b9][011e1047][1219af1b][ab7e8043]
     + Share unit lexicals between BEGIN code and the mainline [99be3abe][75b29a1d][00ccf31f]
     + Make Signature.new and Parameter.new match what the compiler builds [d9353786][2148e7f0][48f76da2][8eb62eae][6a08e0ee][4100ca40][be933e36][e7c55fb2][35334d0b][6e699331][6dba1ec5]
+    + Scope the language revision to the compilation unit [6ec31943]
+    + Keep a unit lexical container out of a dependent's serialization [3815433c]
+    + Let make attach to a capture's own match in its code block [35f83b26]
 
 + Additions:
+    + Refuse a regex or branch made up of modifiers alone from 6.e [a8c9e4d1]
 
 + RakuAST:
     + Name stub packages without their container [ec663ef2]
@@ -55,6 +67,18 @@ New in 2026.09:
     + Link an EVAL's code objects inside the compiler [4bce2f4b][572529e4][ce63098b]
     + Bind a BEGIN-called routine to the running compilation [7f091c0f][988b229e][714d6f2e]
     + Fix several compile-time variable constructs [fdc7d635][e9f4e2e2][763ee553][e7824956][6d54dd2b][c2f25bf4][82314082][0cba65d5][98bc3053]
+    + Pass the paired literal of a negated operator natively [37f23cac]
+    + Reduce a reversed operator with reversed associativity [53496f24]
+    + Only decide a compile-time dispatch for a Routine [aaa7d4c8]
+    + Gate flatten candidates on the runtime binder flag [53542595]
+    + Give a nested EVAL its enclosing compilation's package [8f427a4c]
+    + Show the source around a compile time problem [d5a78515]
+    + Parse -M arguments as use statements [8bb5ba5a]
+
+
+
+
+
 
 + Internal:
     + Clean up all generated build artifacts on make clean [bd5bab3c]
@@ -63,4 +87,4 @@ New in 2026.09:
     + Slightly change checking for deprecations in END processing [df41eb19]
 
 + IGNORE&DELETE:
-    [561c5121][a0a60ed3][682fbc6b][79c849db][d1abb79b]
+    [561c5121][a0a60ed3][682fbc6b][79c849db][d1abb79b][12b5be61]
