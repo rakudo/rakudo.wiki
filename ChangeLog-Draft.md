@@ -28,6 +28,13 @@ New in 2026.09:
     + Scope the language revision to the compilation unit [6ec31943]
     + Keep a unit lexical container out of a dependent's serialization [3815433c]
     + Let make attach to a capture's own match in its code block [35f83b26]
+    + Honor zerowidth and negate on regex group nodes [490a5909]
+    + Fix ignoremark and escape handling in character classes [3b9bf772]
+    + Flush the regex position before subrule arguments and limits blocks run [17f3157c]
+    + Take apart only an index or coercion on the right of but and does [63811d17]
+    + Settle a channel's closed promise even when the marker is in flight [a63417ba]
+    + Compare routine identity instead of addresses in the qualified call test [93df74e3]
+
 
 + Additions:
     + Refuse a regex or branch made up of modifiers alone from 6.e [a8c9e4d1]
@@ -74,11 +81,8 @@ New in 2026.09:
     + Give a nested EVAL its enclosing compilation's package [8f427a4c]
     + Show the source around a compile time problem [d5a78515]
     + Parse -M arguments as use statements [8bb5ba5a]
-
-
-
-
-
+    + Drop marker flags from character class subtraction [1a21cd5a][5be14389][c69055bd]
+    + Fold character class entries after assembling them [8bb460f2]
 
 + Internal:
     + Clean up all generated build artifacts on make clean [bd5bab3c]
