@@ -8,15 +8,17 @@ New in 2026.09:
     + Bump mimalloc to v3.5.0 [cadbbc3e]
     + Serialize precomputed grammar NFAs in their VM form [8f994c6f][37afd779]
     + Sort, slip and split without work the answer does not need [9c07b320][4e974d0a][37ed71b6][5ab677af][de9d8b55]
-    + Remove one %*ENV lookup from startup [20ab5ae8]
-    + Move setting $*SCHEDULER to much later in the setting [edeae963]
-    + Make setting up $*SCHEDULER *not* vivify %*ENV [242b33ac]
+    + Remove one %\*ENV lookup from startup [20ab5ae8]
+    + Move setting $\*SCHEDULER to much later in the setting [edeae963]
+    + Make setting up $\*SCHEDULER *not* vivify %\*ENV [242b33ac]
     + Take the Slip raw where SlippyIterator recognizes Empty [c68f3e17]
     + Use more precise return type [7d5540e5]
     + Let a block reference resolve to its own compilation frame [b63c7dd9]
     + Recompute block quantifier limits after a cursor restart [dafc6dda]
     + Give each repetition of a bounded quantifier its own NFA state [c5510a67]
     + Drop the cached match when backtracking trims captures [58c63c55]
+    + Match the initializer symbol before rejecting a signature declaration [f4f55b27]
+    + Match the lookahead greedily in the LTM before-assertion test [ab802d1e]
 
 + Fixes:
     + Answer reductions over endless sequences [9bbff6bd][3b6a4052][ac2ce1c1]
@@ -34,10 +36,13 @@ New in 2026.09:
     + Take apart only an index or coercion on the right of but and does [63811d17]
     + Settle a channel's closed promise even when the marker is in flight [a63417ba]
     + Compare routine identity instead of addresses in the qualified call test [93df74e3]
-
+    + Stop the declarative prefix at a sequential alternation [6b984fe7]
+    + Backtrack into interpolated regex alternatives [d6ada9bd]
+    + Look ahead greedily for a bare rational or complex literal [3044d0d4]
 
 + Additions:
     + Refuse a regex or branch made up of modifiers alone from 6.e [a8c9e4d1]
+    + Throw for a hash used as a regex assertion [b61226d8]
 
 + RakuAST:
     + Name stub packages without their container [ec663ef2]
@@ -83,6 +88,8 @@ New in 2026.09:
     + Parse -M arguments as use statements [8bb5ba5a]
     + Drop marker flags from character class subtraction [1a21cd5a][5be14389][c69055bd]
     + Fold character class entries after assembling them [8bb460f2]
+    + Look up a sigiled indirect name at run time [13e3f3a3]
+    + Split long decimal numbers before converting them to Int [2d14ad28]
 
 + Internal:
     + Clean up all generated build artifacts on make clean [bd5bab3c]
