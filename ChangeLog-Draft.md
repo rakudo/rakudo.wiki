@@ -1,5 +1,8 @@
 New in 2026.09:
 
+
+
+
 + Improvements:
     + Fold the plus reduction over bare values [af214e70][fd7bd6f5][adf522f2]
     + Cache interpolated regex compilations by pattern source [d88b94ac]
@@ -90,6 +93,7 @@ New in 2026.09:
     + Fold character class entries after assembling them [8bb460f2]
     + Look up a sigiled indirect name at run time [13e3f3a3]
     + Split long decimal numbers before converting them to Int [2d14ad28]
+    + Fix deparse holes found by round tripping raku code [ab26c885][72bd24d1][4d0dace7][0426ee1e][aab07787][eecb0cbe][17624ebe][95b5247d][82afcd05][a8c47347][272146d4][e52f2c3a][3e97ff6f][69569dcd][23816276][cfda2269][ad7cc3de]
 
 + Internal:
     + Clean up all generated build artifacts on make clean [bd5bab3c]
