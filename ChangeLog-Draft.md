@@ -1,8 +1,6 @@
 New in 2026.09:
 
 
-
-
 + Improvements:
     + Fold the plus reduction over bare values [af214e70][fd7bd6f5][adf522f2]
     + Cache interpolated regex compilations by pattern source [d88b94ac]
@@ -93,7 +91,7 @@ New in 2026.09:
     + Fold character class entries after assembling them [8bb460f2]
     + Look up a sigiled indirect name at run time [13e3f3a3]
     + Split long decimal numbers before converting them to Int [2d14ad28]
-    + Fix deparse holes found by round tripping raku code [ab26c885][72bd24d1][4d0dace7][0426ee1e][aab07787][eecb0cbe][17624ebe][95b5247d][82afcd05][a8c47347][272146d4][e52f2c3a][3e97ff6f][69569dcd][23816276][cfda2269][ad7cc3de]
+    + Fix deparse holes found by round tripping Raku code [ab26c885][72bd24d1][4d0dace7][0426ee1e][aab07787][eecb0cbe][17624ebe][95b5247d][82afcd05][a8c47347][272146d4][e52f2c3a][3e97ff6f][69569dcd][23816276][cfda2269][ad7cc3de][4d7db968][1161c87f][efdf1a86][6f08dd6d][13436ebc][dfe03df4][a88291e5][414fbcb6][f5bda983][60606e7f][69c645c5][92a8657a][50cd6b3d][405c10ea][495ddcb9][82431b2e][5aa00de7][1ea83f2d][7cac5a29]f1fc881e] [48f3a725][f12a0f8b][2b858d9a][cc079797][708b4cf6][69670b99][5d5afed1][718edcd7][fe79cd1e][d7dc4392][a3261c86][5686b817][6699b36a][c4f68f3d][699d2bbb]
 
 + Internal:
     + Clean up all generated build artifacts on make clean [bd5bab3c]
