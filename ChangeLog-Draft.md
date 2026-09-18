@@ -19,6 +19,8 @@ New in 2026.09:
     + Drop the cached match when backtracking trims captures [58c63c55]
     + Match the initializer symbol before rejecting a signature declaration [f4f55b27]
     + Match the lookahead greedily in the LTM before-assertion test [ab802d1e]
+    + Allow anything that can coerce to an IO::Path in $\*CWD, $\*TMPDIR [626e1ff9][557d4948]
+    + Streamline setting core dynamic vars [40947920][a22cab8f][e5afe1fd][270fec1d][03aea8d4]
 
 + Fixes:
     + Answer reductions over endless sequences [9bbff6bd][3b6a4052][ac2ce1c1]
@@ -39,6 +41,7 @@ New in 2026.09:
     + Stop the declarative prefix at a sequential alternation [6b984fe7]
     + Backtrack into interpolated regex alternatives [d6ada9bd]
     + Look ahead greedily for a bare rational or complex literal [3044d0d4]
+    + Stop :s substitution copying marks into the replacement [00fca760][5a378d24][682c0a23][23dd8d35]
 
 + Additions:
     + Refuse a regex or branch made up of modifiers alone from 6.e [a8c9e4d1]
@@ -99,4 +102,5 @@ New in 2026.09:
     + Slightly change checking for deprecations in END processing [df41eb19]
 
 + IGNORE&DELETE:
-    [561c5121][a0a60ed3][682fbc6b][79c849db][d1abb79b][12b5be61]
+    [561c5121][a0a60ed3][682fbc6b][79c849db][d1abb79b][12b5be61][b83057b1][ff413403]
+
