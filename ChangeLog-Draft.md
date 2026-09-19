@@ -1,11 +1,21 @@
 New in 2026.09:
 
+## Release Announcement
+
+_any text to be included with the release announcement_
+
+
+
+## Commit listing
+
+_Actual commits for changelog - Combine where possible. Actual commit IDs will be removed in the announcement, will stay in the Changelog_
+
 + Improvements:
     + Fold the plus reduction over bare values [af214e70][fd7bd6f5][adf522f2]
     + Cache interpolated regex compilations by pattern source [d88b94ac]
     + Share the revision gate mixin across gated routines [db40e8ca]
     + Code coverage instrumentation filtering [aa293aaf]
-    + Bump mimalloc to v3.5.0 [cadbbc3e]
+    + Bump mimalloc dependency to v3.5.0 [cadbbc3e]
     + Serialize precomputed grammar NFAs in their VM form [8f994c6f][37afd779]
     + Sort, slip and split without work the answer does not need [9c07b320][4e974d0a][37ed71b6][5ab677af][de9d8b55]
     + Remove one %\*ENV lookup from startup [20ab5ae8]
