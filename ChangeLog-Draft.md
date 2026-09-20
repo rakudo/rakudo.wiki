@@ -112,6 +112,21 @@ _Actual commits for changelog - Combine where possible. Actual commit IDs will b
     + Enforce the parameter and return types node methods declare [99b531a0][7da056c6][9f1f7330][fd84efef][d90e32f4][972cee60]
     + Let node declarations be roles, and make the mixins roles [29d41e01][57508a2f][2cfad8a1][e61fe02a][6cf7c71a][500cd96a][39f3bc92][21491576][8311fc7b][1081f8f8][71467bc7][800a8598][245be2dc][09a0301e][1e167346]
     + Let a declaration name the lexical its scope already declares [66cb1418][f1459580][bed72be1][306b7d5a]
+    + Reject a character class in a transliteration [ef640c9d]
+    + Simplify .raku on RakuAST::Regex::InternalModifier::xxx [8d0908b0]
+    + Report a worry on the line of its cursor [f29f6744]
+    + Drop a parameter's meta-object when its where or type changes [bc78a3c7]
+    + Check an attribute default against the base type of its meta-object [8464af23]
+    + Keep a call's references when an assignment to one follows a native read [3f7eeeef]
+    + Typed-panic is spelled with a hyphen [df6b1f84]
+    + Make my num $a initialize to NaN in 6.c [7a3abc5a]
+    + Streamline setting up native vars [a60447bb]
+    + Fix C<> format code legacy rendering [14d92059]
+    + Report the composition error of a documented type [26d8ff70]
+    + Make node methods with a return type inlinable [0f34b7f4]
+    + Keep a loop body a frame once a loop has finished in its scope [6e5474c2]
+    + Compile a recursive sub call with a static callee lookup [be8107f3]
+
 
 + Internal:
     + Clean up all generated build artifacts on make clean [bd5bab3c]
