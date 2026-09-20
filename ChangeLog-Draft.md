@@ -126,7 +126,8 @@ _Actual commits for changelog - Combine where possible. Actual commit IDs will b
     + Make node methods with a return type inlinable [0f34b7f4]
     + Keep a loop body a frame once a loop has finished in its scope [6e5474c2]
     + Compile a recursive sub call with a static callee lookup [be8107f3]
-
+    + Don't allocate a container for a lowered parameter [ec79f378][be5e720d][90276fe4][5c6c7b4c]
+    + Lower sigilless term declarations to locals [153cfad5][a2465acc][febf0e76]
 
 + Internal:
     + Clean up all generated build artifacts on make clean [bd5bab3c]
@@ -135,5 +136,5 @@ _Actual commits for changelog - Combine where possible. Actual commit IDs will b
     + Slightly change checking for deprecations in END processing [df41eb19]
 
 + IGNORE&DELETE:
-    [561c5121][a0a60ed3][682fbc6b][79c849db][d1abb79b][12b5be61][b83057b1][ff413403]
+    [561c5121][a0a60ed3][682fbc6b][79c849db][d1abb79b][12b5be61][b83057b1][ff413403][a107b0ce][a456c3a3]
 
