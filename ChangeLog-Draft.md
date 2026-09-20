@@ -31,6 +31,8 @@ _Actual commits for changelog - Combine where possible. Actual commit IDs will b
     + Match the lookahead greedily in the LTM before-assertion test [ab802d1e]
     + Allow anything that can coerce to an IO::Path in $\*CWD, $\*TMPDIR [626e1ff9][557d4948]
     + Streamline setting core dynamic vars [40947920][a22cab8f][e5afe1fd][270fec1d][03aea8d4]
+    + Check the object types declared on parameters (#6693) [6fd3fde7]
+    + Give character class methods a declarative prefix (#6662) [3703bd64]
 
 + Fixes:
     + Answer reductions over endless sequences [9bbff6bd][3b6a4052][ac2ce1c1]
@@ -52,6 +54,9 @@ _Actual commits for changelog - Combine where possible. Actual commit IDs will b
     + Backtrack into interpolated regex alternatives [d6ada9bd]
     + Look ahead greedily for a bare rational or complex literal [3044d0d4]
     + Stop :s substitution copying marks into the replacement [00fca760][5a378d24][682c0a23][23dd8d35]
+    + Serialization context fix [ccbd569f]
+    + Remove thread blocking while reading [af3df50d]
+    + Keep the reference a two operand conditional yields (#6689) [67f2e3bc]
 
 + Additions:
     + Refuse a regex or branch made up of modifiers alone from 6.e [a8c9e4d1]
