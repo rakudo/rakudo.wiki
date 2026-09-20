@@ -109,6 +109,8 @@ _Actual commits for changelog - Combine where possible. Actual commit IDs will b
     + Give nodes complete and exact source spans [8533f669][d1e782ba][68cf2254][c1aafd3b][7ccdf622][9baf52be][d2f1b7e2][d2616abe][78ffee61][d8fa4b64]
     + Fix thunks stacked over a WhateverCode [98a6ae6b][ee62d826][11177343]
     + Settle argument passing for short circuit operands and at check time [c2209ec2][607a39b5][b16a0224][3123411f]
+    + Enforce the parameter and return types node methods declare [99b531a0][7da056c6][9f1f7330][fd84efef][d90e32f4][972cee60]
+    + Let node declarations be roles, and make the mixins roles [29d41e01][57508a2f][2cfad8a1][e61fe02a][6cf7c71a][500cd96a][39f3bc92][21491576][8311fc7b][1081f8f8][71467bc7][800a8598][245be2dc][09a0301e][1e167346]
 
 + Internal:
     + Clean up all generated build artifacts on make clean [bd5bab3c]
