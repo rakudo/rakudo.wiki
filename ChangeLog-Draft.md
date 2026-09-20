@@ -9,6 +9,7 @@ Note RakuAST is now the default. _Do not mention RAKUDO_LEGACY in the announceme
 
 _Actual commits for changelog - Combine where possible. Actual commit IDs will be removed in the announcement, will stay in the Changelog_
 
+
 + Improvements:
     + Fold the plus reduction over bare values [af214e70][fd7bd6f5][adf522f2]
     + Cache interpolated regex compilations by pattern source [d88b94ac]
@@ -105,6 +106,9 @@ _Actual commits for changelog - Combine where possible. Actual commit IDs will b
     + Fix deparse holes found by round tripping Raku code [ab26c885][72bd24d1][4d0dace7][0426ee1e][aab07787][eecb0cbe][17624ebe][95b5247d][82afcd05][a8c47347][272146d4][e52f2c3a][3e97ff6f][69569dcd][23816276][cfda2269][ad7cc3de][4d7db968][1161c87f][efdf1a86][6f08dd6d][13436ebc][dfe03df4][a88291e5][414fbcb6][f5bda983][60606e7f][69c645c5][92a8657a][50cd6b3d][405c10ea][495ddcb9][82431b2e][5aa00de7][1ea83f2d][7cac5a29][f1fc881e][48f3a725][f12a0f8b][2b858d9a][cc079797][708b4cf6][69670b99][5d5afed1][718edcd7][fe79cd1e][d7dc4392][a3261c86][5686b817][6699b36a][c4f68f3d][699d2bbb][aedc06e5][8984074a][ad2af56d][b7cac9b9][6cf8cfc4][f437ab89][00c09089][9d183f35][41fe4dc3][ea9c8171][558ef7e4][eb5ba44f][4f0946db][40ff7d1b][d85d75db][1f98f5c2][06cf46e3][bc3badfb][7300f01b][7aa3bbc0][b443c075][80cf45f5][fcdcdeea][e860d1b9][d64d884a][042d6d79][d3004b50][c1359efa][75e65b16][37b4ec0c][a17ce347][a7845948][86a3a875][3feb5e70][c43b398a][f1390095][0b462ca0][e1b6ce74][1374bf4c][92ef0de8][5ba69133][4b2a1291][43de83c0][da8c2a3d][9fdebcf8][654f1e9e][e2862490][4d5648fb][09e963a9][9e932163][9e036475][fd94174d][48b0a5f9][c09b1777][76cf121f][8ba3d956][173d0643][735bee8d][0b1a4385][664938bb][c322e72d][71a6e0d1][40890776][62dbc616][fbe04dc1][514c0f46][8fe79e52][a337d796][326f75b3][7f749c5d][01ccd6f3][98d9ad60][f96a4bba][49d9e2fa][5c6fa009][16b8b571][c249993b][a7fdab1d][e3e5f2cc][cbaf3fa3][83490b71][cbfd7b93][6a49b29d][0ba9a738][a697fefb][a9f2ebfd][c3edb178][3f5fbd7f][96893623][af39326c][939e9d0c][09d7af58][407e47bb][e6c19fc7][e11bc651][52d00218][79adb103][fd7b3ebf][231b9b53][ec8c8fd6][9297de26][701d05af][2408e2fa][374b8378][9d81abc4][26c0d08a][1f82d65c][2cfddf36][5d8ef580][9c75134d][6b652912][f841d9ac][3d5fb957][94f961ec][6a449aca][a565186f][28edc28a][12609aa7][912d78a5][a965775b][6952ffaa][7d01b112][2877336f][5e278843][74d665e1][ed39bc65][cb37c306][94510a78][ff026d95][7f74fd3c][3b408c9b][a92301d9][095b42eb][a37df257][3c56ae84][c54f34b5][0895c871][e19a4597][6357ccf9][dc4c2049][9db26b1a][365d4d2e][4679dbe2][a64fbf33][4e9610c6][7a0d33a9][9949a92b][da065578][356c36ea][55eae312][eb4561fc][f0627150][24462e41]
     + Evaluate package colonpairs of a hand built tree [b88ac8f8][92488516][44a6111e]
     + Resolve declarator HOWs through the use statements of a tree [e17a1d43][83c1c648][634f6bb8][43bb88ff][485b21a2]
+    + Give nodes complete and exact source spans [8533f669][d1e782ba][68cf2254][c1aafd3b][7ccdf622][9baf52be][d2f1b7e2][d2616abe][78ffee61][d8fa4b64]
+    + Fix thunks stacked over a WhateverCode [98a6ae6b][ee62d826][11177343]
+    + Settle argument passing for short circuit operands and at check time [c2209ec2][607a39b5][b16a0224][3123411f]
 
 + Internal:
     + Clean up all generated build artifacts on make clean [bd5bab3c]
