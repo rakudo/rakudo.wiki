@@ -111,6 +111,7 @@ _Actual commits for changelog - Combine where possible. Actual commit IDs will b
     + Settle argument passing for short circuit operands and at check time [c2209ec2][607a39b5][b16a0224][3123411f]
     + Enforce the parameter and return types node methods declare [99b531a0][7da056c6][9f1f7330][fd84efef][d90e32f4][972cee60]
     + Let node declarations be roles, and make the mixins roles [29d41e01][57508a2f][2cfad8a1][e61fe02a][6cf7c71a][500cd96a][39f3bc92][21491576][8311fc7b][1081f8f8][71467bc7][800a8598][245be2dc][09a0301e][1e167346]
+    + Let a declaration name the lexical its scope already declares [66cb1418][f1459580][bed72be1][306b7d5a]
 
 + Internal:
     + Clean up all generated build artifacts on make clean [bd5bab3c]
