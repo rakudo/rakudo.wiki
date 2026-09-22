@@ -58,6 +58,7 @@ _Actual commits for changelog - Combine where possible. Actual commit IDs will b
     + Remove thread blocking while reading [af3df50d]
     + Keep the reference a two operand conditional yields (#6689) [67f2e3bc]
     + Support older GCCs with zmij fix [4f26b03b]
+    + Object repossession fix from MoarVM [f890e01c]
 
 + Additions:
     + Refuse a regex or branch made up of modifiers alone from 6.e [a8c9e4d1]
@@ -142,6 +143,7 @@ _Actual commits for changelog - Combine where possible. Actual commit IDs will b
     + Make Raku.legacy completely lazy [60c19932]
     + Slightly change checking for deprecations in END processing [df41eb19]
     + Make frontend detection and switching in tests less fragile [4152f0e8][57ba63f2][0a9e73be]
+    + Reduce number of dynvar lookups when testing [627decc7]
 
 + IGNORE&DELETE:
     [561c5121][a0a60ed3][682fbc6b][79c849db][d1abb79b][12b5be61][b83057b1][ff413403][a107b0ce][a456c3a3]
