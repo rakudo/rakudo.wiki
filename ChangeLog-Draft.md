@@ -57,6 +57,7 @@ _Actual commits for changelog - Combine where possible. Actual commit IDs will b
     + Serialization context fix [ccbd569f]
     + Remove thread blocking while reading [af3df50d]
     + Keep the reference a two operand conditional yields (#6689) [67f2e3bc]
+    + Support older GCCs with zmij fix [4f26b03b]
 
 + Additions:
     + Refuse a regex or branch made up of modifiers alone from 6.e [a8c9e4d1]
@@ -133,12 +134,14 @@ _Actual commits for changelog - Combine where possible. Actual commit IDs will b
     + Compile a recursive sub call with a static callee lookup [be8107f3]
     + Don't allocate a container for a lowered parameter [ec79f378][be5e720d][90276fe4][5c6c7b4c]
     + Lower sigilless term declarations to locals [153cfad5][a2465acc][febf0e76]
+    + Reject a Perl5 regex adverb as an unknown adverb, remove slang [1cdf64d6][0dd07126][8f641819]
 
 + Internal:
     + Clean up all generated build artifacts on make clean [bd5bab3c]
     + Some more implementation-detail marking [1fced104]
     + Make Raku.legacy completely lazy [60c19932]
     + Slightly change checking for deprecations in END processing [df41eb19]
+    + Make frontend detection and switching in tests less fragile [4152f0e8][57ba63f2][0a9e73be]
 
 + IGNORE&DELETE:
     [561c5121][a0a60ed3][682fbc6b][79c849db][d1abb79b][12b5be61][b83057b1][ff413403][a107b0ce][a456c3a3]
