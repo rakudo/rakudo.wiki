@@ -170,6 +170,8 @@ _Actual commits for changelog - Combine where possible. Actual commit IDs will b
     + Give a FIRST or POST statement's declarations to its attach block [c023c4a5][3dfd1b0b][7f82eda8][04bf1aa3] [0bb23634]
     + Lower a block given as a type argument and inline a native compound assignment's operator [bfdc9d34][16263059][0fb5cac3][0f336b24]
     + Optimize a WhateverCode formed for a type argument [bc23c1a1][0b403f9c][a72da883]
+    + Add a method to its package as soon as it is declared [eb6d4be9][30ebd72c][3fefa055]
+
 
 + Internal:
     + Clean up all generated build artifacts on make clean [bd5bab3c]
