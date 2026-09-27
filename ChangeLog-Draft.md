@@ -32,7 +32,6 @@ environment variable to 'v6.e.PREVIEW'.
 
 _Actual commits for changelog - Combine where possible. Actual commit IDs will be removed in the announcement, will stay in the Changelog_
  
-
 + Improvements:
     + Make RakUAST default for core and programs [2c066074][f0a24041][75efc97c][ef77b533][0563e019]
     + Fold the plus reduction over bare values [af214e70][fd7bd6f5][adf522f2]
@@ -58,8 +57,19 @@ _Actual commits for changelog - Combine where possible. Actual commit IDs will b
     + Check the object types declared on parameters [6fd3fde7]
     + Give character class methods a declarative prefix [3703bd64]
     + Sort a multi candidate typed with Mu after every other type [fdde48d8][c5030d7a][fb1fab90]
+    + Make quote parsing linear in the number of escapes (#6664) [f1264ab3]
+    + Assign to a new Array or Hash element from its own callsite [87d31514]
+    + Only use new Rat.raku rendering in 6.e+ [7ded5ff7]
+    + Keep the Array BIND-POS fast path small enough to inline [1f2362ef]
+    + R:I.IS-ISOLATED-MATCH does not need boolification [afe36892]
+    + Measure a case-folded interpolation match against the target (#6652) [00feb606]
+    + Rebuild a flattened method table that came from deserialization (#6665) [7e9a743c]
 
 + Fixes:
+    + Quote dependency specification matchers in .raku (#6685) [f2d4e8ce]
+    + Accept metamodel types as declared types and as roles to compose [a228c7c0]
+    + Fix for get empty args in Windows build [bcb3ef7a]
+    + Use NQP's own home for the build dir runner (#6717) [8bf3e83d]
     + Stop rejecting valid attribute and is default defaults at compile time [c3aef3ad][a6cfbf45][2b844e3f]
     + Answer reductions over endless sequences [9bbff6bd][3b6a4052][ac2ce1c1]
     + Key precompilation stores to the setting they bind to [754d3dcf]
@@ -85,6 +95,10 @@ _Actual commits for changelog - Combine where possible. Actual commit IDs will b
     + Keep the reference a two operand conditional yields [67f2e3bc]
     + Support older GCCs with zmij fix [4f26b03b]
     + Object repossession fix from MoarVM [f890e01c]
+    + Fix indentation snafu in dynvar initialization logic [58aab767]
+    + Fix empty args in Windows script runner [dd116c27]
+    + Fix empty args in Windows build dir rakudo binary (#6721) [0dc4f983]
+    + Coverage slot fix [7f1c9ad6]
 
 + Additions:
     + Refuse a regex or branch made up of modifiers alone from 6.e [a8c9e4d1]
