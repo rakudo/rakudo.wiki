@@ -32,8 +32,8 @@ environment variable to 'v6.e.PREVIEW'.
 
 _Actual commits for changelog - Combine where possible. Actual commit IDs will be removed in the announcement, will stay in the Changelog_
 
-
 + Improvements:
+    + Make RakUAST default for core and programs [2c066074][f0a24041][75efc97c][ef77b533][0563e019]
     + Fold the plus reduction over bare values [af214e70][fd7bd6f5][adf522f2]
     + Cache interpolated regex compilations by pattern source [d88b94ac]
     + Share the revision gate mixin across gated routines [db40e8ca]
@@ -58,6 +58,7 @@ _Actual commits for changelog - Combine where possible. Actual commit IDs will b
     + Give character class methods a declarative prefix (#6662) [3703bd64]
 
 + Fixes:
+    + Stop rejecting valid attribute and is default defaults at compile time [c3aef3ad][a6cfbf45][2b844e3f]
     + Answer reductions over endless sequences [9bbff6bd][3b6a4052][ac2ce1c1]
     + Key precompilation stores to the setting they bind to [754d3dcf]
     + Answer reductions over a Range of Ints from its endpoints [68129a9a]
@@ -159,6 +160,7 @@ _Actual commits for changelog - Combine where possible. Actual commit IDs will b
     + Don't allocate a container for a lowered parameter [ec79f378][be5e720d][90276fe4][5c6c7b4c]
     + Lower sigilless term declarations to locals [153cfad5][a2465acc][febf0e76]
     + Reject a Perl5 regex adverb as an unknown adverb, remove slang [1cdf64d6][0dd07126][8f641819]
+    + Fix the PDF modules failing in latest Blin [6227a3f6][1015ba0d][62e5e7e8][75d5cba6][c903735b][75d0b97b][684f6dc9]
 
 + Internal:
     + Clean up all generated build artifacts on make clean [bd5bab3c]
