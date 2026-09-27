@@ -168,6 +168,8 @@ _Actual commits for changelog - Combine where possible. Actual commit IDs will b
     + Make the test suite pass with the optimizer off [b2aada60][146b8ed2][ebd6b8e9][716a126e][d5b534fb][0cf2af9b]
 [8a7e9178]
     + Give a FIRST or POST statement's declarations to its attach block [c023c4a5][3dfd1b0b][7f82eda8][04bf1aa3] [0bb23634]
+    + Lower a block given as a type argument and inline a native compound assignment's operator [bfdc9d34][16263059][0fb5cac3][0f336b24]
+    + Optimize a WhateverCode formed for a type argument [bc23c1a1][0b403f9c][a72da883]
 
 + Internal:
     + Clean up all generated build artifacts on make clean [bd5bab3c]
