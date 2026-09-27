@@ -2,15 +2,31 @@ New in 2026.09:
 
 ## Release Announcement
 
-_any text to be included with the release announcement_
+The 2026.09 release marks a major step towards a Rakudo release with
+language level 6.e.  It makes the RakuAST implementation of the Raku
+grammar and actions the default.  This concludes (for now) the work
+that went into approximately 5000 commits since 2020.
 
+Great care was taken for this migration to be as painless and unnoticeable
+as possible, both from a features point of view, as well as performance
+point of view,
 
-Suggested to include:
+So from now on it will as if you have specified the `RAKUDO_RAKUAST`
+environment variable with the value "1"  before execution a Raku program.
 
-Note RakuAST is now the default. _Do not mention RAKUDO_LEGACY in the announcement_
+In the unlikely event that a problem is found with this release, you can
+specify the `RAKUDO_RAKUAST' environment variable with the value "0" to
+force Rakudo to use the legacy grammar and actions, and thus revert to
+the behaviour before this release.
 
+Should a regression in features / performance, or some other problem be
+found, please report them (as always) via [github](https://github.com/rakudo/rakudo/issues)
 
-> This is a big change - While we have done a *lot* of testing, you may still find some issues - as always, please report them via [github](https://github.com/rakudo/rakudo/issues)
+Barring unforeseeon circumstances, one of the next releases of Rakudo
+will shift to Raku language level 6.e.  If you want to see if your code is
+ready for that, you can add a "use v6.e.PREVIEW" to your code.  Or if
+you do not want to make any changes to your code, set the RAKU_LANGUAGE_LEVEL
+environment variable to 'v6.e.PREVIEW'.
 
 ## Commit listing
 
