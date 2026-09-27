@@ -22,7 +22,7 @@ the behaviour before this release.
 Should a regression in features / performance, or some other problem be
 found, please report them (as always) via [github](https://github.com/rakudo/rakudo/issues)
 
-Barring unforeseeon circumstances, one of the next releases of Rakudo
+Barring unforeseen circumstances, one of the next releases of Rakudo
 will shift to Raku language level 6.e.  If you want to see if your code is
 ready for that, you can add a "use v6.e.PREVIEW" to your code.  Or if
 you do not want to make any changes to your code, set the RAKU_LANGUAGE_LEVEL
