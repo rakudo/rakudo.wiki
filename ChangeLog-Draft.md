@@ -7,12 +7,12 @@ language level 6.e.  It makes the RakuAST implementation of the Raku
 grammar and actions the default.  This concludes (for now) the work
 that went into approximately 5000 commits since 2020.
 
+So from now on it will as if you have specified the `RAKUDO_RAKUAST`
+environment variable with the value "1"  before execution a Raku program.
+
 Great care was taken for this migration to be as painless and unnoticeable
 as possible, both from a features point of view, as well as performance
 point of view,
-
-So from now on it will as if you have specified the `RAKUDO_RAKUAST`
-environment variable with the value "1"  before execution a Raku program.
 
 In the unlikely event that a problem is found with this release, you can
 specify the `RAKUDO_RAKUAST' environment variable with the value "0" to
