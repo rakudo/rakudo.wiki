@@ -3,7 +3,14 @@ New in 2026.09:
 ## Release Announcement
 
 _any text to be included with the release announcement_
+
+
+Suggested to include:
+
 Note RakuAST is now the default. _Do not mention RAKUDO_LEGACY in the announcement_
+
+
+> This is a big change - While we have done a *lot* of testing, you may still find some issues - as always, please report them via [github](https://github.com/rakudo/rakudo/issues)
 
 ## Commit listing
 
