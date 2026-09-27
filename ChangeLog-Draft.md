@@ -57,6 +57,7 @@ _Actual commits for changelog - Combine where possible. Actual commit IDs will b
     + Streamline setting core dynamic vars [40947920][a22cab8f][e5afe1fd][270fec1d][03aea8d4]
     + Check the object types declared on parameters (#6693) [6fd3fde7]
     + Give character class methods a declarative prefix (#6662) [3703bd64]
+    + Sort a multi candidate typed with Mu after every other type [fdde48d8][c5030d7a][fb1fab90]
 
 + Fixes:
     + Stop rejecting valid attribute and is default defaults at compile time [c3aef3ad][a6cfbf45][2b844e3f]
@@ -164,7 +165,8 @@ _Actual commits for changelog - Combine where possible. Actual commit IDs will b
     + Fix the PDF modules failing in latest Blin [6227a3f6][1015ba0d][62e5e7e8][75d5cba6][c903735b][75d0b97b][684f6dc9]
     + Fix the two Selkie failures from the latest blin run [d56246d4][b07ba79a][182b0a20]
     + Fix BEGIN-time calls to routines with a native return type [99ca13d6][694dc8fa][1ad01c36][d172e8a7]
-
+    + Make the test suite pass with the optimizer off [b2aada60][146b8ed2][ebd6b8e9][716a126e][d5b534fb][0cf2af9b]
+[8a7e9178]
     + Give a FIRST or POST statement's declarations to its attach block [c023c4a5][3dfd1b0b][7f82eda8][04bf1aa3] [0bb23634]
 
 + Internal:
@@ -174,6 +176,8 @@ _Actual commits for changelog - Combine where possible. Actual commit IDs will b
     + Slightly change checking for deprecations in END processing [df41eb19]
     + Make frontend detection and switching in tests less fragile [4152f0e8][57ba63f2][0a9e73be]
     + Reduce number of dynvar lookups when testing [627decc7]
+    + Initial overview of changes since 6.d [15a9a615][ed1af967]
+
 
 + IGNORE&DELETE:
     [561c5121][a0a60ed3][682fbc6b][79c849db][d1abb79b][12b5be61][b83057b1][ff413403][a107b0ce][a456c3a3]
