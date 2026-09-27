@@ -55,8 +55,8 @@ _Actual commits for changelog - Combine where possible. Actual commit IDs will b
     + Match the lookahead greedily in the LTM before-assertion test [ab802d1e]
     + Allow anything that can coerce to an IO::Path in $\*CWD, $\*TMPDIR [626e1ff9][557d4948]
     + Streamline setting core dynamic vars [40947920][a22cab8f][e5afe1fd][270fec1d][03aea8d4]
-    + Check the object types declared on parameters (#6693) [6fd3fde7]
-    + Give character class methods a declarative prefix (#6662) [3703bd64]
+    + Check the object types declared on parameters [6fd3fde7]
+    + Give character class methods a declarative prefix [3703bd64]
     + Sort a multi candidate typed with Mu after every other type [fdde48d8][c5030d7a][fb1fab90]
 
 + Fixes:
@@ -82,7 +82,7 @@ _Actual commits for changelog - Combine where possible. Actual commit IDs will b
     + Stop :s substitution copying marks into the replacement [00fca760][5a378d24][682c0a23][23dd8d35]
     + Serialization context fix [ccbd569f]
     + Remove thread blocking while reading [af3df50d]
-    + Keep the reference a two operand conditional yields (#6689) [67f2e3bc]
+    + Keep the reference a two operand conditional yields [67f2e3bc]
     + Support older GCCs with zmij fix [4f26b03b]
     + Object repossession fix from MoarVM [f890e01c]
 
@@ -171,6 +171,22 @@ _Actual commits for changelog - Combine where possible. Actual commit IDs will b
     + Lower a block given as a type argument and inline a native compound assignment's operator [bfdc9d34][16263059][0fb5cac3][0f336b24]
     + Optimize a WhateverCode formed for a type argument [bc23c1a1][0b403f9c][a72da883]
     + Add a method to its package as soon as it is declared [eb6d4be9][30ebd72c][3fefa055]
+    + Improve error trying to instantiate a native a bit [64c2f51f]
+    + Annotate signature binding with the routine's position [0768b3f3]
+    + Decide a generic coercion needs the full binder at begin time [facfdfee]
+    + Reduce <!before .> to the end anchor [ef1ebb03]
+    + Call AT-POS itself for an array subscripted by a native int [8dccf3ac]
+    + Unmark the native condition QAST tests as todo [81bd2b75]
+    + Keep .WHAT of a raw VM value as the VM type [223946a5]
+    + Let a my $_ shadow a topic bound from the enclosing scope [1ebe99f4]
+    + Call AT-POS itself for a native int operator result index [f520d5f5]
+    + Type a native assignment as an argument by its variable [654e1256]
+    + Accept an invoked term as a feed stage [df32415c]
+    + Make unfolded junction comparisons match autothreading [bb2d7c40]
+    + Lower placeholder parameters to frame locals [09dcbe66]
+    + Expect a native int assignment index to call AT-POS itself [ddc5c5b5]
+    + Coerce the value a native-returning routine ends with, however it ends [dc708f47]
+
 
 
 + Internal:
