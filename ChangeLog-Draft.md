@@ -31,6 +31,7 @@ environment variable to 'v6.e.PREVIEW'.
 ## Commit listing
 
 _Actual commits for changelog - Combine where possible. Actual commit IDs will be removed in the announcement, will stay in the Changelog_
+ 
 
 + Improvements:
     + Make RakUAST default for core and programs [2c066074][f0a24041][75efc97c][ef77b533][0563e019]
@@ -161,6 +162,10 @@ _Actual commits for changelog - Combine where possible. Actual commit IDs will b
     + Lower sigilless term declarations to locals [153cfad5][a2465acc][febf0e76]
     + Reject a Perl5 regex adverb as an unknown adverb, remove slang [1cdf64d6][0dd07126][8f641819]
     + Fix the PDF modules failing in latest Blin [6227a3f6][1015ba0d][62e5e7e8][75d5cba6][c903735b][75d0b97b][684f6dc9]
+    + Fix the two Selkie failures from the latest blin run [d56246d4][b07ba79a][182b0a20]
+    + Fix BEGIN-time calls to routines with a native return type [99ca13d6][694dc8fa][1ad01c36][d172e8a7]
+
+    + Give a FIRST or POST statement's declarations to its attach block [c023c4a5][3dfd1b0b][7f82eda8][04bf1aa3] [0bb23634]
 
 + Internal:
     + Clean up all generated build artifacts on make clean [bd5bab3c]
