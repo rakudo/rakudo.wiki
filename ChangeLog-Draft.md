@@ -22,6 +22,8 @@ _Actual commits for changelog - combine where possible. Actual commit IDs will b
     + Keep EVAL of a RakuAST node from running its MAIN [69f2b375]
     + RakuAST: only leave the scope for a heredoc body after a closing brace [a0433344]
     + RakuAST: treat a WhateverCode operand of a short circuit as a value [fdb0d563][20096c92][3a872128][1c25287e][9d806754][5c20512f][0f43d902][1c970ff0][df0de9ae][feb3b4f8][6ab77a19][a63762da][1ec70229]
+    + Refuse a hash shape that is not a single type [5246e200][2a2afaf4][f20534cb][a3cd3e49][5c6e8b53]
+    + RakuAST: instantiate a generic array or hash where it is declared [a61b582d]
 
 + Internal:
 
