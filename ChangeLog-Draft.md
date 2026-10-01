@@ -9,6 +9,7 @@ _any notes for release announcement_
 _Actual commits for changelog - combine where possible. Actual commit IDs will be removed in the announcement, will stay in the Changelog_
  
 + Improvements:
+    + Make RakuAST::Name.is-identifier a bit faster [17827021]
 
 + Additions:
 
@@ -24,10 +25,12 @@ _Actual commits for changelog - combine where possible. Actual commit IDs will b
     + RakuAST: treat a WhateverCode operand of a short circuit as a value [fdb0d563][20096c92][3a872128][1c25287e][9d806754][5c20512f][0f43d902][1c970ff0][df0de9ae][feb3b4f8][6ab77a19][a63762da][1ec70229]
     + Refuse a hash shape that is not a single type [5246e200][2a2afaf4][f20534cb][a3cd3e49][5c6e8b53]
     + RakuAST: instantiate a generic array or hash where it is declared [a61b582d]
+    + RakuAST: prime a Whatever under a meta-operator as any operator does [31d48fde]
 
 + Internal:
 
 + IGNORE&DELETE:
-    [c6fff750][71f679eb]
+    [c6fff750][71f679eb][629bd7e6][8531d41b]
+
 
 
