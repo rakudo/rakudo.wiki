@@ -9,12 +9,20 @@ _any notes for release announcement_
 _Actual commits for changelog - combine where possible. Actual commit IDs will be removed in the announcement, will stay in the Changelog_
  
 + Improvements:
-    + Make lists consisting of just Int/Str/Num up to 2.1x as fast [73c91568]
-    + Make RakuAST::Name.is-identifier a bit faster [17827021]
-    + Add support for Unicode 18.0 [21607b37][9f2f8a37]
+    + Make `.sort` on lists consisting of just `Int`/`Str`/`Num` up to 2.1x as fast [73c91568]
+    + Make `num cmp num` / `Num cmp Num` up to 2x as fast
+    + Make `$a ** 2` up to 2x as fast [13e65aec]
+    + Make `.sort(&mapper)` up to 60% faster if the mapped values are just `Int`/`Str`/`Num` [b96702f4]
+    + Make `List/Array.EXISTS-POS` 3 - 70% faster [019d4405][ae983bb7]
+    + Make `List.join` upto 40% faster [571213df]
+    + Make `List/Array.sum` about 14% faster [9a3cea7f]
+    + Make `List.tail` about 13% faster [e9ff8f21]
+    + Fully support `IO::Path.resolve` on Windows as well + various fixes [4b5d0071][f571d2fa]
+    + Add support for Unicode 18.0 [21607b37][9f2f8a37][e1058f0b]
     + Bump Żmij to v1.2 [7d98fe92]
 
 + Additions:
+    + Add `IO::Path.resolve-inside` method [75698c70]
 
 + Fixes:
     + Fix line number annotations in the remote debugger [11ac8bea][61840cfd]
@@ -22,6 +30,11 @@ _Actual commits for changelog - combine where possible. Actual commit IDs will b
     + Any.AT-POS(Int:D) wasn't returning a container when it should [cfb221c3]
     + Make `dd` properly report about the current scope [7373bf69]
     + Fix support for `shell` on Windows MSYS2 [c5d06d2e]
+    + Fix quoting issue in `Proc::Async` on Windows [90deb4d6]
+    + Fix slurping of files of exactly 1MB [b61241d0]
+    + Fix an issue in GC collection [c6d6fc3c]
+    + Fix issue in shell escaping [c649167d]
+    + Fix issue in rendering script name [4b46d140]
     + Don't fold a :U or :D smartmatch from a declared type [66ba2944][60ab773a][62bdf265][34f87ea8][55777664][5c2d3280]
     + RakuAST: don't reduce a smartmatch against a declaration, thunk, or mutable constant [533993a4][13cce58d][274b58ac][fe96ed2a][0601ad84]
     + RakuAST: make a bracketed infix behave as the infix it brackets (fixes Useless use warning) [3334454b][6eb744de][d6107d05]
@@ -37,13 +50,13 @@ _Actual commits for changelog - combine where possible. Actual commit IDs will b
 
 + Internal:
 
-    + Various RakuAST speed/maintainability improvements [83baac0d][2191a57a][6611063c][9c778647][aff385f3][c62dc64d][9bb53f07][fdab3016][c4f48ce9][d985b897][6f5479cb][59eafee5][d898bc6d][5ffa9075][a3e36863][4872dd89][8d60a827][fba5df08][72076fa9][db8e2b41][d9a5d7dd][1ca0a100][8bc8f978][bb691c09][0138d1dd][dfebad8a][88211044][dc339a5d][aa1262d2][f8134ffb][b0bdeead][0b9326d7][83fad92f][c1920c09][2982e56e]
-    + Other core speed/maintainability improvements [e98da4e0]
+    + Various RakuAST speed/maintainability improvements [83baac0d][2191a57a][6611063c][9c778647][aff385f3][c62dc64d][9bb53f07][fdab3016][c4f48ce9][d985b897][6f5479cb][59eafee5][d898bc6d][5ffa9075][a3e36863][4872dd89][8d60a827][fba5df08][72076fa9][db8e2b41][d9a5d7dd][1ca0a100][8bc8f978][bb691c09][0138d1dd][dfebad8a][88211044][dc339a5d][aa1262d2][f8134ffb][b0bdeead][0b9326d7][83fad92f][c1920c09][2982e56e][17827021][a3af6b85][8d886fa3][4fa2be82][b22a0daf][5f8a56a6][2a9aedcc][eb5ebefd][f358b4ec][2329b3b4][732caa56][0a83ba53]
+    + Other core speed/maintainability improvements [e98da4e0][664e4a88][7214725c]
     + Fix named argument in helper script [a7cbac9e]
-    + Optimized accesses to $?CLASS in NQP [e77aaaef][50379ea2]
+    + Optimized accesses to `$?CLASS` in NQP [e77aaaef][50379ea2]
 
 + IGNORE&DELETE:
-    [c6fff750][71f679eb][629bd7e6][8531d41b][5136581f][5ffa9075][25984bbe][afee7d8d][549c2223]
+    [c6fff750][71f679eb][629bd7e6][8531d41b][5136581f][5ffa9075][25984bbe][afee7d8d][549c2223][bba73cdd][27a729a1][66c194cc]
 
 
 
