@@ -53,15 +53,16 @@ _Actual commits for changelog - combine where possible. Actual commit IDs will b
     + Instantiate a generic array or hash where it is declared [a61b582d]
     + Prime a Whatever under a meta-operator as any operator does [31d48fde]
     + Various vivification issues [d7d818fb][bda4440b][69b47497]
-    + Various `EVAL` issues [8aa1b7d1][dd4af839]
+    + Various `EVAL` issues [8aa1b7d1][dd4af839][ed2d9682]
+    + Various `BEGIN` issues [0b3ef452][04ffbfbe]
     + Various object hash issues [d9444467][f92eb5d6]
-    + Various issues with loop structures [ded2dc04][099bbf9d][03a996a1][b218bd06][4b4f256f]
-    + Various scoping / thunking fixes [f81bf038][029152ca][d3b23ad5][0980d7fa][584ab8df][40fca14d][16506c59][b969d54f][e16fb74d][0325c3a9][06a42793][74b7282e][11978c3a]
+    + Various issues with loop structures [ded2dc04][099bbf9d][03a996a1][b218bd06][4b4f256f][aff83215][74596b7a][6a3feeac][94de42d9]
+    + Various scoping / thunking fixes [f81bf038][029152ca][d3b23ad5][0980d7fa][584ab8df][40fca14d][16506c59][b969d54f][e16fb74d][0325c3a9][06a42793][74b7282e][11978c3a][ec207844]
     + Various "Useless use warning" fixes [3334454b][6eb744de][d6107d05][97788fa4]
     + Various invocant marker fixes [2202fa29]
     + Various JIT and spesh fixes [d4d0df63][3388d045][3172ab0a]
     + Various macro-like method fixes (`.VAR`, `.WHERE`) [09463bdc][78487a43]
-    + Various `enum` fixes and improvements
+    + Various `enum` fixes and improvements [40c2c633][86847b4c]
     + Various heredoc fixes [de5aa237][a6b94c83][fb79d40e][a0433344]
     + Various RakuDoc fixes [1a3fbf87][be7cfed7][4609b58b][d41bd7f3][1f48abb1][e80e60d8][88626a34]
     + Various smartmatch fixes [66ba2944][60ab773a][62bdf265][34f87ea8][55777664][5c2d3280][533993a4][13cce58d][274b58ac][fe96ed2a][0601ad84][33d0242d][357988ea][bc3d6430][5273fa8e]
@@ -74,7 +75,7 @@ _Actual commits for changelog - combine where possible. Actual commit IDs will b
     + Optimized accesses to `$?CLASS` in NQP [e77aaaef][50379ea2]
 
 + IGNORE&DELETE:
-    [c6fff750][71f679eb][629bd7e6][8531d41b][5136581f][5ffa9075][25984bbe][afee7d8d][549c2223][bba73cdd][27a729a1][66c194cc][c1844e3e][9e97041e][357a0908][11ce8045][e2613ee6][c1844e3e][b355a7c1][8de78941][6baa5012][dc872fbc][6a672d8b][aa607786][7893514a][9aff0614][da563f13]
+    [c6fff750][71f679eb][629bd7e6][8531d41b][5136581f][5ffa9075][25984bbe][afee7d8d][549c2223][bba73cdd][27a729a1][66c194cc][c1844e3e][9e97041e][357a0908][11ce8045][e2613ee6][c1844e3e][b355a7c1][8de78941][6baa5012][dc872fbc][6a672d8b][aa607786][7893514a][9aff0614][da563f13][a95b60d8][531838fc][f7e50a72][7a79feef][1eead3c8]
 
 
 
