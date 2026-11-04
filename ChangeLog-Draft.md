@@ -10,8 +10,7 @@ _Actual commits for changelog - combine where possible. Actual commit IDs will b
  
 + Improvements:
     + Make `.sort` on lists consisting of just `Int`/`Str`/`Num` up to 2.1x as fast [73c91568]
-    + Make `num cmp num` / `Num cmp Num` up to 2x as fast
-    + Make `$a ** 2` up to 2x as fast [13e65aec]
+    + Make `num cmp num` / `Num cmp Num` up to 2x as fast [47daec28]
     + Make `.sort(&mapper)` up to 60% faster if the mapped values are just `Int`/`Str`/`Num` [b96702f4]
     + Make `List/Array.EXISTS-POS` 3 - 70% faster [019d4405][ae983bb7]
     + Make `List.join` upto 40% faster [571213df]
@@ -22,6 +21,8 @@ _Actual commits for changelog - combine where possible. Actual commit IDs will b
     + Bump Żmij to v1.2 [7d98fe92]
 
 + Additions:
+    + Add support for shaped, ragged arrays [2771bf5d][70ed52aa][c907ebf5]
+    + Implement multidimensional shaped hashes [ad4e8d21]
     + Add `IO::Path.resolve-inside` method [75698c70]
 
 + Fixes:
@@ -35,23 +36,30 @@ _Actual commits for changelog - combine where possible. Actual commit IDs will b
     + Fix an issue in GC collection [c6d6fc3c]
     + Fix issue in shell escaping [c649167d]
     + Fix issue in rendering script name [4b46d140]
+    + Fix issue with `:r`, `:g` and positional capture in regex [5ccfdc23]
+    + Fix error reporting on `use lib` inside a package [cab77c1b]
+    + Allow `sink` as a `for` prefix [164a8909]
+    + Give `xx` the parameters of a WhateverCode operand it primes [e80e60d8]
+    + Various macro-like method fixes (`.VAR`, `.WHERE`) [09463bdc][78487a43]
+    + Various heredoc fixes [de5aa237][a6b94c83][fb79d40e]
+    + Various RakuDoc fixes [1a3fbf87][be7cfed7][4609b58b][d41bd7f3]
     + Don't fold a :U or :D smartmatch from a declared type [66ba2944][60ab773a][62bdf265][34f87ea8][55777664][5c2d3280]
-    + RakuAST: don't reduce a smartmatch against a declaration, thunk, or mutable constant [533993a4][13cce58d][274b58ac][fe96ed2a][0601ad84]
-    + RakuAST: make a bracketed infix behave as the infix it brackets (fixes Useless use warning) [3334454b][6eb744de][d6107d05]
-    + Decide a literal smartmatch the way the literal's ACCEPTS does [33d0242d][357988ea][bc3d6430]
-    + RakuAST: set declarator docs at BEGIN time [1f48abb1]
-    + RakuAST: parse Int(Str:D) and Int(Array[Int]) as coercion types [a541fb6b]
-    + Keep EVAL of a RakuAST node from running its MAIN [69f2b375]
-    + RakuAST: only leave the scope for a heredoc body after a closing brace [a0433344]
-    + RakuAST: treat a WhateverCode operand of a short circuit as a value [fdb0d563][20096c92][3a872128][1c25287e][9d806754][5c20512f][0f43d902][1c970ff0][df0de9ae][feb3b4f8][6ab77a19][a63762da][1ec70229]
+    + Don't reduce a smartmatch against a declaration, thunk, or mutable constant [533993a4][13cce58d][274b58ac][fe96ed2a][0601ad84]
+    + Make a bracketed infix behave as the infix it brackets (fixes Useless use warning) [3334454b][6eb744de][d6107d05]
+    + Decide a literal smartmatch the way the literal's `ACCEPTS` does [33d0242d][357988ea][bc3d6430]
+    + Set declarator docs at BEGIN time [1f48abb1]
+    + Parse `Int(Str:D)` and `Int(Array[Int])` as coercion types [a541fb6b]
+    + Keep `EVAL` of a RakuAST node from running its MAIN [69f2b375]
+    + Only leave the scope for a heredoc body after a closing brace [a0433344]
+    + Treat a WhateverCode operand of a short circuit as a value [fdb0d563][20096c92][3a872128][1c25287e][9d806754][5c20512f][0f43d902][1c970ff0][df0de9ae][feb3b4f8][6ab77a19][a63762da][1ec70229]
     + Refuse a hash shape that is not a single type [5246e200][2a2afaf4][f20534cb][a3cd3e49][5c6e8b53]
-    + RakuAST: instantiate a generic array or hash where it is declared [a61b582d]
-    + RakuAST: prime a Whatever under a meta-operator as any operator does [31d48fde]
+    + Instantiate a generic array or hash where it is declared [a61b582d]
+    + Prime a Whatever under a meta-operator as any operator does [31d48fde]
 
 + Internal:
 
-    + Various RakuAST speed/maintainability improvements [83baac0d][2191a57a][6611063c][9c778647][aff385f3][c62dc64d][9bb53f07][fdab3016][c4f48ce9][d985b897][6f5479cb][59eafee5][d898bc6d][5ffa9075][a3e36863][4872dd89][8d60a827][fba5df08][72076fa9][db8e2b41][d9a5d7dd][1ca0a100][8bc8f978][bb691c09][0138d1dd][dfebad8a][88211044][dc339a5d][aa1262d2][f8134ffb][b0bdeead][0b9326d7][83fad92f][c1920c09][2982e56e][17827021][a3af6b85][8d886fa3][4fa2be82][b22a0daf][5f8a56a6][2a9aedcc][eb5ebefd][f358b4ec][2329b3b4][732caa56][0a83ba53]
-    + Other core speed/maintainability improvements [e98da4e0][664e4a88][7214725c]
+    + Various RakuAST speed/maintainability improvements [83baac0d][2191a57a][6611063c][9c778647][aff385f3][c62dc64d][9bb53f07][fdab3016][c4f48ce9][d985b897][6f5479cb][59eafee5][d898bc6d][5ffa9075][a3e36863][4872dd89][8d60a827][fba5df08][72076fa9][db8e2b41][d9a5d7dd][1ca0a100][8bc8f978][bb691c09][0138d1dd][dfebad8a][88211044][dc339a5d][aa1262d2][f8134ffb][b0bdeead][0b9326d7][83fad92f][c1920c09][2982e56e][17827021][a3af6b85][8d886fa3][4fa2be82][b22a0daf][5f8a56a6][2a9aedcc][eb5ebefd][f358b4ec][2329b3b4][732caa56][0a83ba53][13e65aec][76d4625d][8b1593ea][501af82c][d3c07b25][04a96091][3b50b57e]
+    + Other core speed/maintainability improvements [e98da4e0][664e4a88][7214725c][7c74b992]
     + Fix named argument in helper script [a7cbac9e]
     + Optimized accesses to `$?CLASS` in NQP [e77aaaef][50379ea2]
 
