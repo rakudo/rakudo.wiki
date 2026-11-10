@@ -18,8 +18,8 @@ _Actual commits for changelog - combine where possible. Actual commit IDs will b
     + Make `List/Array.sum` about 14% faster [9a3cea7f]
     + Make `List.tail` about 13% faster [e9ff8f21]
     + Improve dispatch logic for lexically defined method [276bd239]
-    + Fully support `IO::Path.resolve` on Windows as well + various fixes [4b5d0071][f571d2fa][[b45de7d8]
-    + Improve various error messages [1c00b800][cb4cc2ee]
+    + Fully support `IO::Path.resolve` on Windows as well + various fixes [4b5d0071][f571d2fa][[b45de7d8][4b5d0071][f571d2fa]
+    + Improve various error messages and warnings [1c00b800][cb4cc2ee][8f74e51d][15a56435]
     + Bump Żmij to v1.2 [7d98fe92]
 
 + Additions:
@@ -28,6 +28,8 @@ _Actual commits for changelog - combine where possible. Actual commit IDs will b
     + Add `IO::Path.resolve-inside` method [75698c70]
 
 + Fixes:
+    + Fix issue with adding operators in the REPL [1a058e17]
+    + Fix issue with `.race` / `.hyper` in the REPL [6b13553c]
     + Fix line number annotations in the remote debugger [11ac8bea][61840cfd]
     + .clone with twiddles can now handle native unsigned integer attributes[9adc19cb]
     + Any.AT-POS(Int:D) wasn't returning a container when it should [cfb221c3]
