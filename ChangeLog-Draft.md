@@ -79,7 +79,7 @@ _Actual commits for changelog - combine where possible. Actual commit IDs will b
     + Optimized accesses to `$?CLASS` in NQP [e77aaaef][50379ea2]
 
 + IGNORE&DELETE:
-    [c6fff750][71f679eb][629bd7e6][8531d41b][5136581f][5ffa9075][25984bbe][afee7d8d][549c2223][bba73cdd][27a729a1][66c194cc][c1844e3e][9e97041e][357a0908][11ce8045][e2613ee6][c1844e3e][b355a7c1][8de78941][6baa5012][dc872fbc][6a672d8b][aa607786][7893514a][9aff0614][da563f13][a95b60d8][531838fc][f7e50a72][7a79feef][1eead3c8]
+    [c6fff750][71f679eb][629bd7e6][8531d41b][5136581f][5ffa9075][25984bbe][afee7d8d][549c2223][bba73cdd][27a729a1][66c194cc][c1844e3e][9e97041e][357a0908][11ce8045][e2613ee6][c1844e3e][b355a7c1][8de78941][6baa5012][dc872fbc][6a672d8b][aa607786][7893514a][9aff0614][da563f13][a95b60d8][531838fc][f7e50a72][7a79feef][1eead3c8][8cf84d54]
 
 
 
