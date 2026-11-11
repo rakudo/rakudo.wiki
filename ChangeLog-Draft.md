@@ -18,7 +18,7 @@ _Actual commits for changelog - combine where possible. Actual commit IDs will b
     + Make `List/Array.sum` about 14% faster [9a3cea7f]
     + Make `List.tail` about 13% faster [e9ff8f21]
     + Improve dispatch logic for lexically defined method [276bd239]
-    + Fully support `IO::Path.resolve` on Windows as well + various fixes [4b5d0071][f571d2fa][[b45de7d8][4b5d0071][f571d2fa]
+    + Fully support `IO::Path.resolve` on Windows as well + various fixes [4b5d0071][f571d2fa][[b45de7d8][4b5d0071][f571d2fa][fc989841][a6dbcff2][a4d096ab]
     + Improve various error messages and warnings [1c00b800][cb4cc2ee][8f74e51d][15a56435]
     + Bump Żmij to v1.2 [7d98fe92]
 
