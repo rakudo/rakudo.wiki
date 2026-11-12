@@ -2,7 +2,9 @@ New in 2026.11:
 
 ## Release Announcement
 
-_any notes for release announcement_
+Apart from the many fixes and additions, the 2026.11 release of Rakudo *also* contains a security fix in the module installation process that would technically allow executable scripts to be installed outside of the repository prefix ([Security Advisory](https://github.com/rakudo/rakudo/security/advisories/GHSA-wr65-wcp9-gq83).  None of the module distributions in the Raku ecosystem were found to take advantage of issue.  Any future attempt to use this attack vector will fail starting with this Rakudo release.
+
+Thanks to Erik Johansen (@uniejo) for reporting and providing the initial remedy, and for testing and adaptations in the process of getting the final solution ready for inclusion in Rakudo.
 
 ## Commit listing
 
@@ -28,6 +30,7 @@ _Actual commits for changelog - combine where possible. Actual commit IDs will b
     + Add `IO::Path.resolve-inside` method [75698c70]
 
 + Fixes:
+    + Fix issue with installing scripts outside of the repository prefix [540d1485]
     + Fix issue with adding operators in the REPL [1a058e17]
     + Fix issue with `.race` / `.hyper` in the REPL [6b13553c]
     + Fix line number annotations in the remote debugger [11ac8bea][61840cfd]
