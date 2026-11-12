@@ -2,7 +2,7 @@ New in 2026.11:
 
 ## Release Announcement
 
-Apart from the many fixes and additions, the 2026.11 release of Rakudo *also* contains a security fix in the module installation process that would technically allow executable scripts to be installed outside of the repository prefix ([Security Advisory](https://github.com/rakudo/rakudo/security/advisories/GHSA-wr65-wcp9-gq83).  None of the module distributions in the Raku ecosystem were found to take advantage of issue.  Any future attempt to use this attack vector will fail starting with this Rakudo release.
+Apart from the many fixes and additions, the 2026.11 release of Rakudo *also* contains a security fix in the module installation process that would technically allow executable scripts to be installed outside of the repository prefix ([Security Advisory](https://github.com/rakudo/rakudo/security/advisories/GHSA-wr65-wcp9-gq83)).  None of the module distributions in the Raku ecosystem were found to take advantage of issue.  Any future attempt to use this attack vector will fail starting with this Rakudo release.
 
 Thanks to Erik Johansen (@uniejo) for reporting and providing the initial remedy, and for testing and adaptations in the process of getting the final solution ready for inclusion in Rakudo.
 
