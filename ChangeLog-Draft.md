@@ -24,6 +24,9 @@ _Actual commits for changelog - combine where possible. Actual commit IDs will b
     + Improve various error messages and warnings [1c00b800][cb4cc2ee][8f74e51d][15a56435]
     + Bump Żmij to v1.2 [7d98fe92]
 
++ Removals:
+    + Removed support for the JS backend [a2361ae5]
+
 + Additions:
     + Add support for shaped, ragged arrays [2771bf5d][70ed52aa][c907ebf5][28322ca4]
     + Implement multidimensional shaped hashes [ad4e8d21][5246e200][2a2afaf4][f20534cb][a3cd3e49][5c6e8b53][5ffa9075]
