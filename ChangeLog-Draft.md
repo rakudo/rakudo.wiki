@@ -2,7 +2,9 @@ New in 2026.12
 
 ## Release Announcement
 
-_Include any notes for the release announcement_
+The 2026.12 of the Rakudo compiler marks the first Rakudo release **without** the legacy backend of the original Rakudo implementation.  This also makes the use of the `RAKUDO_RAKUAST` environment variable meaningless: the new RakuAST backend is the only implementation of the Rakudo bootstrap available.
+
+It is the intention that the March 2027 release will be the Rakudo release that makes the 6.e language level the default.
 
 ## Commit listing
 
